@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La precisione di un USBL | Insights</title>
+<meta name="description" content="Perché la stessa precisione dichiarata di un USBL rispetta o rompe una tolleranza al 95% secondo la statistica con cui è scritta, come si converte, e che cosa chiedere nella specifica e controllare a bordo.">
+<link rel="canonical" href="https://www.clegar.it/insights/la-precisione-di-un-usbl/">
+<link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/la-precisione-di-un-usbl/">
+<link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/usbl-accuracy-figure/">
+<link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/la-precisione-di-un-usbl/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CLEGAR">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="La precisione di un USBL | Insights">
+<meta property="og:description" content="Perché la stessa precisione dichiarata di un USBL rispetta o rompe una tolleranza al 95% secondo la statistica con cui è scritta, come si converte, e che cosa chiedere nella specifica e controllare a bordo.">
+<meta property="og:url" content="https://www.clegar.it/insights/la-precisione-di-un-usbl/">
+<meta property="og:image" content="https://www.clegar.it/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La precisione di un USBL | Insights">
+<meta name="twitter:description" content="Perché la stessa precisione dichiarata di un USBL rispetta o rompe una tolleranza al 95% secondo la statistica con cui è scritta, come si converte, e che cosa chiedere nella specifica e controllare a bordo.">
+<meta name="twitter:image" content="https://www.clegar.it/assets/og.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B2545">
+<!-- Google Search Console: sostituire con il proprio codice di verifica -->
+<!-- <meta name="google-site-verification" content="INCOLLA_QUI_IL_CODICE"> -->
+<link rel="icon" href="../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL","description":"Perché la stessa precisione dichiarata di un USBL rispetta o rompe una tolleranza al 95% secondo la statistica con cui è scritta, come si converte, e che cosa chiedere nella specifica e controllare a bordo.","datePublished":"2026-11-30","dateModified":"2026-11-30","inLanguage":"it","author":{"@type":"Organization","name":"CLEGAR","url":"https://www.clegar.it/"},"publisher":{"@id":"https://www.clegar.it/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.clegar.it/insights/la-precisione-di-un-usbl/"},"image":"https://www.clegar.it/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.clegar.it/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.clegar.it/insights/"},{"@type":"ListItem","position":3,"name":"Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL","item":"https://www.clegar.it/insights/la-precisione-di-un-usbl/"}]}</script>
+
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" aria-label="CLEGAR" href="../../">
+      <img src="../../assets/logo.png" alt="CLEGAR — Marine Geoscience &amp; Offshore Advisory">
+    </a>
+    <div class="masthead-meta">
+      <a class="hide-sm" href="mailto:info@clegar.it">info@clegar.it</a>
+      <div class="langsw" role="group" aria-label="Language / Lingua">
+        <a href="../../insights/" aria-current="true">IT</a><a href="../../en/insights/" hreflang="en">EN</a></div>
+      <a class="btn-contact" href="../../contatti/">
+        <span class="it">Parliamone</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="tabbar" aria-label="Navigazione principale">
+  <div class="tabbar-inner">
+    <a class="tab" href="../../">Home</a>
+    <a class="tab" href="../../geoscienze-marine/">Marine Geoscience</a>
+    <a class="tab" href="../../project-management/">Project Management</a>
+    <a class="tab" href="../../technical-advisory/">Technical Advisory</a>
+    <a class="tab" href="../../owners-engineering/">Owner's Engineering</a>
+    <a class="tab" href="../../operational-excellence/">Operational Excellence</a>
+    <a class="tab" href="../../insights/" aria-current="page">Insights</a>
+    <a class="tab" href="../../contatti/">Contatti</a>
+  </div>
+</nav>
+<main id="main">
+<section class="page">
+  <div class="svc-hero"><div class="wrap">
+<div class="art-meta"><time datetime="2026-11-30">30 novembre 2026</time><a href="../../owners-engineering/">Owner's Engineering</a></div><h1>Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL</h1>
+  </div></div>
+  <div class="band band-white band-pad"><div class="wrap">
+    <div class="article">
+<p class="lede">La specifica chiede la posizione del veicolo trainato con un'incertezza orizzontale di 5 m al 95%. L'offerta dichiara un USBL con una precisione dello 0,2% della distanza obliqua: a 1.800 m fanno 3,6 m, e la verifica sembra fatta. Ma se quello 0,2% è un CEP50 – il raggio che contiene metà delle posizioni – al 95% lo stesso sistema dà 7,5 m, e la tolleranza si rompe già intorno agli 800 m di profondità.</p>
+
+<p>Questo articolo mostra che cosa dice davvero una precisione espressa in percentuale della distanza obliqua, come la si porta al 95%, quali obiezioni si sentono quando lo si chiede, che cosa controllare a bordo e che cosa scrivere nella specifica.</p>
+
+<h2>Che cosa dice una percentuale della distanza obliqua</h2>
+
+<p>Un USBL misura distanza e direzione del bersaglio da un'antenna montata sotto lo scafo. La distanza si misura bene – una scheda tecnica diffusa dichiara 20 mm – mentre un errore sulla direzione, che è un angolo, sposta la posizione calcolata di una quantità proporzionale alla distanza. Per questo la precisione si dichiara in percentuale della distanza obliqua, cioè della distanza in linea retta fra antenna e bersaglio: lo 0,2% vuol dire 2 m a 1.000 m.</p>
+
+<p>La percentuale da sola, però, non è un numero completo. L'errore di posizione in pianta è una nuvola di punti attorno alla posizione vera, e un raggio dice qualcosa soltanto insieme alla quota di punti che contiene. Le schede tecniche non usano tutte la stessa statistica. Una dichiara la precisione assoluta come CEP50, il raggio che contiene il 50% delle posizioni. Un'altra dichiara la ripetibilità come 1 DRMS, la radice dell'errore quadratico medio in pianta, e accanto lo stesso valore come 1 sigma: 0,2% e 0,14%, in rapporto di circa √2, che è il rapporto fra DRMS e sigma per asse. La specifica, come la S-44 dell'IHO, ragiona invece al 95%.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Statistica dichiarata</th><th class="num">Posizioni dentro il raggio</th><th class="num">Fattore per passare al 95%</th></tr>
+</thead>
+<tbody>
+<tr><td>sigma per asse</td><td class="num">39,3%</td><td class="num">2,45</td></tr>
+<tr><td>CEP50</td><td class="num">50,0%</td><td class="num">2,08</td></tr>
+<tr><td>1 DRMS</td><td class="num">63,2%</td><td class="num">1,73</td></tr>
+<tr><td>2 DRMS</td><td class="num">98,2%</td><td class="num">0,87</td></tr>
+<tr><td>raggio al 95%</td><td class="num">95,0%</td><td class="num">1,00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>I fattori valgono per un errore circolare – distribuzione normale, stessa dispersione in tutte le direzioni – e si ricavano da una sola formula: la quota di posizioni entro un raggio pari a k volte la sigma è 1 − e<sup>−k²/2</sup>. Lo stesso «0,2%» può quindi voler dire, al 95%, lo 0,17% o lo 0,49% della distanza obliqua, secondo la statistica con cui è stato scritto.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da progetti reali.</p>
+
+<p>Rilievo geofisico di un tracciato di cavo lungo 60 km, che scende con pendenza costante da 200 a 1.200 m di profondità. Side scan e sub-bottom profiler stanno su un veicolo trainato vicino al fondale, posizionato con l'USBL della nave. Con il layback che serve a tenere il veicolo alla quota di lavoro, nell'esempio la distanza obliqua vale una volta e mezza la profondità: 1.800 m in fondo al tracciato. La specifica chiede 5 m al 95%. L'offerta dichiara lo 0,2% della distanza obliqua senza dire con quale statistica, e la scheda tecnica del sistema lo dà come CEP50.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Profondità (m)</th><th class="num">Distanza obliqua (m)</th><th class="num">0,2% letto come 95% (m)</th><th class="num">0,2% come CEP50, al 95% (m)</th><th class="num">Errore allungato, al 95% (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">400</td><td class="num">600</td><td class="num">1,20</td><td class="num">2,49</td><td class="num">3,49</td></tr>
+<tr><td class="num">600</td><td class="num">900</td><td class="num">1,80</td><td class="num">3,74</td><td class="num">5,23</td></tr>
+<tr><td class="num">800</td><td class="num">1.200</td><td class="num">2,40</td><td class="num">4,99</td><td class="num">6,97</td></tr>
+<tr><td class="num">1.000</td><td class="num">1.500</td><td class="num">3,00</td><td class="num">6,24</td><td class="num">8,72</td></tr>
+<tr><td class="num">1.200</td><td class="num">1.800</td><td class="num">3,60</td><td class="num">7,48</td><td class="num">10,46</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Letto come 95%, lo 0,2% rispetta i 5 m su tutto il tracciato, e li rispetterebbe fino a 1.667 m di profondità. Letto per quello che la scheda dichiara, li rispetta fino a una distanza obliqua di 1.203 m, cioè fino a circa 800 m di profondità, che il tracciato raggiunge al chilometro 36. Gli ultimi 23,9 km restano fuori tolleranza.</p>
+
+<div class="pull"><strong>24 km</strong><span>il tratto di tracciato fuori tolleranza quando lo stesso 0,2% si legge come CEP50 e non al 95%</span></div>
+
+<p>L'ultima colonna toglie l'assunzione dell'errore circolare. Con un layback lungo il bersaglio è basso sull'orizzonte visto dall'antenna: un errore sull'angolo di elevazione sposta poco la posizione in pianta, mentre un errore sulla direzione orizzontale la sposta per intero. La nuvola si allunga di traverso rispetto alla congiungente fra nave e veicolo. Al limite di un errore tutto su un asse, il fattore fra CEP50 e 95% sale da 2,08 a 2,91, e il limite scende a 574 m di profondità: 37,6 km fuori tolleranza. Il caso circolare è quindi il più favorevole al contractor, non il più prudente.</p>
+
+<h2>L'heading, che la percentuale può non contenere</h2>
+
+<p>Per trasformare una direzione misurata dall'antenna in coordinate serve l'orientamento dell'antenna: heading, rollio e beccheggio. Un errore di heading ruota la posizione del bersaglio attorno all'antenna, e la sposta di una quantità pari alla distanza orizzontale moltiplicata per l'errore angolare: 0,1° a 1.000 m di distanza orizzontale sono 1,75 m. Se la percentuale dichiarata comprenda i sensori di assetto o li presupponga perfetti dipende dalla scheda, e va chiesto per iscritto. Conta perché quell'errore non è casuale: lungo una linea resta costante, e mediare più posizioni non lo riduce.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: lo 0,2% è un valore prudente, in campo si fa meglio. Le schede stesse legano il valore a condizioni precise: una di quelle diffuse lo dichiara in geometria verticale e con un rapporto segnale/rumore assegnato. Un tracciato con layback lungo non è in geometria verticale, e il rumore della nave in navigazione abbassa il rapporto segnale/rumore. In campo si può fare meglio o peggio; lo si sa misurando, non presumendo.</p>
+
+<p>La seconda: la verifica in mare lo ha dimostrato, le posizioni su un transponder fermo stanno tutte entro un metro. La dispersione attorno alla media è ripetibilità, che infatti le schede dichiarano separata dalla precisione assoluta. Un errore costante – heading, allineamento dell'antenna, velocità del suono – sposta tutta la nuvola senza allargarla. È lo stesso limite già visto nell'accettazione della mobilitazione: un errore costante non si vede confrontando la misura con sé stessa. La precisione assoluta richiede un riferimento indipendente, come la posizione nota del transponder.</p>
+
+<p>La terza: il 95% non è la convenzione con cui il settore scrive le schede degli USBL. Può darsi; ma la specifica deve dire una cosa sola, e la conversione la deve fare qualcuno. Chi la fa meglio è chi conosce il sistema, cioè il contractor, in offerta, dove il committente può ancora confrontarla con quella dei concorrenti.</p>
+
+<p>La quarta: basta accorciare il layback. È il rimedio, infatti. Ma un layback più corto si ottiene rallentando o appesantendo il traino, e cambia la produzione giornaliera, quindi la durata del tratto profondo. È un parametro di programma: va deciso in offerta, non scoperto a bordo al chilometro 36.</p>
+
+<h2>Che cosa si controlla a bordo</h2>
+
+<p>La distanza obliqua cambia lungo il tracciato con la profondità, e lungo la stessa linea con velocità e corrente, che allungano o accorciano il layback. Il rappresentante del committente la legge ogni giorno nel registro delle linee e la confronta con il limite dichiarato in offerta: 1.203 m nell'esempio. Un tratto acquisito oltre il limite non è per forza da rifare – dipende da che cosa la specifica prevede per quel caso – ma va segnalato nel giorno in cui viene acquisito, quando la nave è ancora sul tracciato, e non nel report finale.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>La statistica accanto a ogni numero.</strong><span class="t"> Ogni precisione di posizionamento con la statistica in cui è espressa – CEP50, DRMS, sigma, 95% – distinguendo ripetibilità e precisione assoluta, e con le condizioni in cui vale.</span></span></li>
+  <li><span class="k">02</span><span><strong>La conversione al 95%, fatta dal contractor.</strong><span class="t"> Il bilancio d'errore della posizione del veicolo trainato al 95%, con i termini acustici, di heading e di assetto, e con l'assunzione sulla forma dell'errore.</span></span></li>
+  <li><span class="k">03</span><span><strong>La distanza obliqua massima.</strong><span class="t"> Il valore oltre il quale la tolleranza non è più rispettata, e il layback e la velocità con cui il contractor prevede di restarci sotto nel tratto più profondo.</span></span></li>
+  <li><span class="k">04</span><span><strong>La distanza obliqua registrata.</strong><span class="t"> Per ogni posizione, nel dato consegnato e nel registro giornaliero, così che il controllo a bordo sia una lettura e non una stima.</span></span></li>
+  <li><span class="k">05</span><span><strong>La verifica alla distanza di lavoro.</strong><span class="t"> Una verifica della precisione assoluta contro un riferimento indipendente, alla distanza obliqua dei tratti più profondi e non soltanto a quella della calibrazione.</span></span></li>
+  <li><span class="k">06</span><span><strong>Che cosa succede oltre il limite.</strong><span class="t"> Se il tratto si rifà, si accetta con una tolleranza dichiarata o si acquisisce con un altro metodo, deciso prima della partenza.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Una precisione in percentuale della distanza obliqua non è una proprietà del sistema da mettere accanto alla tolleranza: cresce con la distanza, e la tolleranza la taglia in un punto preciso. Dove la taglia dipende dalla statistica con cui il numero è scritto. Chiedere quella statistica in offerta trasforma una riga di scheda tecnica in un limite operativo, che a bordo si legge ogni giorno nel registro delle linee.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, edizione 6.2.0, ottobre 2024: incertezze espresse al livello di confidenza del 95%.</li>
+  <li>IMCA S 017, <em>Guidance on vessel USBL systems for use in offshore survey, positioning and DP operations</em>, Rev. 1.1, aprile 2024: specifica, accuratezza ottenibile e accettazione dei sistemi USBL di bordo.</li>
+  <li>IOGP Report 624-01, <em>Common industry technical specification for the calibration and verification of USBL positioning systems</em>, versione 1.0, dicembre 2019.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rappresenta i committenti a bordo e in banchina, e legge le offerte prima che diventino contratti. Se state scrivendo i requisiti di posizionamento di una campagna in acque profonde, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+</div>
+    <div class="artnext"><h2>Linea di servizio</h2><ul><li><a href="../../owners-engineering/">Owner's Engineering</a></li></ul><h2>Altri articoli su questo tema</h2><ul><li><a href="../../insights/deriva-dello-zero-di-un-cpt/">La deriva dello zero di un CPT: che cosa si legge dopo ogni prova, finché il pontone è sul punto</a></li><li><a href="../../insights/che-cosa-decide-il-rappresentante-a-bordo/">Che cosa decide in giornata un rappresentante a bordo: il tratto da rifare prima di lasciare l’area</a></li><li><a href="../../insights/accettazione-della-mobilitazione/">L’accettazione della mobilitazione, voce per voce: le verifiche che non possono fallire</a></li><li><a href="../../insights/witnessing-di-una-calibrazione/">Il witnessing di una calibrazione: che cosa si firma e che cosa si guarda</a></li></ul></div><div class="share"><span class="share-label">Condividi</span><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.clegar.it%2Finsights%2Fla-precisione-di-un-usbl%2F" target="_blank" rel="noopener">LinkedIn</a><a class="share-btn" href="mailto:?subject=Lo%200%2C2%25%20della%20distanza%20obliqua%3A%20che%20cosa%20promette%20la%20precisione%20di%20un%20USBL&amp;body=Lo%200%2C2%25%20della%20distanza%20obliqua%3A%20che%20cosa%20promette%20la%20precisione%20di%20un%20USBL%0Ahttps%3A%2F%2Fwww.clegar.it%2Finsights%2Fla-precisione-di-un-usbl%2F">Email</a><button class="share-btn" type="button" data-share-url="https://www.clegar.it/insights/la-precisione-di-un-usbl/" data-share-title="Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL">Copia link</button></div>
+    <a class="art-back" href="../../insights/">&larr; Tutti gli articoli</a>
+  </div></div>
+</section>
+</main>
+<footer class="foot">
+  <img class="foot-mark" src="../../assets/mark.png" alt="">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <img class="foot-word" src="../../assets/logo-white.png" alt="CLEGAR">
+        <p class="it">Consulenza indipendente in geoscienze marine, gestione progetti e assurance tecnica per l'offshore.</p>
+        
+      </div>
+      <div>
+        <h5 class="it">Servizi</h5>
+        <nav class="foot-nav">
+          <a href="../../geoscienze-marine/">Marine Geoscience</a>
+          <a href="../../project-management/">Project Management</a>
+          <a href="../../technical-advisory/">Technical Advisory &amp; Assurance</a>
+          <a href="../../owners-engineering/">Owner's Engineering</a>
+          <a href="../../operational-excellence/">Operational Excellence</a>
+        </nav>
+      </div>
+      <div>
+        <h5 class="it">Contatti</h5>
+        <p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+        <p><a href="https://www.linkedin.com/company/clegar" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> CLEGAR S.r.l. – P.IVA/VAT 07422540828</span>
+      <span><a class="it" href="../../privacy/">Privacy e cookie</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

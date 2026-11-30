@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USBL accuracy figures | Insights</title>
+<meta name="description" content="Why the same declared USBL accuracy meets or breaks a 95% tolerance depending on the statistic it is written in, how to convert it, and what to ask for in the specification and check on board.">
+<link rel="canonical" href="https://www.clegar.it/en/insights/usbl-accuracy-figure/">
+<link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/la-precisione-di-un-usbl/">
+<link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/usbl-accuracy-figure/">
+<link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/la-precisione-di-un-usbl/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CLEGAR">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="USBL accuracy figures | Insights">
+<meta property="og:description" content="Why the same declared USBL accuracy meets or breaks a 95% tolerance depending on the statistic it is written in, how to convert it, and what to ask for in the specification and check on board.">
+<meta property="og:url" content="https://www.clegar.it/en/insights/usbl-accuracy-figure/">
+<meta property="og:image" content="https://www.clegar.it/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="USBL accuracy figures | Insights">
+<meta name="twitter:description" content="Why the same declared USBL accuracy meets or breaks a 95% tolerance depending on the statistic it is written in, how to convert it, and what to ask for in the specification and check on board.">
+<meta name="twitter:image" content="https://www.clegar.it/assets/og.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B2545">
+<!-- Google Search Console: sostituire con il proprio codice di verifica -->
+<!-- <meta name="google-site-verification" content="INCOLLA_QUI_IL_CODICE"> -->
+<link rel="icon" href="../../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"0.2% of slant range: what a USBL accuracy figure promises","description":"Why the same declared USBL accuracy meets or breaks a 95% tolerance depending on the statistic it is written in, how to convert it, and what to ask for in the specification and check on board.","datePublished":"2026-11-30","dateModified":"2026-11-30","inLanguage":"en","author":{"@type":"Organization","name":"CLEGAR","url":"https://www.clegar.it/"},"publisher":{"@id":"https://www.clegar.it/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.clegar.it/en/insights/usbl-accuracy-figure/"},"image":"https://www.clegar.it/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.clegar.it/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.clegar.it/en/insights/"},{"@type":"ListItem","position":3,"name":"0.2% of slant range: what a USBL accuracy figure promises","item":"https://www.clegar.it/en/insights/usbl-accuracy-figure/"}]}</script>
+
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" aria-label="CLEGAR" href="../../../">
+      <img src="../../../assets/logo.png" alt="CLEGAR — Marine Geoscience &amp; Offshore Advisory">
+    </a>
+    <div class="masthead-meta">
+      <a class="hide-sm" href="mailto:info@clegar.it">info@clegar.it</a>
+      <div class="langsw" role="group" aria-label="Language / Lingua">
+        <a href="../../../insights/" hreflang="it">IT</a><a href="../../../en/insights/" aria-current="true">EN</a></div>
+      <a class="btn-contact" href="../../../en/contact/">
+        <span class="en">Talk to us</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="tabbar" aria-label="Main navigation">
+  <div class="tabbar-inner">
+    <a class="tab" href="../../../en/">Home</a>
+    <a class="tab" href="../../../en/marine-geoscience/">Marine Geoscience</a>
+    <a class="tab" href="../../../en/project-management/">Project Management</a>
+    <a class="tab" href="../../../en/technical-advisory/">Technical Advisory</a>
+    <a class="tab" href="../../../en/owners-engineering/">Owner's Engineering</a>
+    <a class="tab" href="../../../en/operational-excellence/">Operational Excellence</a>
+    <a class="tab" href="../../../en/insights/" aria-current="page">Insights</a>
+    <a class="tab" href="../../../en/contact/">Contact</a>
+  </div>
+</nav>
+<main id="main">
+<section class="page">
+  <div class="svc-hero"><div class="wrap">
+<div class="art-meta"><time datetime="2026-11-30">30 November 2026</time><a href="../../../en/owners-engineering/">Owner's Engineering</a></div><h1>0.2% of slant range: what a USBL accuracy figure promises</h1>
+  </div></div>
+  <div class="band band-white band-pad"><div class="wrap">
+    <div class="article">
+<p class="lede">The specification asks for the position of the towed vehicle with a horizontal uncertainty of 5 m at 95%. The proposal declares a USBL with an accuracy of 0.2% of slant range: at 1,800 m that is 3.6 m, and the check seems done. But if that 0.2% is a CEP50 – the radius containing half of the positions – the same system gives 7.5 m at 95%, and the tolerance breaks at around 800 m of water depth.</p>
+
+<p>This article shows what an accuracy expressed as a percentage of slant range actually says, how to bring it to 95%, which objections come up when it is asked for, what to check on board and what to write into the specification.</p>
+
+<h2>What a percentage of slant range says</h2>
+
+<p>A USBL measures the range and direction of the target from a transducer mounted under the hull. Range is measured well – a widely used datasheet states 20 mm – while an error in direction, which is an angle, moves the computed position by an amount proportional to the range. That is why accuracy is stated as a percentage of slant range, the straight-line distance between transducer and target: 0.2% means 2 m at 1,000 m.</p>
+
+<p>The percentage alone, however, is not a complete figure. A horizontal position error is a cloud of points around the true position, and a radius says something only together with the share of points it contains. Datasheets do not all use the same statistic. One states absolute accuracy as CEP50, the radius containing 50% of the positions. Another states repeatability as 1 DRMS, the root mean square horizontal error, and next to it the same value as 1 sigma: 0.2% and 0.14%, in a ratio of about √2, which is the ratio between DRMS and sigma per axis. The specification, like IHO S-44, works at 95% instead.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Statistic declared</th><th class="num">Positions within the radius</th><th class="num">Factor to convert to 95%</th></tr>
+</thead>
+<tbody>
+<tr><td>sigma per axis</td><td class="num">39.3%</td><td class="num">2.45</td></tr>
+<tr><td>CEP50</td><td class="num">50.0%</td><td class="num">2.08</td></tr>
+<tr><td>1 DRMS</td><td class="num">63.2%</td><td class="num">1.73</td></tr>
+<tr><td>2 DRMS</td><td class="num">98.2%</td><td class="num">0.87</td></tr>
+<tr><td>radius at 95%</td><td class="num">95.0%</td><td class="num">1.00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The factors hold for a circular error – normal distribution, same spread in every direction – and all follow from one formula: the share of positions within a radius of k times sigma is 1 − e<sup>−k²/2</sup>. The same “0.2%” can therefore mean, at 95%, 0.17% or 0.49% of slant range, depending on the statistic it was written in.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from real projects.</p>
+
+<p>A geophysical survey of a 60 km cable route descending at a constant gradient from 200 to 1,200 m of water depth. Side scan and sub-bottom profiler are on a vehicle towed close to the seabed, positioned by the vessel's USBL. With the layback needed to keep the vehicle at working altitude, in the example the slant range is one and a half times the water depth: 1,800 m at the deep end of the route. The specification asks for 5 m at 95%. The proposal declares 0.2% of slant range without saying in which statistic, and the system's datasheet gives it as CEP50.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Water depth (m)</th><th class="num">Slant range (m)</th><th class="num">0.2% read as 95% (m)</th><th class="num">0.2% as CEP50, at 95% (m)</th><th class="num">Elongated error, at 95% (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">400</td><td class="num">600</td><td class="num">1.20</td><td class="num">2.49</td><td class="num">3.49</td></tr>
+<tr><td class="num">600</td><td class="num">900</td><td class="num">1.80</td><td class="num">3.74</td><td class="num">5.23</td></tr>
+<tr><td class="num">800</td><td class="num">1,200</td><td class="num">2.40</td><td class="num">4.99</td><td class="num">6.97</td></tr>
+<tr><td class="num">1,000</td><td class="num">1,500</td><td class="num">3.00</td><td class="num">6.24</td><td class="num">8.72</td></tr>
+<tr><td class="num">1,200</td><td class="num">1,800</td><td class="num">3.60</td><td class="num">7.48</td><td class="num">10.46</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Read as 95%, the 0.2% meets 5 m along the whole route, and would meet it down to 1,667 m of water depth. Read as what the datasheet states, it meets it up to a slant range of 1,203 m, that is down to about 800 m of water depth, which the route reaches at kilometre 36. The last 23.9 km stay out of tolerance.</p>
+
+<div class="pull"><strong>24 km</strong><span>the stretch of route out of tolerance when the same 0.2% is read as CEP50 rather than at 95%</span></div>
+
+<p>The last column removes the assumption of a circular error. With a long layback the target sits low on the horizon as seen from the transducer: an error in the elevation angle moves the horizontal position little, while an error in horizontal direction moves it in full. The cloud stretches across the line joining vessel and vehicle. In the limit of an error entirely along one axis, the factor between CEP50 and 95% rises from 2.08 to 2.91, and the limit falls to 574 m of water depth: 37.6 km out of tolerance. The circular case is therefore the most favourable to the contractor, not the most cautious.</p>
+
+<h2>Heading, which the percentage may not contain</h2>
+
+<p>Turning a direction measured at the transducer into coordinates requires the orientation of the transducer: heading, roll and pitch. A heading error rotates the target position around the transducer, and moves it by the horizontal distance multiplied by the angular error: 0.1° at a horizontal distance of 1,000 m is 1.75 m. Whether the declared percentage includes the attitude sensors or assumes them perfect depends on the datasheet, and has to be asked in writing. It matters because that error is not random: along a line it stays constant, and averaging more positions does not reduce it.</p>
+
+<h2>The objections</h2>
+
+<p>The first: 0.2% is a cautious figure, and in the field the system does better. The datasheets themselves tie the figure to precise conditions: one of the widely used ones states it in vertical geometry and at a given signal-to-noise ratio. A route with a long layback is not in vertical geometry, and the noise of a vessel under way lowers the signal-to-noise ratio. In the field the system may do better or worse; the way to know is to measure, not to presume.</p>
+
+<p>The second: the sea check proved it, the positions on a stationary transponder all fall within a metre. The spread around the mean is repeatability, which datasheets indeed state separately from absolute accuracy. A constant error – heading, transducer alignment, sound velocity – shifts the whole cloud without widening it. It is the same limit already seen in mobilisation acceptance: a constant error cannot be seen by comparing the measurement with itself. Absolute accuracy requires an independent reference, such as the known position of the transponder.</p>
+
+<p>The third: 95% is not the convention in which the industry writes USBL datasheets. That may be so; but the specification has to say one thing, and someone has to do the conversion. The one best placed to do it is whoever knows the system, that is the contractor, in the proposal, where the client can still compare it with the competitors'.</p>
+
+<p>The fourth: just shorten the layback. That is indeed the remedy. But a shorter layback is obtained by slowing down or weighting the tow, and it changes daily production, hence the duration of the deep stretch. It is a schedule parameter: it has to be decided in the proposal, not discovered on board at kilometre 36.</p>
+
+<h2>What is checked on board</h2>
+
+<p>Slant range changes along the route with water depth, and along the same line with speed and current, which lengthen or shorten the layback. The client representative reads it every day in the line log and compares it with the limit declared in the proposal: 1,203 m in the example. A stretch acquired beyond the limit does not necessarily have to be rerun – that depends on what the specification provides for the case – but it has to be flagged on the day it is acquired, while the vessel is still on the route, and not in the final report.</p>
+
+<h2>What to ask for in the specification</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The statistic next to every figure.</strong><span class="t"> Every positioning accuracy with the statistic it is expressed in – CEP50, DRMS, sigma, 95% – separating repeatability from absolute accuracy, and with the conditions under which it holds.</span></span></li>
+  <li><span class="k">02</span><span><strong>The conversion to 95%, done by the contractor.</strong><span class="t"> The error budget of the towed vehicle position at 95%, with the acoustic, heading and attitude terms, and with the assumption on the shape of the error.</span></span></li>
+  <li><span class="k">03</span><span><strong>The maximum slant range.</strong><span class="t"> The value beyond which the tolerance is no longer met, and the layback and speed with which the contractor plans to stay below it on the deepest stretch.</span></span></li>
+  <li><span class="k">04</span><span><strong>Slant range recorded.</strong><span class="t"> For every position, in the delivered data and in the daily log, so that the check on board is a reading and not an estimate.</span></span></li>
+  <li><span class="k">05</span><span><strong>Verification at working range.</strong><span class="t"> A check of absolute accuracy against an independent reference, at the slant range of the deepest stretches and not only at that of the calibration.</span></span></li>
+  <li><span class="k">06</span><span><strong>What happens beyond the limit.</strong><span class="t"> Whether the stretch is rerun, accepted with a declared tolerance or acquired by another method, decided before sailing.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>An accuracy expressed as a percentage of slant range is not a property of the system to set beside the tolerance: it grows with range, and the tolerance cuts it at a precise point. Where it cuts depends on the statistic the figure is written in. Asking for that statistic in the proposal turns a line of a datasheet into an operating limit, which on board is read every day in the line log.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, Edition 6.2.0, October 2024: uncertainties expressed at the 95% confidence level.</li>
+  <li>IMCA S 017, <em>Guidance on vessel USBL systems for use in offshore survey, positioning and DP operations</em>, Rev. 1.1, April 2024: specification, achievable accuracy and acceptance of vessel USBL systems.</li>
+  <li>IOGP Report 624-01, <em>Common industry technical specification for the calibration and verification of USBL positioning systems</em>, version 1.0, December 2019.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR represents clients on board and on the quay, and reads proposals before they become contracts. If you are writing the positioning requirements for a deep-water campaign, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+</div>
+    <div class="artnext"><h2>Service line</h2><ul><li><a href="../../../en/owners-engineering/">Owner's Engineering</a></li></ul><h2>More on this topic</h2><ul><li><a href="../../../en/insights/cpt-zero-drift/">Zero drift in a CPT: what to read after every test, while the pontoon is still on location</a></li><li><a href="../../../en/insights/what-the-client-representative-decides-on-board/">What a client representative decides on board within the day: the segment to rerun before leaving the area</a></li><li><a href="../../../en/insights/mobilisation-acceptance/">Mobilisation acceptance, item by item: the checks that cannot fail</a></li><li><a href="../../../en/insights/witnessing-a-calibration/">Witnessing a calibration: what you sign and what you look at</a></li></ul></div><div class="share"><span class="share-label">Share</span><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.clegar.it%2Fen%2Finsights%2Fusbl-accuracy-figure%2F" target="_blank" rel="noopener">LinkedIn</a><a class="share-btn" href="mailto:?subject=0.2%25%20of%20slant%20range%3A%20what%20a%20USBL%20accuracy%20figure%20promises&amp;body=0.2%25%20of%20slant%20range%3A%20what%20a%20USBL%20accuracy%20figure%20promises%0Ahttps%3A%2F%2Fwww.clegar.it%2Fen%2Finsights%2Fusbl-accuracy-figure%2F">Email</a><button class="share-btn" type="button" data-share-url="https://www.clegar.it/en/insights/usbl-accuracy-figure/" data-share-title="0.2% of slant range: what a USBL accuracy figure promises">Copy link</button></div>
+    <a class="art-back" href="../../../en/insights/">&larr; All articles</a>
+  </div></div>
+</section>
+</main>
+<footer class="foot">
+  <img class="foot-mark" src="../../../assets/mark.png" alt="">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <img class="foot-word" src="../../../assets/logo-white.png" alt="CLEGAR">
+        
+        <p class="en">Independent consultancy in marine geoscience, project management and technical assurance for offshore.</p>
+      </div>
+      <div>
+        <h5 class="en">Services</h5>
+        <nav class="foot-nav">
+          <a href="../../../en/marine-geoscience/">Marine Geoscience</a>
+          <a href="../../../en/project-management/">Project Management</a>
+          <a href="../../../en/technical-advisory/">Technical Advisory &amp; Assurance</a>
+          <a href="../../../en/owners-engineering/">Owner's Engineering</a>
+          <a href="../../../en/operational-excellence/">Operational Excellence</a>
+        </nav>
+      </div>
+      <div>
+        <h5 class="en">Contact</h5>
+        <p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+        <p><a href="https://www.linkedin.com/company/clegar" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> CLEGAR S.r.l. – P.IVA/VAT 07422540828</span>
+      <span><a class="en" href="../../../en/privacy/">Privacy and cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../../assets/site.js" defer></script>
+</body>
+</html>

@@ -1100,3 +1100,59 @@ target on the whole campaign, not per component.
 https://www.clegar.it/en/insights/how-many-spares-on-board/
 
 #offshore #marinesurvey #operationalexcellence #offshorewind #reliability
+
+---
+
+## La precisione di un USBL – 30 novembre 2026
+
+### Italiano
+
+La specifica chiede 5 m al 95%. L'offerta dichiara un USBL allo 0,2% della
+distanza obliqua. Il confronto sembra immediato, e non lo è.
+
+Una percentuale della distanza obliqua è un raggio, e un raggio dice
+qualcosa solo insieme alla quota di posizioni che contiene. Le schede
+tecniche usano statistiche diverse: CEP50, il raggio che contiene metà delle
+posizioni; DRMS; sigma. La specifica ragiona al 95%, e fra un CEP50 e il 95%
+c'è un fattore 2,08 anche nel caso più favorevole.
+
+In un esempio sintetico, un tracciato di 60 km che scende da 200 a 1.200 m
+di profondità: letto come 95%, lo 0,2% rispetta la tolleranza ovunque. Letto
+come il CEP50 che la scheda dichiara, lascia fuori tolleranza 24 km.
+
+Accorciare il layback è il rimedio, ma cambia la produzione giornaliera:
+è un parametro di programma, da decidere in offerta e non da scoprire a bordo.
+
+Nella specifica servono la statistica accanto a ogni numero, la conversione
+al 95% fatta dal contractor, la distanza obliqua massima e la distanza
+obliqua registrata per ogni posizione.
+
+https://www.clegar.it/insights/la-precisione-di-un-usbl/
+
+#offshore #marinesurvey #hydrography #positioning #offshorewind
+
+### English
+
+The specification asks for 5 m at 95%. The proposal declares a USBL at 0.2%
+of slant range. The comparison looks immediate, and it is not.
+
+A percentage of slant range is a radius, and a radius says something only
+together with the share of positions it contains. Datasheets use different
+statistics: CEP50, the radius containing half of the positions; DRMS; sigma.
+The specification works at 95%, and between a CEP50 and 95% there is a
+factor of 2.08 even in the most favourable case.
+
+In an illustrative example, a 60 km route descending from 200 to 1,200 m of
+water depth: read as 95%, the 0.2% meets the tolerance everywhere. Read as
+the CEP50 the datasheet states, it leaves 24 km out of tolerance.
+
+Shortening the layback is the remedy, but it changes daily production: it is
+a schedule parameter, to be decided in the proposal, not discovered on board.
+
+The specification needs the statistic next to every figure, the conversion
+to 95% done by the contractor, the maximum slant range, and the slant range
+recorded for every position.
+
+https://www.clegar.it/en/insights/usbl-accuracy-figure/
+
+#offshore #marinesurvey #hydrography #positioning #offshorewind

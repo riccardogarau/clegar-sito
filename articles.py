@@ -15,6 +15,244 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'precisione-usbl',
+        'topic': 'owners',
+        'date': '2026-11-30',
+        'slug': {'it': 'la-precisione-di-un-usbl',
+                 'en': 'usbl-accuracy-figure'},
+        'title': {
+            'it': 'Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL',
+            'en': '0.2% of slant range: what a USBL accuracy figure promises',
+        },
+        'meta_title': {
+            'it': 'La precisione di un USBL | Insights',
+            'en': 'USBL accuracy figures | Insights',
+        },
+        'desc': {
+            'it': ('Perché la stessa precisione dichiarata di un USBL rispetta o rompe una tolleranza al 95% '
+                   'secondo la statistica con cui è scritta, come si converte, e che cosa chiedere nella '
+                   'specifica e controllare a bordo.'),
+            'en': ('Why the same declared USBL accuracy meets or breaks a 95% tolerance depending on the '
+                   'statistic it is written in, how to convert it, and what to ask for in the specification '
+                   'and check on board.'),
+        },
+        'abstract': {
+            'it': ("L'offerta dichiara un USBL allo 0,2% della distanza obliqua, la specifica chiede 5 m al 95%. "
+                   'Letto come 95%, il numero copre tutto il tracciato. Letto come il CEP50 che la scheda '
+                   'tecnica dichiara, si ferma a 1.203 m di distanza obliqua e lascia fuori tolleranza 24 km '
+                   'di tracciato su 60.'),
+            'en': ('The proposal declares a USBL at 0.2% of slant range; the specification asks for 5 m at 95%. '
+                   'Read as 95%, the figure covers the whole route. Read as the CEP50 the datasheet states, it '
+                   'stops at a slant range of 1,203 m and leaves 24 km of route out of tolerance out of 60.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">La specifica chiede la posizione del veicolo trainato con un'incertezza orizzontale di 5 m al 95%. L'offerta dichiara un USBL con una precisione dello 0,2% della distanza obliqua: a 1.800 m fanno 3,6 m, e la verifica sembra fatta. Ma se quello 0,2% è un CEP50 – il raggio che contiene metà delle posizioni – al 95% lo stesso sistema dà 7,5 m, e la tolleranza si rompe già intorno agli 800 m di profondità.</p>
+
+<p>Questo articolo mostra che cosa dice davvero una precisione espressa in percentuale della distanza obliqua, come la si porta al 95%, quali obiezioni si sentono quando lo si chiede, che cosa controllare a bordo e che cosa scrivere nella specifica.</p>
+
+<h2>Che cosa dice una percentuale della distanza obliqua</h2>
+
+<p>Un USBL misura distanza e direzione del bersaglio da un'antenna montata sotto lo scafo. La distanza si misura bene – una scheda tecnica diffusa dichiara 20 mm – mentre un errore sulla direzione, che è un angolo, sposta la posizione calcolata di una quantità proporzionale alla distanza. Per questo la precisione si dichiara in percentuale della distanza obliqua, cioè della distanza in linea retta fra antenna e bersaglio: lo 0,2% vuol dire 2 m a 1.000 m.</p>
+
+<p>La percentuale da sola, però, non è un numero completo. L'errore di posizione in pianta è una nuvola di punti attorno alla posizione vera, e un raggio dice qualcosa soltanto insieme alla quota di punti che contiene. Le schede tecniche non usano tutte la stessa statistica. Una dichiara la precisione assoluta come CEP50, il raggio che contiene il 50% delle posizioni. Un'altra dichiara la ripetibilità come 1 DRMS, la radice dell'errore quadratico medio in pianta, e accanto lo stesso valore come 1 sigma: 0,2% e 0,14%, in rapporto di circa √2, che è il rapporto fra DRMS e sigma per asse. La specifica, come la S-44 dell'IHO, ragiona invece al 95%.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Statistica dichiarata</th><th class="num">Posizioni dentro il raggio</th><th class="num">Fattore per passare al 95%</th></tr>
+</thead>
+<tbody>
+<tr><td>sigma per asse</td><td class="num">39,3%</td><td class="num">2,45</td></tr>
+<tr><td>CEP50</td><td class="num">50,0%</td><td class="num">2,08</td></tr>
+<tr><td>1 DRMS</td><td class="num">63,2%</td><td class="num">1,73</td></tr>
+<tr><td>2 DRMS</td><td class="num">98,2%</td><td class="num">0,87</td></tr>
+<tr><td>raggio al 95%</td><td class="num">95,0%</td><td class="num">1,00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>I fattori valgono per un errore circolare – distribuzione normale, stessa dispersione in tutte le direzioni – e si ricavano da una sola formula: la quota di posizioni entro un raggio pari a k volte la sigma è 1 − e<sup>−k²/2</sup>. Lo stesso «0,2%» può quindi voler dire, al 95%, lo 0,17% o lo 0,49% della distanza obliqua, secondo la statistica con cui è stato scritto.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da progetti reali.</p>
+
+<p>Rilievo geofisico di un tracciato di cavo lungo 60 km, che scende con pendenza costante da 200 a 1.200 m di profondità. Side scan e sub-bottom profiler stanno su un veicolo trainato vicino al fondale, posizionato con l'USBL della nave. Con il layback che serve a tenere il veicolo alla quota di lavoro, nell'esempio la distanza obliqua vale una volta e mezza la profondità: 1.800 m in fondo al tracciato. La specifica chiede 5 m al 95%. L'offerta dichiara lo 0,2% della distanza obliqua senza dire con quale statistica, e la scheda tecnica del sistema lo dà come CEP50.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Profondità (m)</th><th class="num">Distanza obliqua (m)</th><th class="num">0,2% letto come 95% (m)</th><th class="num">0,2% come CEP50, al 95% (m)</th><th class="num">Errore allungato, al 95% (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">400</td><td class="num">600</td><td class="num">1,20</td><td class="num">2,49</td><td class="num">3,49</td></tr>
+<tr><td class="num">600</td><td class="num">900</td><td class="num">1,80</td><td class="num">3,74</td><td class="num">5,23</td></tr>
+<tr><td class="num">800</td><td class="num">1.200</td><td class="num">2,40</td><td class="num">4,99</td><td class="num">6,97</td></tr>
+<tr><td class="num">1.000</td><td class="num">1.500</td><td class="num">3,00</td><td class="num">6,24</td><td class="num">8,72</td></tr>
+<tr><td class="num">1.200</td><td class="num">1.800</td><td class="num">3,60</td><td class="num">7,48</td><td class="num">10,46</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Letto come 95%, lo 0,2% rispetta i 5 m su tutto il tracciato, e li rispetterebbe fino a 1.667 m di profondità. Letto per quello che la scheda dichiara, li rispetta fino a una distanza obliqua di 1.203 m, cioè fino a circa 800 m di profondità, che il tracciato raggiunge al chilometro 36. Gli ultimi 23,9 km restano fuori tolleranza.</p>
+
+<div class="pull"><strong>24 km</strong><span>il tratto di tracciato fuori tolleranza quando lo stesso 0,2% si legge come CEP50 e non al 95%</span></div>
+
+<p>L'ultima colonna toglie l'assunzione dell'errore circolare. Con un layback lungo il bersaglio è basso sull'orizzonte visto dall'antenna: un errore sull'angolo di elevazione sposta poco la posizione in pianta, mentre un errore sulla direzione orizzontale la sposta per intero. La nuvola si allunga di traverso rispetto alla congiungente fra nave e veicolo. Al limite di un errore tutto su un asse, il fattore fra CEP50 e 95% sale da 2,08 a 2,91, e il limite scende a 574 m di profondità: 37,6 km fuori tolleranza. Il caso circolare è quindi il più favorevole al contractor, non il più prudente.</p>
+
+<h2>L'heading, che la percentuale può non contenere</h2>
+
+<p>Per trasformare una direzione misurata dall'antenna in coordinate serve l'orientamento dell'antenna: heading, rollio e beccheggio. Un errore di heading ruota la posizione del bersaglio attorno all'antenna, e la sposta di una quantità pari alla distanza orizzontale moltiplicata per l'errore angolare: 0,1° a 1.000 m di distanza orizzontale sono 1,75 m. Se la percentuale dichiarata comprenda i sensori di assetto o li presupponga perfetti dipende dalla scheda, e va chiesto per iscritto. Conta perché quell'errore non è casuale: lungo una linea resta costante, e mediare più posizioni non lo riduce.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: lo 0,2% è un valore prudente, in campo si fa meglio. Le schede stesse legano il valore a condizioni precise: una di quelle diffuse lo dichiara in geometria verticale e con un rapporto segnale/rumore assegnato. Un tracciato con layback lungo non è in geometria verticale, e il rumore della nave in navigazione abbassa il rapporto segnale/rumore. In campo si può fare meglio o peggio; lo si sa misurando, non presumendo.</p>
+
+<p>La seconda: la verifica in mare lo ha dimostrato, le posizioni su un transponder fermo stanno tutte entro un metro. La dispersione attorno alla media è ripetibilità, che infatti le schede dichiarano separata dalla precisione assoluta. Un errore costante – heading, allineamento dell'antenna, velocità del suono – sposta tutta la nuvola senza allargarla. È lo stesso limite già visto nell'accettazione della mobilitazione: un errore costante non si vede confrontando la misura con sé stessa. La precisione assoluta richiede un riferimento indipendente, come la posizione nota del transponder.</p>
+
+<p>La terza: il 95% non è la convenzione con cui il settore scrive le schede degli USBL. Può darsi; ma la specifica deve dire una cosa sola, e la conversione la deve fare qualcuno. Chi la fa meglio è chi conosce il sistema, cioè il contractor, in offerta, dove il committente può ancora confrontarla con quella dei concorrenti.</p>
+
+<p>La quarta: basta accorciare il layback. È il rimedio, infatti. Ma un layback più corto si ottiene rallentando o appesantendo il traino, e cambia la produzione giornaliera, quindi la durata del tratto profondo. È un parametro di programma: va deciso in offerta, non scoperto a bordo al chilometro 36.</p>
+
+<h2>Che cosa si controlla a bordo</h2>
+
+<p>La distanza obliqua cambia lungo il tracciato con la profondità, e lungo la stessa linea con velocità e corrente, che allungano o accorciano il layback. Il rappresentante del committente la legge ogni giorno nel registro delle linee e la confronta con il limite dichiarato in offerta: 1.203 m nell'esempio. Un tratto acquisito oltre il limite non è per forza da rifare – dipende da che cosa la specifica prevede per quel caso – ma va segnalato nel giorno in cui viene acquisito, quando la nave è ancora sul tracciato, e non nel report finale.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>La statistica accanto a ogni numero.</strong><span class="t"> Ogni precisione di posizionamento con la statistica in cui è espressa – CEP50, DRMS, sigma, 95% – distinguendo ripetibilità e precisione assoluta, e con le condizioni in cui vale.</span></span></li>
+  <li><span class="k">02</span><span><strong>La conversione al 95%, fatta dal contractor.</strong><span class="t"> Il bilancio d'errore della posizione del veicolo trainato al 95%, con i termini acustici, di heading e di assetto, e con l'assunzione sulla forma dell'errore.</span></span></li>
+  <li><span class="k">03</span><span><strong>La distanza obliqua massima.</strong><span class="t"> Il valore oltre il quale la tolleranza non è più rispettata, e il layback e la velocità con cui il contractor prevede di restarci sotto nel tratto più profondo.</span></span></li>
+  <li><span class="k">04</span><span><strong>La distanza obliqua registrata.</strong><span class="t"> Per ogni posizione, nel dato consegnato e nel registro giornaliero, così che il controllo a bordo sia una lettura e non una stima.</span></span></li>
+  <li><span class="k">05</span><span><strong>La verifica alla distanza di lavoro.</strong><span class="t"> Una verifica della precisione assoluta contro un riferimento indipendente, alla distanza obliqua dei tratti più profondi e non soltanto a quella della calibrazione.</span></span></li>
+  <li><span class="k">06</span><span><strong>Che cosa succede oltre il limite.</strong><span class="t"> Se il tratto si rifà, si accetta con una tolleranza dichiarata o si acquisisce con un altro metodo, deciso prima della partenza.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Una precisione in percentuale della distanza obliqua non è una proprietà del sistema da mettere accanto alla tolleranza: cresce con la distanza, e la tolleranza la taglia in un punto preciso. Dove la taglia dipende dalla statistica con cui il numero è scritto. Chiedere quella statistica in offerta trasforma una riga di scheda tecnica in un limite operativo, che a bordo si legge ogni giorno nel registro delle linee.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, edizione 6.2.0, ottobre 2024: incertezze espresse al livello di confidenza del 95%.</li>
+  <li>IMCA S 017, <em>Guidance on vessel USBL systems for use in offshore survey, positioning and DP operations</em>, Rev. 1.1, aprile 2024: specifica, accuratezza ottenibile e accettazione dei sistemi USBL di bordo.</li>
+  <li>IOGP Report 624-01, <em>Common industry technical specification for the calibration and verification of USBL positioning systems</em>, versione 1.0, dicembre 2019.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rappresenta i committenti a bordo e in banchina, e legge le offerte prima che diventino contratti. Se state scrivendo i requisiti di posizionamento di una campagna in acque profonde, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The specification asks for the position of the towed vehicle with a horizontal uncertainty of 5 m at 95%. The proposal declares a USBL with an accuracy of 0.2% of slant range: at 1,800 m that is 3.6 m, and the check seems done. But if that 0.2% is a CEP50 – the radius containing half of the positions – the same system gives 7.5 m at 95%, and the tolerance breaks at around 800 m of water depth.</p>
+
+<p>This article shows what an accuracy expressed as a percentage of slant range actually says, how to bring it to 95%, which objections come up when it is asked for, what to check on board and what to write into the specification.</p>
+
+<h2>What a percentage of slant range says</h2>
+
+<p>A USBL measures the range and direction of the target from a transducer mounted under the hull. Range is measured well – a widely used datasheet states 20 mm – while an error in direction, which is an angle, moves the computed position by an amount proportional to the range. That is why accuracy is stated as a percentage of slant range, the straight-line distance between transducer and target: 0.2% means 2 m at 1,000 m.</p>
+
+<p>The percentage alone, however, is not a complete figure. A horizontal position error is a cloud of points around the true position, and a radius says something only together with the share of points it contains. Datasheets do not all use the same statistic. One states absolute accuracy as CEP50, the radius containing 50% of the positions. Another states repeatability as 1 DRMS, the root mean square horizontal error, and next to it the same value as 1 sigma: 0.2% and 0.14%, in a ratio of about √2, which is the ratio between DRMS and sigma per axis. The specification, like IHO S-44, works at 95% instead.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Statistic declared</th><th class="num">Positions within the radius</th><th class="num">Factor to convert to 95%</th></tr>
+</thead>
+<tbody>
+<tr><td>sigma per axis</td><td class="num">39.3%</td><td class="num">2.45</td></tr>
+<tr><td>CEP50</td><td class="num">50.0%</td><td class="num">2.08</td></tr>
+<tr><td>1 DRMS</td><td class="num">63.2%</td><td class="num">1.73</td></tr>
+<tr><td>2 DRMS</td><td class="num">98.2%</td><td class="num">0.87</td></tr>
+<tr><td>radius at 95%</td><td class="num">95.0%</td><td class="num">1.00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The factors hold for a circular error – normal distribution, same spread in every direction – and all follow from one formula: the share of positions within a radius of k times sigma is 1 − e<sup>−k²/2</sup>. The same “0.2%” can therefore mean, at 95%, 0.17% or 0.49% of slant range, depending on the statistic it was written in.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from real projects.</p>
+
+<p>A geophysical survey of a 60 km cable route descending at a constant gradient from 200 to 1,200 m of water depth. Side scan and sub-bottom profiler are on a vehicle towed close to the seabed, positioned by the vessel's USBL. With the layback needed to keep the vehicle at working altitude, in the example the slant range is one and a half times the water depth: 1,800 m at the deep end of the route. The specification asks for 5 m at 95%. The proposal declares 0.2% of slant range without saying in which statistic, and the system's datasheet gives it as CEP50.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Water depth (m)</th><th class="num">Slant range (m)</th><th class="num">0.2% read as 95% (m)</th><th class="num">0.2% as CEP50, at 95% (m)</th><th class="num">Elongated error, at 95% (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">400</td><td class="num">600</td><td class="num">1.20</td><td class="num">2.49</td><td class="num">3.49</td></tr>
+<tr><td class="num">600</td><td class="num">900</td><td class="num">1.80</td><td class="num">3.74</td><td class="num">5.23</td></tr>
+<tr><td class="num">800</td><td class="num">1,200</td><td class="num">2.40</td><td class="num">4.99</td><td class="num">6.97</td></tr>
+<tr><td class="num">1,000</td><td class="num">1,500</td><td class="num">3.00</td><td class="num">6.24</td><td class="num">8.72</td></tr>
+<tr><td class="num">1,200</td><td class="num">1,800</td><td class="num">3.60</td><td class="num">7.48</td><td class="num">10.46</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Read as 95%, the 0.2% meets 5 m along the whole route, and would meet it down to 1,667 m of water depth. Read as what the datasheet states, it meets it up to a slant range of 1,203 m, that is down to about 800 m of water depth, which the route reaches at kilometre 36. The last 23.9 km stay out of tolerance.</p>
+
+<div class="pull"><strong>24 km</strong><span>the stretch of route out of tolerance when the same 0.2% is read as CEP50 rather than at 95%</span></div>
+
+<p>The last column removes the assumption of a circular error. With a long layback the target sits low on the horizon as seen from the transducer: an error in the elevation angle moves the horizontal position little, while an error in horizontal direction moves it in full. The cloud stretches across the line joining vessel and vehicle. In the limit of an error entirely along one axis, the factor between CEP50 and 95% rises from 2.08 to 2.91, and the limit falls to 574 m of water depth: 37.6 km out of tolerance. The circular case is therefore the most favourable to the contractor, not the most cautious.</p>
+
+<h2>Heading, which the percentage may not contain</h2>
+
+<p>Turning a direction measured at the transducer into coordinates requires the orientation of the transducer: heading, roll and pitch. A heading error rotates the target position around the transducer, and moves it by the horizontal distance multiplied by the angular error: 0.1° at a horizontal distance of 1,000 m is 1.75 m. Whether the declared percentage includes the attitude sensors or assumes them perfect depends on the datasheet, and has to be asked in writing. It matters because that error is not random: along a line it stays constant, and averaging more positions does not reduce it.</p>
+
+<h2>The objections</h2>
+
+<p>The first: 0.2% is a cautious figure, and in the field the system does better. The datasheets themselves tie the figure to precise conditions: one of the widely used ones states it in vertical geometry and at a given signal-to-noise ratio. A route with a long layback is not in vertical geometry, and the noise of a vessel under way lowers the signal-to-noise ratio. In the field the system may do better or worse; the way to know is to measure, not to presume.</p>
+
+<p>The second: the sea check proved it, the positions on a stationary transponder all fall within a metre. The spread around the mean is repeatability, which datasheets indeed state separately from absolute accuracy. A constant error – heading, transducer alignment, sound velocity – shifts the whole cloud without widening it. It is the same limit already seen in mobilisation acceptance: a constant error cannot be seen by comparing the measurement with itself. Absolute accuracy requires an independent reference, such as the known position of the transponder.</p>
+
+<p>The third: 95% is not the convention in which the industry writes USBL datasheets. That may be so; but the specification has to say one thing, and someone has to do the conversion. The one best placed to do it is whoever knows the system, that is the contractor, in the proposal, where the client can still compare it with the competitors'.</p>
+
+<p>The fourth: just shorten the layback. That is indeed the remedy. But a shorter layback is obtained by slowing down or weighting the tow, and it changes daily production, hence the duration of the deep stretch. It is a schedule parameter: it has to be decided in the proposal, not discovered on board at kilometre 36.</p>
+
+<h2>What is checked on board</h2>
+
+<p>Slant range changes along the route with water depth, and along the same line with speed and current, which lengthen or shorten the layback. The client representative reads it every day in the line log and compares it with the limit declared in the proposal: 1,203 m in the example. A stretch acquired beyond the limit does not necessarily have to be rerun – that depends on what the specification provides for the case – but it has to be flagged on the day it is acquired, while the vessel is still on the route, and not in the final report.</p>
+
+<h2>What to ask for in the specification</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The statistic next to every figure.</strong><span class="t"> Every positioning accuracy with the statistic it is expressed in – CEP50, DRMS, sigma, 95% – separating repeatability from absolute accuracy, and with the conditions under which it holds.</span></span></li>
+  <li><span class="k">02</span><span><strong>The conversion to 95%, done by the contractor.</strong><span class="t"> The error budget of the towed vehicle position at 95%, with the acoustic, heading and attitude terms, and with the assumption on the shape of the error.</span></span></li>
+  <li><span class="k">03</span><span><strong>The maximum slant range.</strong><span class="t"> The value beyond which the tolerance is no longer met, and the layback and speed with which the contractor plans to stay below it on the deepest stretch.</span></span></li>
+  <li><span class="k">04</span><span><strong>Slant range recorded.</strong><span class="t"> For every position, in the delivered data and in the daily log, so that the check on board is a reading and not an estimate.</span></span></li>
+  <li><span class="k">05</span><span><strong>Verification at working range.</strong><span class="t"> A check of absolute accuracy against an independent reference, at the slant range of the deepest stretches and not only at that of the calibration.</span></span></li>
+  <li><span class="k">06</span><span><strong>What happens beyond the limit.</strong><span class="t"> Whether the stretch is rerun, accepted with a declared tolerance or acquired by another method, decided before sailing.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>An accuracy expressed as a percentage of slant range is not a property of the system to set beside the tolerance: it grows with range, and the tolerance cuts it at a precise point. Where it cuts depends on the statistic the figure is written in. Asking for that statistic in the proposal turns a line of a datasheet into an operating limit, which on board is read every day in the line log.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, Edition 6.2.0, October 2024: uncertainties expressed at the 95% confidence level.</li>
+  <li>IMCA S 017, <em>Guidance on vessel USBL systems for use in offshore survey, positioning and DP operations</em>, Rev. 1.1, April 2024: specification, achievable accuracy and acceptance of vessel USBL systems.</li>
+  <li>IOGP Report 624-01, <em>Common industry technical specification for the calibration and verification of USBL positioning systems</em>, version 1.0, December 2019.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR represents clients on board and on the quay, and reads proposals before they become contracts. If you are writing the positioning requirements for a deep-water campaign, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'ricambi-a-bordo',
         'topic': 'excellence',
         'date': '2026-11-27',
