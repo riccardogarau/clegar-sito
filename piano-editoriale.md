@@ -51,6 +51,7 @@ Già online, da non riprendere:
 | Il controllo a campione | Technical Advisory | limite superiore di un campione senza errori, regola del tre, campione in percentuale che limita il numero e non la quota, ISO 2859-1 (AQL, serie di lotti) contro ISO 2859-2 (LQ, lotto isolato), estrazione casuale del committente, errori trovati che non si correggono uno per uno, lotto per zona, campione dalla lista contro campione dall'area |
 | Un SPI che torna a 1 | Project Management | SPI che dopo la data di fine prevista diventa percentuale di completamento, earned schedule con SV(t) e SPI(t), soglia del recovery plan che smette di scattare, PD / SPI(t) come controllo della data del programma, earned schedule sul critical path, baseline aggiornata |
 | Quanti ricambi a bordo | Operational Excellence | «un ricambio per componente» contro esemplari installati, guasti di Poisson con m = n · T / MTBF, probabilità di fermo per mancanza del pezzo, giorni persi attesi in funzione del tempo di arrivo del pezzo, obiettivo sulla campagna ripartito sui componenti, MTBF del costruttore contro storia di flotta (IEC 61709), off-hire che sposta il costo e non la data, acquisizione degradata scritta in specifica |
+| La precisione di un USBL | Owner's Engineering | precisione in percentuale della distanza obliqua, statistica della scheda (CEP50, DRMS, sigma) contro tolleranza al 95%, fattori di conversione per errore circolare e allungato, distanza obliqua massima e layback come parametro di programma, heading come errore costante, ripetibilità contro precisione assoluta, distanza obliqua nel registro delle linee |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
@@ -86,7 +87,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   readiness review, che verifica ciò che c'è a bordo senza dimensionarlo; il
   calcolo sulla campagna usa l'aritmetica del merge bias e lo cita.)*
 
-### Owner's Engineering — 4 articoli pubblicati
+### Owner's Engineering — 5 articoli pubblicati
 - [x] Il witnessing di una calibrazione: che cosa si firma e che cosa si guarda — 2026-10-08
   *(tratta il patch test di roll e il residuo della passata di conferma: la
   verifica a tappeto della mobilitazione resta alla voce successiva, che
@@ -108,6 +109,17 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   mobilitazione, che verifica uno strumento contro un riferimento esterno, né
   la seconda opinione, che usava i CPT come riferimento per tarare una
   velocità.)*
+- [x] Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL — 2026-11-30
+  *(aggiunto il 2026-11-30: Owner's Engineering, Technical Advisory, Marine
+  Geoscience e Project Management erano a pari merito con quattro articoli,
+  vinceva Owner's Engineering per ordine, e non aveva voci in arretrato.
+  L'esempio è un tracciato di 60 km da 200 a 1.200 m di profondità: lo 0,2%
+  letto come CEP50 invece che al 95% lascia 24 km fuori da una tolleranza di
+  5 m. Non riprende il witnessing, che riguarda il patch test del multibeam,
+  né l'accettazione della mobilitazione, che verifica l'immersione dei
+  trasduttori, né il rappresentante a bordo, che riguarda la perdita delle
+  correzioni GNSS: qui si tratta della statistica con cui è scritta una
+  precisione acustica.)*
 
 ### Technical Advisory & Assurance — 4 articoli pubblicati
 - [x] La seconda opinione prima di firmare un'accettazione — 2026-10-09
