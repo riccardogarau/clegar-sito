@@ -1156,3 +1156,62 @@ recorded for every position.
 https://www.clegar.it/en/insights/usbl-accuracy-figure/
 
 #offshore #marinesurvey #hydrography #positioning #offshorewind
+
+---
+
+## Dune o artefatto di moto – 2 dicembre 2026
+
+### Italiano
+
+Un campo di dune alto 15 cm, conforme alla S-44 in ogni scandaglio. Il
+ground model lo riporta come fondale mobile. Il fondale, però, è piatto.
+
+Un multibeam misura la profondità dal trasduttore, che sale e scende con la
+nave. Se la compensazione del moto lascia un residuo, il residuo ha il ritmo
+con cui la nave incontra le onde, e disegna bande perpendicolari alla rotta
+a passo regolare: sulla griglia sembrano creste.
+
+Un esempio sintetico lo mostra. Ondulazioni di 15 cm, un quinto della
+tolleranza verticale: ogni punto è conforme, e il QC lo dice correttamente.
+Ma la tolleranza limita l'errore di un punto, mentre l'interpretazione legge
+la forma.
+
+La prova è geometrica. Una duna vera ha lo stesso passo nei due versi della
+stessa linea, e un solo orientamento. Un artefatto di moto cambia passo con
+il verso della nave, e resta perpendicolare alla rotta anche sulla linea
+trasversale.
+
+Nella griglia finale la prova non c'è più: servono le superfici per linea,
+una coppia di linee reciproche, una trasversale e il dato del sensore di
+moto.
+
+https://www.clegar.it/insights/dune-o-artefatto-di-moto/
+
+#offshore #marinesurvey #hydrography #multibeam #offshorewind
+
+### English
+
+A dune field 15 cm high, compliant with S-44 at every sounding. The ground
+model reports it as mobile seabed. The seabed, however, is flat.
+
+A multibeam measures depth from the transducer, which rises and falls with
+the vessel. If motion compensation leaves a residual, the residual keeps the
+rhythm at which the vessel meets the waves, and draws bands perpendicular to
+the track at a regular spacing: on the grid they look like crests.
+
+An illustrative example shows it. Undulations of 15 cm, one fifth of the
+vertical tolerance: every point is compliant, and the QC correctly says so.
+But the tolerance limits the error of a point, while interpretation reads
+the shape.
+
+The test is geometric. A real dune has the same spacing in both directions
+of the same line, and a single orientation. A motion artefact changes
+spacing with the vessel's direction, and stays perpendicular to the track
+on the cross line too.
+
+In the final grid the evidence is gone: what is needed is surfaces per line,
+a pair of reciprocal lines, a cross line and the motion sensor data.
+
+https://www.clegar.it/en/insights/dunes-or-motion-artefact/
+
+#offshore #marinesurvey #hydrography #multibeam #offshorewind

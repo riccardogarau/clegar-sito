@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dunes or motion artefact | Insights</title>
+<meta name="description" content="How a heave residual at the wave encounter period draws a field of dunes on multibeam data that meets the tolerance, the reciprocal-line test that tells it from a real seabed, and what to ask for in the specification.">
+<link rel="canonical" href="https://www.clegar.it/en/insights/dunes-or-motion-artefact/">
+<link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/dune-o-artefatto-di-moto/">
+<link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/dunes-or-motion-artefact/">
+<link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/dune-o-artefatto-di-moto/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CLEGAR">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Dunes or motion artefact | Insights">
+<meta property="og:description" content="How a heave residual at the wave encounter period draws a field of dunes on multibeam data that meets the tolerance, the reciprocal-line test that tells it from a real seabed, and what to ask for in the specification.">
+<meta property="og:url" content="https://www.clegar.it/en/insights/dunes-or-motion-artefact/">
+<meta property="og:image" content="https://www.clegar.it/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dunes or motion artefact | Insights">
+<meta name="twitter:description" content="How a heave residual at the wave encounter period draws a field of dunes on multibeam data that meets the tolerance, the reciprocal-line test that tells it from a real seabed, and what to ask for in the specification.">
+<meta name="twitter:image" content="https://www.clegar.it/assets/og.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B2545">
+<!-- Google Search Console: sostituire con il proprio codice di verifica -->
+<!-- <meta name="google-site-verification" content="INCOLLA_QUI_IL_CODICE"> -->
+<link rel="icon" href="../../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Dunes or artefact: undulations that follow the vessel instead of the seabed","description":"How a heave residual at the wave encounter period draws a field of dunes on multibeam data that meets the tolerance, the reciprocal-line test that tells it from a real seabed, and what to ask for in the specification.","datePublished":"2026-12-02","dateModified":"2026-12-02","inLanguage":"en","author":{"@type":"Organization","name":"CLEGAR","url":"https://www.clegar.it/"},"publisher":{"@id":"https://www.clegar.it/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.clegar.it/en/insights/dunes-or-motion-artefact/"},"image":"https://www.clegar.it/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.clegar.it/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.clegar.it/en/insights/"},{"@type":"ListItem","position":3,"name":"Dunes or artefact: undulations that follow the vessel instead of the seabed","item":"https://www.clegar.it/en/insights/dunes-or-motion-artefact/"}]}</script>
+
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" aria-label="CLEGAR" href="../../../">
+      <img src="../../../assets/logo.png" alt="CLEGAR — Marine Geoscience &amp; Offshore Advisory">
+    </a>
+    <div class="masthead-meta">
+      <a class="hide-sm" href="mailto:info@clegar.it">info@clegar.it</a>
+      <div class="langsw" role="group" aria-label="Language / Lingua">
+        <a href="../../../insights/" hreflang="it">IT</a><a href="../../../en/insights/" aria-current="true">EN</a></div>
+      <a class="btn-contact" href="../../../en/contact/">
+        <span class="en">Talk to us</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="tabbar" aria-label="Main navigation">
+  <div class="tabbar-inner">
+    <a class="tab" href="../../../en/">Home</a>
+    <a class="tab" href="../../../en/marine-geoscience/">Marine Geoscience</a>
+    <a class="tab" href="../../../en/project-management/">Project Management</a>
+    <a class="tab" href="../../../en/technical-advisory/">Technical Advisory</a>
+    <a class="tab" href="../../../en/owners-engineering/">Owner's Engineering</a>
+    <a class="tab" href="../../../en/operational-excellence/">Operational Excellence</a>
+    <a class="tab" href="../../../en/insights/" aria-current="page">Insights</a>
+    <a class="tab" href="../../../en/contact/">Contact</a>
+  </div>
+</nav>
+<main id="main">
+<section class="page">
+  <div class="svc-hero"><div class="wrap">
+<div class="art-meta"><time datetime="2026-12-02">2 December 2026</time><a href="../../../en/technical-advisory/">Technical Advisory</a></div><h1>Dunes or artefact: undulations that follow the vessel instead of the seabed</h1>
+  </div></div>
+  <div class="band band-white band-pad"><div class="wrap">
+    <div class="article">
+<p class="lede">The interpretation report describes a field of dunes along 3 km of route: parallel crests, a spacing between 13 and 21 m, a height of 15 cm. The data is compliant with S-44, the ground model reports the area as mobile seabed, and the installation designer asks for a mobility study and a repeat survey. But the same undulations, read line by line, change spacing with the direction in which the vessel was sailing. A seabed does not know which way the vessel measuring it is coming from.</p>
+
+<p>This article shows how a residual of the vessel's motion becomes a seabed form, the geometric test that tells it from a real dune, why the tolerance does not stop it, which objections come up and what to ask for in the specification.</p>
+
+<h2>Where an undulation that is not there comes from</h2>
+
+<p>A multibeam measures depth relative to the transducer, and the transducer rises and falls with the vessel. The motion sensor measures that movement and processing subtracts it. If the subtraction is not perfect – a badly set heave filter, a latency between sensor and sounder, a wrong lever arm – a residual remains, and the residual keeps the rhythm of the vessel's motion. In the industry these signatures are commonly called “wobbles”, and Hughes Clarke describes them as errors that vary with the periods of the wave spectrum.</p>
+
+<p>A heave residual shifts the whole ping up or down, and so draws on the seabed bands perpendicular to the track that run across the whole swath. The distance between two bands is the distance the vessel covers while the motion completes one cycle: speed multiplied by the encounter period, that is the period at which the vessel meets the wave crests. On the grid the bands look like parallel crests at a regular spacing: they look like a field of dunes.</p>
+
+<p>The encounter period is not the wave period. A vessel heading into the sea meets the crests more often, one with the sea astern less often. In deep water a wave of period T has length L = gT²/2π and travels at speed c = L/T. A vessel sailing at speed V along the direction of propagation meets it with period L/(c + V) when heading into the sea and L/(c − V) with the sea astern. Across the sea the encounter period stays T.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from real projects.</p>
+
+<p>A multibeam survey of a cable route in 45 m of water, with main lines running NW–SE and cross lines running NE–SW. During acquisition there is a swell from the north-west with a period of 7 s. At that depth it is a deep-water wave – its length, 76.5 m, is less than twice the water depth – and it travels at 10.9 m/s. The vessel acquires at 4.5 knots, that is 2.32 m/s. The lines heading north-west run into the sea, those heading south-east have it astern, the cross lines take it on the beam.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Lines</th><th>Sea</th><th class="num">Encounter period (s)</th><th class="num">Predicted spacing (m)</th><th class="num">Measured spacing (m)</th></tr>
+</thead>
+<tbody>
+<tr><td>heading NW</td><td>ahead</td><td class="num">5.78</td><td class="num">13.4</td><td class="num">13.5</td></tr>
+<tr><td>heading SE</td><td>astern</td><td class="num">8.88</td><td class="num">20.6</td><td class="num">20.4</td></tr>
+<tr><td>NE–SW</td><td>on the beam</td><td class="num">7.00</td><td class="num">16.2</td><td class="num">16.3</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The predicted spacing is the vessel speed multiplied by the encounter period, derived only from the wave period and the speed: no survey data enters the calculation. The measured spacing is that of the undulations on the surfaces of the individual lines. In all three rows predicted and measured differ by 0.2 m at most.</p>
+
+<h2>Why a real dune cannot do this</h2>
+
+<p>Two facts, each of which is enough on its own.</p>
+
+<p>The first: a line and its reciprocal, on the same track, cross the same crests at the same angle. The apparent spacing of a real dune is therefore the same in both directions, and the crests fall in the same places. Here the spacing is 13.5 m one way and 20.4 m the other, and the crests of the two lines do not coincide.</p>
+
+<p>The second: the crests are perpendicular to the track in all three directions. On the main lines they run NE–SW, on the cross lines NW–SE. A dune field has a single orientation: a cross line running parallel to the crests seen on the main lines should find an almost flat seabed, and instead it finds undulations with a spacing of 16.3 m, perpendicular to itself. The undulations follow the vessel's track, not a geographic direction.</p>
+
+<p>It is the logic of the reciprocal passes already seen in witnessing a calibration, where they separate roll from sound velocity: an error tied to the vessel changes with the direction of travel, a seabed form does not. Here it is applied along the line instead of across it.</p>
+
+<h2>Why the tolerance does not stop it</h2>
+
+<p>In 45 m of water S-44 allows Order 1a a total vertical uncertainty of 0.77 m at 95%: the square root of 0.5² + (0.013 × 45)². The undulations are 15 cm high, five times less. Every sounding is compliant, and the contractor's QC correctly says so.</p>
+
+<div class="pull"><strong>15 cm</strong><span>the height of the dunes: one fifth of the vertical tolerance at the same point, and enough to enter the ground model as mobile seabed</span></div>
+
+<p>The tolerance limits the error of each point taken on its own. Interpretation instead reads the shape, that is the relationship between neighbouring points. An error of the same size but random would produce a rough seabed, which nobody would mistake for a dune field; an error that is periodic and ordered in bands draws a structure. Data can therefore meet the tolerance at every point and return a shape that is not on the seabed.</p>
+
+<h2>The objections</h2>
+
+<p>The first: heave is compensated, and the motion sensor has been calibrated. Compensation removes the measured motion; the residual is what is left, and it depends on filter, latency and lever arms, not only on the calibration of the sensor. It can be checked directly: the spacing divided by the speed gives a period, and that period is compared with the peak of the heave spectrum recorded by the motion sensor on the same line. In the example, 13.5 m at 2.32 m/s gives 5.8 s.</p>
+
+<p>The second: the dunes are there, they show on the side scan too. If the side scan shows them in the same places the picture changes, because a towed sonar does not carry the multibeam's heave residual. But their absence from the side scan is not enough to rule them out: with a height of 15 cm over a spacing between 13 and 21 m the maximum slope is about 2° in the steepest case, too little to cast a shadow. That is why the decisive test remains the geometric one.</p>
+
+<p>The third: real dunes can have that spacing, it is a coincidence. They can have any spacing, but not one that changes with the vessel's direction on the same track. A coincidence explains one number; it does not explain three numbers predicted in advance by a single formula.</p>
+
+<p>The fourth: the residual is removed in processing, with an along-track filter. It can be, and that is the cure. But a filter that removes wavelengths between 13 and 21 m also removes a real seabed with that spacing. The processing report has to state what was filtered and with which parameters: otherwise the clean grid no longer says whether the dunes are absent or have been taken out.</p>
+
+<h2>The grid that hides the evidence</h2>
+
+<p>The evidence lies in the surfaces of the individual lines. In the final grid the lines in both directions and the cross lines overlap and are averaged: bands of different spacing add up into a cross-hatched pattern, the amplitude drops, and what remains looks even more like an irregular seabed. Whoever receives only the grid cannot run the check, because the quantity that makes it possible – the direction the vessel was sailing – is no longer in the grid.</p>
+
+<h2>What to ask for in the specification</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Surfaces per line.</strong><span class="t"> Besides the final grid, one surface for each line, with direction and speed recorded in the line log.</span></span></li>
+  <li><span class="k">02</span><span><strong>Reciprocal lines where the seabed has forms.</strong><span class="t"> Where the interpretation on board reports regular bedforms, at least one pair of reciprocal lines on the same track and one cross line, acquired before the vessel leaves the area.</span></span></li>
+  <li><span class="k">03</span><span><strong>The motion sensor data.</strong><span class="t"> Recorded heave, roll and pitch, with the heave filter and its parameters, so that the period of the undulations can be compared with that of the motion.</span></span></li>
+  <li><span class="k">04</span><span><strong>Motion residual as a criterion.</strong><span class="t"> Over a stretch of flat seabed, the maximum accepted amplitude of along-track undulations, written in centimetres next to the S-44 tolerance, which on its own does not limit it.</span></span></li>
+  <li><span class="k">05</span><span><strong>Filters declared.</strong><span class="t"> Every along-track filter applied, with the wavelengths it removes, in the processing report.</span></span></li>
+  <li><span class="k">06</span><span><strong>The test in the interpretation report.</strong><span class="t"> For every bedform field, the check that spacing and orientation do not depend on the vessel's direction.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>A seabed has an orientation and a spacing that do not depend on who measures it. A motion residual has the vessel's spacing – speed times encounter period – and changes with the track. Telling the two apart costs one reciprocal line, one cross line and a comparison anyone can make, provided they receive the surfaces per line. Without that comparison, a shape that lives in the data and not on the seabed reaches the ground model under the name of a dune, and from there the design decisions.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>J. E. Hughes Clarke, “Dynamic motion residuals in swath sonar data: ironing out the creases”, <em>International Hydrographic Review</em>, vol. 4, no. 1, 2003, pp. 6–23.</li>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, Edition 6.2.0, October 2024: total vertical uncertainty for Order 1a with a = 0.5 m and b = 0.013, at the 95% confidence level.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews data and interpretations before they become a ground model. If you have an anomaly nobody can explain, or a bedform field to confirm before design, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+</div>
+    <div class="artnext"><h2>Service line</h2><ul><li><a href="../../../en/technical-advisory/">Technical Advisory</a></li></ul><h2>More on this topic</h2><ul><li><a href="../../../en/insights/spot-checking-a-deliverable/">Spot checks: what a sample with no errors actually says</a></li><li><a href="../../../en/insights/technical-opinion-in-a-dispute/">A technical opinion in a dispute: what makes it usable</a></li><li><a href="../../../en/insights/due-diligence-on-an-inherited-dataset/">Due diligence on an inherited dataset: a cable’s burial cover has a date</a></li><li><a href="../../../en/insights/second-opinion-before-acceptance/">A second opinion before signing an acceptance: what the contractor’s QC does not check</a></li></ul></div><div class="share"><span class="share-label">Share</span><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.clegar.it%2Fen%2Finsights%2Fdunes-or-motion-artefact%2F" target="_blank" rel="noopener">LinkedIn</a><a class="share-btn" href="mailto:?subject=Dunes%20or%20artefact%3A%20undulations%20that%20follow%20the%20vessel%20instead%20of%20the%20seabed&amp;body=Dunes%20or%20artefact%3A%20undulations%20that%20follow%20the%20vessel%20instead%20of%20the%20seabed%0Ahttps%3A%2F%2Fwww.clegar.it%2Fen%2Finsights%2Fdunes-or-motion-artefact%2F">Email</a><button class="share-btn" type="button" data-share-url="https://www.clegar.it/en/insights/dunes-or-motion-artefact/" data-share-title="Dunes or artefact: undulations that follow the vessel instead of the seabed">Copy link</button></div>
+    <a class="art-back" href="../../../en/insights/">&larr; All articles</a>
+  </div></div>
+</section>
+</main>
+<footer class="foot">
+  <img class="foot-mark" src="../../../assets/mark.png" alt="">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <img class="foot-word" src="../../../assets/logo-white.png" alt="CLEGAR">
+        
+        <p class="en">Independent consultancy in marine geoscience, project management and technical assurance for offshore.</p>
+      </div>
+      <div>
+        <h5 class="en">Services</h5>
+        <nav class="foot-nav">
+          <a href="../../../en/marine-geoscience/">Marine Geoscience</a>
+          <a href="../../../en/project-management/">Project Management</a>
+          <a href="../../../en/technical-advisory/">Technical Advisory &amp; Assurance</a>
+          <a href="../../../en/owners-engineering/">Owner's Engineering</a>
+          <a href="../../../en/operational-excellence/">Operational Excellence</a>
+        </nav>
+      </div>
+      <div>
+        <h5 class="en">Contact</h5>
+        <p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+        <p><a href="https://www.linkedin.com/company/clegar" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> CLEGAR S.r.l. – P.IVA/VAT 07422540828</span>
+      <span><a class="en" href="../../../en/privacy/">Privacy and cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../../assets/site.js" defer></script>
+</body>
+</html>

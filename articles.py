@@ -15,6 +15,229 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'dune-o-artefatto',
+        'topic': 'advisory',
+        'date': '2026-12-02',
+        'slug': {'it': 'dune-o-artefatto-di-moto',
+                 'en': 'dunes-or-motion-artefact'},
+        'title': {
+            'it': 'Dune o artefatto: le ondulazioni che seguono la nave invece del fondale',
+            'en': 'Dunes or artefact: undulations that follow the vessel instead of the seabed',
+        },
+        'meta_title': {
+            'it': 'Dune o artefatto di moto | Insights',
+            'en': 'Dunes or motion artefact | Insights',
+        },
+        'desc': {
+            'it': ("Come un residuo di heave al periodo d'incontro con le onde disegna sul multibeam un campo "
+                   'di dune conforme alla tolleranza, la prova delle linee reciproche che lo distingue da un '
+                   'fondale vero, e che cosa chiedere nella specifica.'),
+            'en': ('How a heave residual at the wave encounter period draws a field of dunes on multibeam '
+                   'data that meets the tolerance, the reciprocal-line test that tells it from a real seabed, '
+                   'and what to ask for in the specification.'),
+        },
+        'abstract': {
+            'it': ('Un campo di dune alto 15 cm, conforme alla S-44, con un passo di 13,5 m sulle linee verso '
+                   'nord-ovest e di 20,4 m su quelle verso sud-est. Un fondale non cambia passo secondo il '
+                   "verso della nave: quel passo è la velocità per il periodo d'incontro con l'onda, e una "
+                   'linea reciproca basta a dimostrarlo.'),
+            'en': ('A field of dunes 15 cm high, compliant with S-44, with a spacing of 13.5 m on the lines '
+                   'heading north-west and 20.4 m on those heading south-east. A seabed does not change its '
+                   'spacing with the direction of the vessel: that spacing is speed times the encounter '
+                   'period with the swell, and one reciprocal line is enough to prove it.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">Il rapporto di interpretazione descrive un campo di dune lungo 3 km di tracciato: creste parallele, passo fra 13 e 21 m, altezza di 15 cm. Il dato è conforme alla S-44, il ground model riporta l'area come fondale mobile, e chi progetta la posa chiede uno studio di mobilità e un rilievo di ripetizione. Ma le stesse ondulazioni, lette linea per linea, cambiano passo secondo il verso in cui andava la nave. Un fondale non sa da che parte arriva chi lo misura.</p>
+
+<p>Questo articolo mostra come un residuo del moto della nave diventa una forma del fondale, la prova geometrica che lo distingue da una duna vera, perché la tolleranza non lo ferma, quali obiezioni si sentono e che cosa chiedere nella specifica.</p>
+
+<h2>Da dove viene un'ondulazione che non c'è</h2>
+
+<p>Un multibeam misura la profondità rispetto al trasduttore, e il trasduttore sale e scende con la nave. Il sensore di moto misura quel movimento e il processing lo sottrae. Se la sottrazione non è perfetta – un filtro dell'heave impostato male, una latenza fra sensore e sonda, un braccio di leva sbagliato – resta un residuo, e il residuo ha il ritmo del moto della nave. Nel settore queste firme si chiamano comunemente «wobbles», e Hughes Clarke le descrive come errori che variano con i periodi dello spettro delle onde.</p>
+
+<p>Un residuo di heave sposta in quota l'intero ping, e quindi disegna sul fondale bande perpendicolari alla rotta che attraversano tutta la fascia. La distanza fra due bande è lo spazio che la nave percorre mentre il moto compie un ciclo: la velocità moltiplicata per il periodo d'incontro, cioè il periodo con cui la nave incontra le creste dell'onda. Sulla griglia le bande hanno l'aspetto di creste parallele a passo regolare: l'aspetto di un campo di dune.</p>
+
+<p>Il periodo d'incontro non è il periodo dell'onda. Una nave che va incontro al mare incontra le creste più spesso, una che lo ha di poppa meno spesso. In acque profonde un'onda di periodo T ha lunghezza L = gT²/2π e si propaga alla velocità c = L/T. Una nave che naviga a velocità V lungo la direzione di propagazione la incontra con periodo L/(c + V) se va incontro al mare e L/(c − V) se lo ha di poppa. Di traverso il periodo d'incontro resta T.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da progetti reali.</p>
+
+<p>Rilievo multibeam di un tracciato di cavo a 45 m di profondità, con linee principali orientate NO–SE e linee di controllo NE–SO. Durante l'acquisizione c'è un'onda lunga da nord-ovest con periodo di 7 s. A quella profondità è un'onda di acque profonde – la sua lunghezza, 76,5 m, è meno del doppio della profondità – e si propaga a 10,9 m/s. La nave acquisisce a 4,5 nodi, cioè 2,32 m/s. Le linee verso nord-ovest vanno incontro al mare, quelle verso sud-est lo hanno di poppa, le linee di controllo lo prendono di traverso.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Linee</th><th>Mare</th><th class="num">Periodo d'incontro (s)</th><th class="num">Passo previsto (m)</th><th class="num">Passo misurato (m)</th></tr>
+</thead>
+<tbody>
+<tr><td>verso NO</td><td>di prua</td><td class="num">5,78</td><td class="num">13,4</td><td class="num">13,5</td></tr>
+<tr><td>verso SE</td><td>di poppa</td><td class="num">8,88</td><td class="num">20,6</td><td class="num">20,4</td></tr>
+<tr><td>NE–SO</td><td>di traverso</td><td class="num">7,00</td><td class="num">16,2</td><td class="num">16,3</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Il passo previsto è la velocità della nave moltiplicata per il periodo d'incontro, ricavato soltanto dal periodo dell'onda e dalla velocità: nessun dato del rilievo entra nel calcolo. Il passo misurato è quello delle ondulazioni sulle superfici delle singole linee. In tutte e tre le righe previsto e misurato differiscono al più di 0,2 m.</p>
+
+<h2>Perché una duna vera non può farlo</h2>
+
+<p>Due fatti, ciascuno dei quali basta da solo.</p>
+
+<p>Il primo: una linea e la sua reciproca, sulla stessa traccia, attraversano le stesse creste con lo stesso angolo. Il passo apparente di una duna vera è quindi lo stesso nei due versi, e le creste cadono negli stessi punti. Qui il passo è 13,5 m in un verso e 20,4 m nell'altro, e le creste delle due linee non coincidono.</p>
+
+<p>Il secondo: le creste sono perpendicolari alla rotta in tutte e tre le direzioni. Sulle linee principali corrono NE–SO, sulle linee di controllo NO–SE. Un campo di dune ha un solo orientamento: una linea di controllo che corre parallela alle creste viste sulle linee principali dovrebbe trovare un fondale quasi piatto, e invece trova ondulazioni con un passo di 16,3 m, perpendicolari a sé stessa. Le ondulazioni seguono la rotta della nave, non una direzione geografica.</p>
+
+<p>È la logica delle passate reciproche già vista nel witnessing di una calibrazione, dove separano il roll dalla velocità del suono: un errore legato alla nave cambia con il verso di navigazione, una forma del fondale no. Qui la si applica lungo la linea invece che di traverso.</p>
+
+<h2>Perché la tolleranza non lo ferma</h2>
+
+<p>A 45 m di profondità la S-44 ammette per l'Order 1a un'incertezza verticale totale di 0,77 m al 95%: la radice di 0,5² + (0,013 × 45)². Le ondulazioni sono alte 15 cm, cinque volte meno. Ogni scandaglio è conforme, e il QC del contractor lo dichiara correttamente.</p>
+
+<div class="pull"><strong>15 cm</strong><span>l'altezza delle dune: un quinto della tolleranza verticale nello stesso punto, e abbastanza per entrare nel ground model come fondale mobile</span></div>
+
+<p>La tolleranza limita l'errore di ciascun punto preso da solo. L'interpretazione invece legge la forma, cioè il rapporto fra punti vicini. Un errore della stessa ampiezza ma casuale produrrebbe un fondale rugoso, che nessuno scambierebbe per un campo di dune; un errore periodico e ordinato in bande disegna una struttura. Un dato può quindi rispettare la tolleranza in ogni punto e restituire una forma che sul fondale non c'è.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: l'heave è compensato, e il sensore di moto è stato calibrato. La compensazione toglie il moto misurato; il residuo è ciò che resta, e dipende da filtro, latenza e bracci di leva, non soltanto dalla taratura del sensore. Si verifica direttamente: il passo diviso per la velocità dà un periodo, e quel periodo si confronta con il picco dello spettro dell'heave registrato dal sensore di moto sulla stessa linea. Nell'esempio, 13,5 m a 2,32 m/s fanno 5,8 s.</p>
+
+<p>La seconda: le dune ci sono, si vedono anche sul side scan. Se il side scan le mostra negli stessi punti il discorso cambia, perché un sonar trainato non porta con sé il residuo di heave del multibeam. Ma l'assenza nel side scan non basta a escluderle: con 15 cm di altezza su un passo fra 13 e 21 m la pendenza massima è di circa 2° nel caso più ripido, poca per produrre un'ombra. Per questo la prova decisiva resta quella geometrica.</p>
+
+<p>La terza: dune vere possono avere quel passo, è una coincidenza. Possono avere qualsiasi passo, ma non uno che cambia con il verso della nave sulla stessa traccia. Una coincidenza spiega un numero; non spiega tre numeri previsti in anticipo da una sola formula.</p>
+
+<p>La quarta: il residuo si toglie in processing, con un filtro lungo la linea. Si può, ed è la cura. Ma un filtro che toglie le lunghezze d'onda fra 13 e 21 m toglie anche un fondale vero con quel passo. Il report di processing deve dire che cosa è stato filtrato e con quali parametri: altrimenti la griglia pulita non dice più se le dune non ci sono o se sono state tolte.</p>
+
+<h2>La griglia che nasconde la prova</h2>
+
+<p>La prova sta nelle superfici delle singole linee. Nella griglia finale le linee nei due versi e le linee di controllo si sovrappongono e vengono mediate: bande di passo diverso si sommano in un disegno a reticolo, l'ampiezza cala, e ciò che resta somiglia ancora di più a un fondale irregolare. Chi riceve soltanto la griglia non può fare la verifica, perché la grandezza che la rende possibile – il verso in cui andava la nave – nella griglia non c'è più.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Le superfici per linea.</strong><span class="t"> Oltre alla griglia finale, una superficie per ciascuna linea, con direzione e velocità riportate nel registro delle linee.</span></span></li>
+  <li><span class="k">02</span><span><strong>Linee reciproche dove il fondale ha forme.</strong><span class="t"> Dove l'interpretazione a bordo riporta forme di fondo regolari, almeno una coppia di linee reciproche sulla stessa traccia e una linea trasversale, acquisite prima che la nave lasci l'area.</span></span></li>
+  <li><span class="k">03</span><span><strong>Il dato del sensore di moto.</strong><span class="t"> Heave, rollio e beccheggio registrati, con il filtro dell'heave e i suoi parametri, così che il periodo delle ondulazioni si possa confrontare con quello del moto.</span></span></li>
+  <li><span class="k">04</span><span><strong>Il residuo di moto come criterio.</strong><span class="t"> Su un tratto di fondale piatto, l'ampiezza massima accettata delle ondulazioni lungo la linea, scritta in centimetri accanto alla tolleranza S-44, che da sola non la limita.</span></span></li>
+  <li><span class="k">05</span><span><strong>I filtri dichiarati.</strong><span class="t"> Ogni filtro applicato lungo la linea, con le lunghezze d'onda che rimuove, nel report di processing.</span></span></li>
+  <li><span class="k">06</span><span><strong>La prova nel rapporto di interpretazione.</strong><span class="t"> Per ogni campo di forme di fondo, la verifica che passo e orientamento non dipendono dalla direzione della nave.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Un fondale ha un orientamento e un passo che non dipendono da chi lo misura. Un residuo di moto ha il passo della nave – velocità per periodo d'incontro – e cambia con la rotta. Distinguere le due cose costa una linea reciproca, una trasversale e un confronto che chiunque può fare, purché riceva le superfici per linea. Senza quel confronto, una forma che sta nel dato e non sul fondale arriva nel ground model con il nome di una duna, e da lì nelle decisioni di progetto.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>J. E. Hughes Clarke, «Dynamic motion residuals in swath sonar data: ironing out the creases», <em>International Hydrographic Review</em>, vol. 4, n. 1, 2003, pp. 6–23.</li>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, edizione 6.2.0, ottobre 2024: incertezza verticale totale dell'Order 1a con a = 0,5 m e b = 0,013, al livello di confidenza del 95%.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rilegge dati e interpretazioni prima che diventino un ground model. Se avete un'anomalia che nessuno sa spiegare, o un campo di forme di fondo da confermare prima della progettazione, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The interpretation report describes a field of dunes along 3 km of route: parallel crests, a spacing between 13 and 21 m, a height of 15 cm. The data is compliant with S-44, the ground model reports the area as mobile seabed, and the installation designer asks for a mobility study and a repeat survey. But the same undulations, read line by line, change spacing with the direction in which the vessel was sailing. A seabed does not know which way the vessel measuring it is coming from.</p>
+
+<p>This article shows how a residual of the vessel's motion becomes a seabed form, the geometric test that tells it from a real dune, why the tolerance does not stop it, which objections come up and what to ask for in the specification.</p>
+
+<h2>Where an undulation that is not there comes from</h2>
+
+<p>A multibeam measures depth relative to the transducer, and the transducer rises and falls with the vessel. The motion sensor measures that movement and processing subtracts it. If the subtraction is not perfect – a badly set heave filter, a latency between sensor and sounder, a wrong lever arm – a residual remains, and the residual keeps the rhythm of the vessel's motion. In the industry these signatures are commonly called “wobbles”, and Hughes Clarke describes them as errors that vary with the periods of the wave spectrum.</p>
+
+<p>A heave residual shifts the whole ping up or down, and so draws on the seabed bands perpendicular to the track that run across the whole swath. The distance between two bands is the distance the vessel covers while the motion completes one cycle: speed multiplied by the encounter period, that is the period at which the vessel meets the wave crests. On the grid the bands look like parallel crests at a regular spacing: they look like a field of dunes.</p>
+
+<p>The encounter period is not the wave period. A vessel heading into the sea meets the crests more often, one with the sea astern less often. In deep water a wave of period T has length L = gT²/2π and travels at speed c = L/T. A vessel sailing at speed V along the direction of propagation meets it with period L/(c + V) when heading into the sea and L/(c − V) with the sea astern. Across the sea the encounter period stays T.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from real projects.</p>
+
+<p>A multibeam survey of a cable route in 45 m of water, with main lines running NW–SE and cross lines running NE–SW. During acquisition there is a swell from the north-west with a period of 7 s. At that depth it is a deep-water wave – its length, 76.5 m, is less than twice the water depth – and it travels at 10.9 m/s. The vessel acquires at 4.5 knots, that is 2.32 m/s. The lines heading north-west run into the sea, those heading south-east have it astern, the cross lines take it on the beam.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Lines</th><th>Sea</th><th class="num">Encounter period (s)</th><th class="num">Predicted spacing (m)</th><th class="num">Measured spacing (m)</th></tr>
+</thead>
+<tbody>
+<tr><td>heading NW</td><td>ahead</td><td class="num">5.78</td><td class="num">13.4</td><td class="num">13.5</td></tr>
+<tr><td>heading SE</td><td>astern</td><td class="num">8.88</td><td class="num">20.6</td><td class="num">20.4</td></tr>
+<tr><td>NE–SW</td><td>on the beam</td><td class="num">7.00</td><td class="num">16.2</td><td class="num">16.3</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The predicted spacing is the vessel speed multiplied by the encounter period, derived only from the wave period and the speed: no survey data enters the calculation. The measured spacing is that of the undulations on the surfaces of the individual lines. In all three rows predicted and measured differ by 0.2 m at most.</p>
+
+<h2>Why a real dune cannot do this</h2>
+
+<p>Two facts, each of which is enough on its own.</p>
+
+<p>The first: a line and its reciprocal, on the same track, cross the same crests at the same angle. The apparent spacing of a real dune is therefore the same in both directions, and the crests fall in the same places. Here the spacing is 13.5 m one way and 20.4 m the other, and the crests of the two lines do not coincide.</p>
+
+<p>The second: the crests are perpendicular to the track in all three directions. On the main lines they run NE–SW, on the cross lines NW–SE. A dune field has a single orientation: a cross line running parallel to the crests seen on the main lines should find an almost flat seabed, and instead it finds undulations with a spacing of 16.3 m, perpendicular to itself. The undulations follow the vessel's track, not a geographic direction.</p>
+
+<p>It is the logic of the reciprocal passes already seen in witnessing a calibration, where they separate roll from sound velocity: an error tied to the vessel changes with the direction of travel, a seabed form does not. Here it is applied along the line instead of across it.</p>
+
+<h2>Why the tolerance does not stop it</h2>
+
+<p>In 45 m of water S-44 allows Order 1a a total vertical uncertainty of 0.77 m at 95%: the square root of 0.5² + (0.013 × 45)². The undulations are 15 cm high, five times less. Every sounding is compliant, and the contractor's QC correctly says so.</p>
+
+<div class="pull"><strong>15 cm</strong><span>the height of the dunes: one fifth of the vertical tolerance at the same point, and enough to enter the ground model as mobile seabed</span></div>
+
+<p>The tolerance limits the error of each point taken on its own. Interpretation instead reads the shape, that is the relationship between neighbouring points. An error of the same size but random would produce a rough seabed, which nobody would mistake for a dune field; an error that is periodic and ordered in bands draws a structure. Data can therefore meet the tolerance at every point and return a shape that is not on the seabed.</p>
+
+<h2>The objections</h2>
+
+<p>The first: heave is compensated, and the motion sensor has been calibrated. Compensation removes the measured motion; the residual is what is left, and it depends on filter, latency and lever arms, not only on the calibration of the sensor. It can be checked directly: the spacing divided by the speed gives a period, and that period is compared with the peak of the heave spectrum recorded by the motion sensor on the same line. In the example, 13.5 m at 2.32 m/s gives 5.8 s.</p>
+
+<p>The second: the dunes are there, they show on the side scan too. If the side scan shows them in the same places the picture changes, because a towed sonar does not carry the multibeam's heave residual. But their absence from the side scan is not enough to rule them out: with a height of 15 cm over a spacing between 13 and 21 m the maximum slope is about 2° in the steepest case, too little to cast a shadow. That is why the decisive test remains the geometric one.</p>
+
+<p>The third: real dunes can have that spacing, it is a coincidence. They can have any spacing, but not one that changes with the vessel's direction on the same track. A coincidence explains one number; it does not explain three numbers predicted in advance by a single formula.</p>
+
+<p>The fourth: the residual is removed in processing, with an along-track filter. It can be, and that is the cure. But a filter that removes wavelengths between 13 and 21 m also removes a real seabed with that spacing. The processing report has to state what was filtered and with which parameters: otherwise the clean grid no longer says whether the dunes are absent or have been taken out.</p>
+
+<h2>The grid that hides the evidence</h2>
+
+<p>The evidence lies in the surfaces of the individual lines. In the final grid the lines in both directions and the cross lines overlap and are averaged: bands of different spacing add up into a cross-hatched pattern, the amplitude drops, and what remains looks even more like an irregular seabed. Whoever receives only the grid cannot run the check, because the quantity that makes it possible – the direction the vessel was sailing – is no longer in the grid.</p>
+
+<h2>What to ask for in the specification</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Surfaces per line.</strong><span class="t"> Besides the final grid, one surface for each line, with direction and speed recorded in the line log.</span></span></li>
+  <li><span class="k">02</span><span><strong>Reciprocal lines where the seabed has forms.</strong><span class="t"> Where the interpretation on board reports regular bedforms, at least one pair of reciprocal lines on the same track and one cross line, acquired before the vessel leaves the area.</span></span></li>
+  <li><span class="k">03</span><span><strong>The motion sensor data.</strong><span class="t"> Recorded heave, roll and pitch, with the heave filter and its parameters, so that the period of the undulations can be compared with that of the motion.</span></span></li>
+  <li><span class="k">04</span><span><strong>Motion residual as a criterion.</strong><span class="t"> Over a stretch of flat seabed, the maximum accepted amplitude of along-track undulations, written in centimetres next to the S-44 tolerance, which on its own does not limit it.</span></span></li>
+  <li><span class="k">05</span><span><strong>Filters declared.</strong><span class="t"> Every along-track filter applied, with the wavelengths it removes, in the processing report.</span></span></li>
+  <li><span class="k">06</span><span><strong>The test in the interpretation report.</strong><span class="t"> For every bedform field, the check that spacing and orientation do not depend on the vessel's direction.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>A seabed has an orientation and a spacing that do not depend on who measures it. A motion residual has the vessel's spacing – speed times encounter period – and changes with the track. Telling the two apart costs one reciprocal line, one cross line and a comparison anyone can make, provided they receive the surfaces per line. Without that comparison, a shape that lives in the data and not on the seabed reaches the ground model under the name of a dune, and from there the design decisions.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>J. E. Hughes Clarke, “Dynamic motion residuals in swath sonar data: ironing out the creases”, <em>International Hydrographic Review</em>, vol. 4, no. 1, 2003, pp. 6–23.</li>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, Edition 6.2.0, October 2024: total vertical uncertainty for Order 1a with a = 0.5 m and b = 0.013, at the 95% confidence level.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews data and interpretations before they become a ground model. If you have an anomaly nobody can explain, or a bedform field to confirm before design, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'precisione-usbl',
         'topic': 'owners',
         'date': '2026-11-30',
