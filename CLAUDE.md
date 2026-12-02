@@ -212,7 +212,7 @@ preferenza terminologica. Se il titolo cambia, lo slug resta.
 ### Pubblicazione
 Pubblica `.github/workflows/pages.yml`, un workflow nostro: la
 pubblicazione automatica di GitHub non è un file del repo e quindi non si
-può configurare. Quattro modi diversi di fallire, tutti verificatisi, tutti
+può configurare. Cinque modi diversi di fallire, tutti verificatisi, tutti
 diagnosticati male al primo colpo:
 
 - **Un solo `CNAME` nel repo**, quello che `build_static.py` scrive in
@@ -239,10 +239,17 @@ diagnosticati male al primo colpo:
   e "Canceling Pages deployment". Sembra un guasto del sito e non lo è: la
   build è già riuscita e l'artefatto è pronto. Nel workflow il timeout sta
   a trenta minuti.
+- **L'artefatto caricato che il deploy non trova.** Il passo di caricamento
+  riesce, e una frazione di secondo dopo `deploy-pages` scrive "Found 0
+  artifact(s)" e "No artifacts named github-pages", mentre l'API degli
+  artefatti del run lo elenca. L'elenco si aggiorna con ritardo
+  (`actions/deploy-pages#451`). È accaduto il 30 novembre e il 2 dicembre
+  2026, anche rilanciando, con GitHub tutto operativo. La cura sta nel repo:
+  caricamento e pubblicazione in due job separati, con `needs`.
 
-Distinguere i quattro casi conta, perché la cura è diversa: il primo si
-corregge nel repo, il secondo e il terzo aspettando, il quarto rilanciando lo
-stesso workflow senza toccare niente. **Non mettere mano al codice per un
+Distinguere i cinque casi conta, perché la cura è diversa: il primo e il
+quinto si correggono nel repo, il secondo e il terzo aspettando, il quarto
+rilanciando lo stesso workflow senza toccare niente. **Non mettere mano al codice per un
 guasto che nel codice non c'è.**
 
 La diagnosi non sta mai nell'API di Pages, che risponde solo "Page build

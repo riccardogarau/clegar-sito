@@ -21,13 +21,15 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Caricamento e pubblicazione stanno in due job separati. Nello stesso job,
+# dal 30 novembre 2026 deploy-pages partiva una frazione di secondo dopo il
+# caricamento e trovava "0 artifact(s)": l'elenco degli artefatti si aggiorna
+# con ritardo (actions/deploy-pages#451). Il secondo job parte quando il primo
+# e' chiuso, e l'artefatto e' gia' visibile.
 jobs:
-  deploy:
+  upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
@@ -35,6 +37,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+
+  deploy:
+    needs: upload
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
