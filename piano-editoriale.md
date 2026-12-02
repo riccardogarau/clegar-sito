@@ -52,6 +52,7 @@ Già online, da non riprendere:
 | Un SPI che torna a 1 | Project Management | SPI che dopo la data di fine prevista diventa percentuale di completamento, earned schedule con SV(t) e SPI(t), soglia del recovery plan che smette di scattare, PD / SPI(t) come controllo della data del programma, earned schedule sul critical path, baseline aggiornata |
 | Quanti ricambi a bordo | Operational Excellence | «un ricambio per componente» contro esemplari installati, guasti di Poisson con m = n · T / MTBF, probabilità di fermo per mancanza del pezzo, giorni persi attesi in funzione del tempo di arrivo del pezzo, obiettivo sulla campagna ripartito sui componenti, MTBF del costruttore contro storia di flotta (IEC 61709), off-hire che sposta il costo e non la data, acquisizione degradata scritta in specifica |
 | La precisione di un USBL | Owner's Engineering | precisione in percentuale della distanza obliqua, statistica della scheda (CEP50, DRMS, sigma) contro tolleranza al 95%, fattori di conversione per errore circolare e allungato, distanza obliqua massima e layback come parametro di programma, heading come errore costante, ripetibilità contro precisione assoluta, distanza obliqua nel registro delle linee |
+| Dune o artefatto di moto | Technical Advisory | residuo di heave al periodo d'incontro con le onde, passo delle bande come velocità per periodo d'incontro, linee reciproche e linea trasversale come prova geometrica, tolleranza S-44 che limita il punto e non la forma, spettro dell'heave come controllo, filtro lungo la linea che toglie anche il fondale vero, superfici per linea contro griglia finale |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
@@ -121,7 +122,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   correzioni GNSS: qui si tratta della statistica con cui è scritta una
   precisione acustica.)*
 
-### Technical Advisory & Assurance — 4 articoli pubblicati
+### Technical Advisory & Assurance — 5 articoli pubblicati
 - [x] La seconda opinione prima di firmare un'accettazione — 2026-10-09
   *(tratta la velocità di conversione di una mappa di spessori, tarata sui CPT.
   La due diligence su un dataset ereditato resta alla voce successiva, che
@@ -141,6 +142,16 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   riguardano la precisione di una misura, né la spaziatura delle linee, che
   riguarda perché un masso non si vede: qui si tratta di che cosa dimostra una
   verifica a campione.)*
+- [x] Dune o artefatto: le ondulazioni che seguono la nave invece del fondale — 2026-12-02
+  *(aggiunto il 2026-12-02: Technical Advisory, Marine Geoscience e Project
+  Management erano a pari merito con quattro articoli, vinceva Technical
+  Advisory per ordine, e non aveva voci in arretrato. L'esempio è un campo di
+  «dune» alto 15 cm, conforme alla S-44, con passo di 13,5 m sulle linee
+  verso nord-ovest e 20,4 m su quelle verso sud-est: un residuo di heave al
+  periodo d'incontro. Non riprende il witnessing, che separa il roll dalla
+  velocità del suono di traverso alla linea, né il profilo di velocità del
+  suono, che riguarda la rifrazione, né la due diligence, che riguarda la
+  copertura di un cavo su sand wave vere.)*
 
 ### Marine Geoscience — 4 articoli pubblicati
 - [x] Spaziatura delle linee: che cosa non si vede fra una linea e l'altra — 2026-10-26
