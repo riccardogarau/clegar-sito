@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riduzione di marea da un mareografo lontano | Insights</title>
+<meta name="description" content="Come una riduzione di marea fatta con un mareografo lontano lascia nel multibeam un errore con il ritmo della marea, perché la tolleranza lo accoglie e il controllo agli incroci può non vederlo, e che cosa chiedere nella specifica.">
+<link rel="canonical" href="https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/">
+<link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/">
+<link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/tidal-reduction-distant-gauge/">
+<link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CLEGAR">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Riduzione di marea da un mareografo lontano | Insights">
+<meta property="og:description" content="Come una riduzione di marea fatta con un mareografo lontano lascia nel multibeam un errore con il ritmo della marea, perché la tolleranza lo accoglie e il controllo agli incroci può non vederlo, e che cosa chiedere nella specifica.">
+<meta property="og:url" content="https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/">
+<meta property="og:image" content="https://www.clegar.it/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Riduzione di marea da un mareografo lontano | Insights">
+<meta name="twitter:description" content="Come una riduzione di marea fatta con un mareografo lontano lascia nel multibeam un errore con il ritmo della marea, perché la tolleranza lo accoglie e il controllo agli incroci può non vederlo, e che cosa chiedere nella specifica.">
+<meta name="twitter:image" content="https://www.clegar.it/assets/og.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B2545">
+<!-- Google Search Console: sostituire con il proprio codice di verifica -->
+<!-- <meta name="google-site-verification" content="INCOLLA_QUI_IL_CODICE"> -->
+<link rel="icon" href="../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"La marea del porto: l'errore di un mareografo a 25 km dal rilievo","description":"Come una riduzione di marea fatta con un mareografo lontano lascia nel multibeam un errore con il ritmo della marea, perché la tolleranza lo accoglie e il controllo agli incroci può non vederlo, e che cosa chiedere nella specifica.","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"it","author":{"@type":"Organization","name":"CLEGAR","url":"https://www.clegar.it/"},"publisher":{"@id":"https://www.clegar.it/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/"},"image":"https://www.clegar.it/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.clegar.it/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.clegar.it/insights/"},{"@type":"ListItem","position":3,"name":"La marea del porto: l'errore di un mareografo a 25 km dal rilievo","item":"https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/"}]}</script>
+
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" aria-label="CLEGAR" href="../../">
+      <img src="../../assets/logo.png" alt="CLEGAR — Marine Geoscience &amp; Offshore Advisory">
+    </a>
+    <div class="masthead-meta">
+      <a class="hide-sm" href="mailto:info@clegar.it">info@clegar.it</a>
+      <div class="langsw" role="group" aria-label="Language / Lingua">
+        <a href="../../insights/" aria-current="true">IT</a><a href="../../en/insights/" hreflang="en">EN</a></div>
+      <a class="btn-contact" href="../../contatti/">
+        <span class="it">Parliamone</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="tabbar" aria-label="Navigazione principale">
+  <div class="tabbar-inner">
+    <a class="tab" href="../../">Home</a>
+    <a class="tab" href="../../geoscienze-marine/">Marine Geoscience</a>
+    <a class="tab" href="../../project-management/">Project Management</a>
+    <a class="tab" href="../../technical-advisory/">Technical Advisory</a>
+    <a class="tab" href="../../owners-engineering/">Owner's Engineering</a>
+    <a class="tab" href="../../operational-excellence/">Operational Excellence</a>
+    <a class="tab" href="../../insights/" aria-current="page">Insights</a>
+    <a class="tab" href="../../contatti/">Contatti</a>
+  </div>
+</nav>
+<main id="main">
+<section class="page">
+  <div class="svc-hero"><div class="wrap">
+<div class="art-meta"><time datetime="2026-12-04">4 dicembre 2026</time><a href="../../geoscienze-marine/">Marine Geoscience</a></div><h1>La marea del porto: l'errore di un mareografo a 25 km dal rilievo</h1>
+  </div></div>
+  <div class="band band-white band-pad"><div class="wrap">
+    <div class="article">
+<p class="lede">Il rilievo multibeam di un tracciato di cavo si chiude con un dato conforme alla S-44 e un controllo agli incroci senza anomalie. Le profondità sono ridotte con la marea osservata dal mareografo del porto, come chiede la specifica. Il porto è a 25 km. La marea non sale e non scende ovunque nello stesso momento e della stessa quantità, e per alcune ore ogni giorno le profondità ridotte del rilievo risultano maggiori del vero di quasi 30 cm.</p>
+
+<p>Questo articolo mostra da dove viene quell'errore, perché la tolleranza lo accoglie e il controllo agli incroci può non vederlo, quanto ne toglie una correzione di tempo e quanto una di escursione, quali obiezioni si sentono e che cosa chiedere nella specifica.</p>
+
+<h2>Che cosa sottrae la riduzione di marea</h2>
+
+<p>Un ecoscandaglio misura la distanza fra il trasduttore, che sale e scende con la superficie dell'acqua, e il fondale. Per ottenere una profondità che non dipenda dall'ora in cui è stata misurata, il processing sottrae l'altezza della marea in quel momento, riferita allo zero idrografico. La sottrazione è giusta se l'altezza sottratta è quella dell'acqua sopra il punto misurato. Il mareografo, però, la misura dove è installato.</p>
+
+<p>L'onda di marea si propaga lungo la costa e sulla piattaforma: arriva in punti diversi in momenti diversi, e con escursioni diverse. Se si sottrae la marea del porto a una profondità misurata altrove, nella profondità ridotta resta la differenza fra le due maree: la marea nell'area del rilievo meno quella del porto, in quel momento.</p>
+
+<p>La differenza fra due sinusoidi con lo stesso periodo è a sua volta una sinusoide con quel periodo. L'errore quindi non è costante: cresce, si annulla, cambia segno e torna, con il ritmo della marea. Per una marea semidiurna, ogni dodici ore e venticinque minuti.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da progetti reali. La marea è ridotta alla sola componente semidiurna principale, una sinusoide con periodo di 12,42 ore: una marea vera ne ha altre, e se ne parla più avanti.</p>
+
+<p>Rilievo multibeam di un tracciato di cavo su fondali di 20 m, a 25 km dal porto in cui è installato il mareografo. Al porto l'escursione di marea è di 3,0 m, cioè un'ampiezza di 1,5 m attorno al livello medio. Nell'area del rilievo l'escursione è di 3,3 m, il 10% in più, e l'alta marea arriva 20 minuti dopo. La specifica chiede di ridurre le profondità con la marea osservata al porto, senza correzioni.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Ore dopo l'alta marea al porto</th><th class="num">Marea al porto (m)</th><th class="num">Marea nell'area (m)</th><th class="num">Errore della profondità ridotta (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">0</td><td class="num">1,50</td><td class="num">1,63</td><td class="num">+0,13</td></tr>
+<tr><td class="num">1</td><td class="num">1,31</td><td class="num">1,56</td><td class="num">+0,24</td></tr>
+<tr><td class="num">2</td><td class="num">0,80</td><td class="num">1,10</td><td class="num">+0,30</td></tr>
+<tr><td class="num">3</td><td class="num">0,08</td><td class="num">0,36</td><td class="num">+0,28</td></tr>
+<tr><td class="num">4</td><td class="num">−0,66</td><td class="num">−0,46</td><td class="num">+0,19</td></tr>
+<tr><td class="num">5</td><td class="num">−1,23</td><td class="num">−1,17</td><td class="num">+0,06</td></tr>
+<tr><td class="num">6</td><td class="num">−1,49</td><td class="num">−1,59</td><td class="num">−0,10</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>L'errore è la marea nell'area meno quella del porto, calcolato prima dell'arrotondamento: in due righe differisce di un centimetro dalla differenza delle colonne arrotondate. Nelle sei ore successive i valori si ripetono con il segno opposto. Quando l'errore è positivo la profondità ridotta è maggiore del vero, quando è negativo è minore. Su una superficie che verrà confrontata con un rilievo precedente, per esempio per seguire la copertura del cavo, entrambi i segni diventano un falso movimento del fondale.</p>
+
+<p>Il massimo, 0,30 m, cade 2 ore e 15 minuti dopo l'alta marea al porto, mentre l'acqua cala. L'errore si annulla 51 minuti prima dell'alta marea al porto e 5 ore e 22 minuti dopo. Una linea acquisita vicino a quei due momenti è quasi esatta; una acquisita due ore più tardi no, con la stessa nave, lo stesso multibeam e lo stesso processing.</p>
+
+<div class="pull"><strong>0,30 m</strong><span>l'errore massimo di una profondità ridotta con la marea di un porto a 25 km: più della metà della tolleranza verticale dell'Order 1a a 20 m, e più dell'intera tolleranza dello Special Order</span></div>
+
+<h2>Perché la tolleranza lo accoglie</h2>
+
+<p>A 20 m di profondità la S-44 ammette per l'Order 1a un'incertezza verticale totale di 0,56 m al 95%: la radice di 0,5² + (0,013 × 20)². L'errore di marea, da solo, ne vale il 54%. Per lo Special Order la tolleranza a 20 m è di 0,29 m, e l'errore di marea da solo la supera.</p>
+
+<p>La tolleranza è il bilancio di tutte le fonti di errore – posizionamento, moto della nave, velocità del suono, immersione dei trasduttori, marea – e questa è una voce sola. Non è nemmeno un errore casuale che si riduce mediando molti fasci: è uguale su tutti i fasci dello stesso ping, cambia lentamente lungo una linea, e una superficie lo conserva tutto. Un dato può restare dentro l'Order 1a in ogni punto e portare comunque, in alcune ore, 30 cm di marea sbagliata.</p>
+
+<h2>Perché il controllo agli incroci può non vederlo</h2>
+
+<p>Il controllo agli incroci confronta due profondità dello stesso punto, misurate da due linee diverse. Se tutte e due portano un errore di marea, all'incrocio si vede la differenza fra due errori, non l'errore. Una linea acquisita 2 ore dopo l'alta marea al porto e una trasversale acquisita mezz'ora più tardi sono sbagliate entrambe di 0,30 m: all'incrocio differiscono di meno di un millimetro.</p>
+
+<p>Lo stesso incrocio, con la trasversale acquisita 8 ore e mezza dopo l'alta marea invece che 2 ore e mezza, mostra una differenza di 0,61 m. Il controllo vede quindi l'errore di marea solo nella misura in cui le linee che si incrociano sono state acquisite in fasi diverse della marea, e lo vede come dispersione delle differenze, senza dire da dove viene. La parte dell'errore comune alle due linee non la vede mai.</p>
+
+<p>La firma si riconosce leggendo le differenze contro l'ora di acquisizione: se crescono con la distanza in fase di marea fra le due linee, la causa è la riduzione. Si riconosce anche nella griglia: fra due linee adiacenti acquisite a un'ora di distanza, nella fascia di sovrapposizione resta un gradino che in questo esempio arriva a 0,15 m.</p>
+
+<h2>Che cosa toglie una correzione</h2>
+
+<p>La cura classica è dividere l'area in zone di marea e dare a ciascuna una correzione di tempo e un rapporto di escursione rispetto al mareografo di riferimento. Le due correzioni non valgono lo stesso.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Correzione applicata alla marea del porto</th><th class="num">Errore massimo (m)</th><th class="num">Quota della TVU Order 1a</th><th class="num">Quota della TVU Special Order</th></tr>
+</thead>
+<tbody>
+<tr><td>nessuna</td><td class="num">0,30</td><td class="num">54%</td><td class="num">104%</td></tr>
+<tr><td>solo rapporto di escursione (× 1,10)</td><td class="num">0,28</td><td class="num">49%</td><td class="num">95%</td></tr>
+<tr><td>solo correzione di tempo (+20 min)</td><td class="num">0,15</td><td class="num">27%</td><td class="num">51%</td></tr>
+<tr><td>tempo ed escursione</td><td class="num">0,00</td><td class="num">0%</td><td class="num">0%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Il ritardo pesa più dell'escursione. Corretto soltanto il tempo, resta la differenza di ampiezza fra le due maree, 1,65 − 1,50 = 0,15 m. Corretta soltanto l'escursione, resta quasi tutto lo sfasamento: venti minuti di ritardo su una marea di 3 m valgono quasi il doppio di un'escursione sbagliata del 10%.</p>
+
+<p>L'ultima riga dà zero solo perché nell'esempio la marea è una sinusoide pura. Una marea vera ha più componenti, con ritardi e rapporti che non sono gli stessi per tutte, e una zona con una sola coppia di correzioni lascia un residuo. Nelle specifiche dei rilievi nautici della NOAA, che usano proprio questo metodo, l'errore tipico della riduzione con differenze di tempo e rapporti di escursione è stimato in 0,10 m al 95%, e può superare facilmente 0,20 m dove la marea è complessa o il meteo agisce in modo diverso sulle varie parti dell'area.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: il mareografo del porto è il riferimento ufficiale. Lo è per lo zero idrografico del porto e per le sue previsioni. Alla riduzione serve invece l'altezza dell'acqua sopra il punto misurato, e il mareografo la misura soltanto dove è installato. Che lo zero idrografico dell'area coincida con quello del porto è una seconda questione, costante nel tempo, che questo articolo non tratta.</p>
+
+<p>La seconda: abbiamo usato la marea osservata, non quella prevista. È la scelta giusta, e la S-44 la preferisce: la marea osservata contiene anche l'effetto del vento e della pressione di quel giorno, che la previsione non conosce. Ma li contiene al porto, e lo sfasamento fra il porto e l'area resta tutto.</p>
+
+<p>La terza: la TVU comprende già la marea. La comprende se qualcuno ce l'ha messa. La S-44 chiede che, quando si riduce con maree osservate o previste, l'incertezza di quei valori entri nel calcolo della TVU. Se la specifica non dice quanto vale quella voce, nessuno l'ha stimata, e una riduzione da un porto a 25 km entra nel bilancio con lo stesso peso di una fatta sul posto.</p>
+
+<p>La quarta: il mareografo non serve, si riduce con il GNSS. Si può: con le quote GNSS della nave riferite all'ellissoide e un modello di separazione fra ellissoide e zero idrografico, la marea non va più misurata altrove. Lontano dalla costa è spesso la soluzione più pratica. Ma l'incertezza si sposta dal mareografo al modello di separazione, che va dichiarato con la sua incertezza come ogni altra voce. E anche dove si riduce con un mareografo, il livello dell'acqua ricavato dal GNSS della nave, filtrato dal moto, è un controllo: confrontato con la marea del porto, ne mostra direttamente il ritardo e il rapporto di escursione. Una differenza costante fra le due curve non disturba il confronto, perché ritardo e rapporto si leggono dall'andamento nel tempo, non dal livello.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Il riferimento di marea con la sua distanza.</strong><span class="t"> Quale mareografo, a quale distanza dall'area, con quali correzioni di tempo e di escursione e da quale fonte sono ricavate.</span></span></li>
+  <li><span class="k">02</span><span><strong>Un mareografo nell'area.</strong><span class="t"> Dove l'area è lontana dal mareografo di riferimento, uno strumento temporaneo nell'area o al suo bordo, in funzione per tutta l'acquisizione, per ricavare le correzioni dai dati invece che da una carta. La NOAA chiede ai suoi mareografi temporanei di registrare almeno da tre ore prima dell'inizio dell'acquisizione a tre ore dopo la fine.</span></span></li>
+  <li><span class="k">03</span><span><strong>La marea nel bilancio di incertezza.</strong><span class="t"> Un valore in centimetri per la voce di marea nella TVU, con il modo in cui è stato stimato.</span></span></li>
+  <li><span class="k">04</span><span><strong>L'ora di ogni linea e la marea applicata.</strong><span class="t"> Nel registro delle linee, così che ogni incrocio e ogni gradino si possano rileggere contro la fase della marea.</span></span></li>
+  <li><span class="k">05</span><span><strong>Gli incroci letti contro la fase.</strong><span class="t"> Le differenze agli incroci riportate anche in funzione del tempo trascorso fra le due linee, non soltanto come statistica complessiva.</span></span></li>
+  <li><span class="k">06</span><span><strong>Il livello dell'acqua dal GNSS come controllo.</strong><span class="t"> Dove la nave ha un posizionamento verticale GNSS adeguato, il livello dell'acqua ricavato confrontato linea per linea con la marea applicata; se si riduce all'ellissoide, il modello di separazione con la sua incertezza.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Una riduzione di marea sottrae l'altezza dell'acqua misurata in un posto da una profondità misurata in un altro. Se i due posti sono lontani, la differenza fra le due maree resta nel dato, con il periodo della marea e un'ampiezza che dipende soprattutto dal ritardo. La tolleranza la accoglie come una voce qualunque, e il controllo agli incroci ne vede solo una parte. Una specifica che dice da quale mareografo si riduce, con quali correzioni e con quale incertezza trasforma una scelta implicita in un numero che si può verificare.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, edizione 6.0.0, settembre 2020: tabella 1, incertezza verticale totale dello Special Order con a = 0,25 m e b = 0,0075 e dell'Order 1a con a = 0,5 m e b = 0,013, al livello di confidenza del 95%; paragrafo 4.3, incertezza delle riduzioni di marea nel calcolo della TVU e preferenza per i valori osservati.</li>
+  <li>NOAA Office of Coast Survey, <em>Hydrographic Survey Specifications and Deliverables</em>, marzo 2022: paragrafo 4.1.6, errore di riduzione con differenze di tempo e rapporti di escursione, tipicamente 0,10 m al 95%; paragrafo 4.2.1, periodo di registrazione dei mareografi temporanei.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rilegge specifiche e dati di rilievo per conto del committente. Se avete un rilievo da ridurre con un mareografo lontano, o differenze agli incroci che nessuno sa spiegare, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+</div>
+    <div class="artnext"><h2>Linea di servizio</h2><ul><li><a href="../../geoscienze-marine/">Marine Geoscience</a></li></ul><h2>Altri articoli su questo tema</h2><ul><li><a href="../../insights/profilo-velocita-del-suono-scaduto/">Un profilo di velocità del suono scaduto: come si riconosce dai dati, non dall’orologio</a></li><li><a href="../../insights/spaziatura-delle-linee/">La spaziatura delle linee: la striscia in cui un masso non si vede, con la copertura al 100%</a></li><li><a href="../../insights/etrs89-e-wgs84-il-problema-del-datum/">Il problema del datum: ETRS89 e WGS84 non sono la stessa coordinata</a></li><li><a href="../../insights/crossline-check-come-mappa/">Leggere un crossline check come una mappa, non come una percentuale</a></li></ul></div><div class="share"><span class="share-label">Condividi</span><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.clegar.it%2Finsights%2Friduzione-di-marea-mareografo-lontano%2F" target="_blank" rel="noopener">LinkedIn</a><a class="share-btn" href="mailto:?subject=La%20marea%20del%20porto%3A%20l%27errore%20di%20un%20mareografo%20a%2025%20km%20dal%20rilievo&amp;body=La%20marea%20del%20porto%3A%20l%27errore%20di%20un%20mareografo%20a%2025%20km%20dal%20rilievo%0Ahttps%3A%2F%2Fwww.clegar.it%2Finsights%2Friduzione-di-marea-mareografo-lontano%2F">Email</a><button class="share-btn" type="button" data-share-url="https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/" data-share-title="La marea del porto: l'errore di un mareografo a 25 km dal rilievo">Copia link</button></div>
+    <a class="art-back" href="../../insights/">&larr; Tutti gli articoli</a>
+  </div></div>
+</section>
+</main>
+<footer class="foot">
+  <img class="foot-mark" src="../../assets/mark.png" alt="">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <img class="foot-word" src="../../assets/logo-white.png" alt="CLEGAR">
+        <p class="it">Consulenza indipendente in geoscienze marine, gestione progetti e assurance tecnica per l'offshore.</p>
+        
+      </div>
+      <div>
+        <h5 class="it">Servizi</h5>
+        <nav class="foot-nav">
+          <a href="../../geoscienze-marine/">Marine Geoscience</a>
+          <a href="../../project-management/">Project Management</a>
+          <a href="../../technical-advisory/">Technical Advisory &amp; Assurance</a>
+          <a href="../../owners-engineering/">Owner's Engineering</a>
+          <a href="../../operational-excellence/">Operational Excellence</a>
+        </nav>
+      </div>
+      <div>
+        <h5 class="it">Contatti</h5>
+        <p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+        <p><a href="https://www.linkedin.com/company/clegar" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> CLEGAR S.r.l. – P.IVA/VAT 07422540828</span>
+      <span><a class="it" href="../../privacy/">Privacy e cookie</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

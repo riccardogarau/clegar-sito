@@ -1215,3 +1215,59 @@ a pair of reciprocal lines, a cross line and the motion sensor data.
 https://www.clegar.it/en/insights/dunes-or-motion-artefact/
 
 #offshore #marinesurvey #hydrography #multibeam #offshorewind
+
+---
+
+## Riduzione di marea da un mareografo lontano – 4 dicembre 2026
+
+### Italiano
+
+Un rilievo conforme alla S-44, un controllo agli incroci pulito, e per
+alcune ore al giorno ogni profondità sbagliata fino a 30 cm.
+
+Le profondità erano ridotte con la marea del porto, come chiedeva la
+specifica. Il porto era a 25 km, e la marea non arriva ovunque nello stesso
+momento né con la stessa escursione. La differenza fra le due maree resta
+nel dato, e ha il ritmo della marea: cresce, si annulla, cambia segno.
+
+In un esempio sintetico bastano un'alta marea che nell'area arriva 20 minuti
+dopo e un'escursione maggiore del 10%. A 20 m quei 30 cm sono più della metà
+della tolleranza dell'Order 1a, che li accoglie come una voce qualunque.
+
+Il controllo agli incroci non è una garanzia: confronta due errori, e se le
+linee che si incrociano sono state acquisite nella stessa fase di marea la
+differenza si annulla anche quando entrambe sono sbagliate.
+
+La specifica deve dire da quale mareografo si riduce, a che distanza, con
+quali correzioni di tempo e di escursione e con quale incertezza – oppure
+chiedere un mareografo nell'area.
+
+https://www.clegar.it/insights/riduzione-di-marea-mareografo-lontano/
+
+#offshore #marinesurvey #hydrography #multibeam #offshorewind
+
+### English
+
+A survey compliant with S-44, a clean crossline check, and for some hours a
+day every depth wrong by up to 30 cm.
+
+Depths were reduced with the port's tide, as the specification required.
+The port was 25 km away, and the tide does not arrive everywhere at the same
+moment or with the same range. The difference between the two tides stays
+in the data, with the rhythm of the tide: it grows, vanishes, changes sign.
+
+In an illustrative example, high water reaching the area 20 minutes later
+and a range 10% larger are enough. In 20 m of water those 30 cm are more
+than half the Order 1a tolerance, which absorbs them like any other item.
+
+The crossline check is no guarantee: it compares two errors, and if the
+crossing lines were acquired at the same phase of the tide the difference
+cancels even when both are wrong.
+
+The specification has to state which gauge the reduction uses, at what
+distance, with which time and range corrections and with what uncertainty –
+or ask for a gauge in the area.
+
+https://www.clegar.it/en/insights/tidal-reduction-distant-gauge/
+
+#offshore #marinesurvey #hydrography #multibeam #offshorewind

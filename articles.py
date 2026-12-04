@@ -15,6 +15,274 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'riduzione-marea',
+        'topic': 'geoscience',
+        'date': '2026-12-04',
+        'slug': {'it': 'riduzione-di-marea-mareografo-lontano',
+                 'en': 'tidal-reduction-distant-gauge'},
+        'title': {
+            'it': "La marea del porto: l'errore di un mareografo a 25 km dal rilievo",
+            'en': "The port's tide: the error of a tide gauge 25 km from the survey",
+        },
+        'meta_title': {
+            'it': 'Riduzione di marea da un mareografo lontano | Insights',
+            'en': 'Tidal reduction from a distant tide gauge | Insights',
+        },
+        'desc': {
+            'it': ('Come una riduzione di marea fatta con un mareografo lontano lascia nel multibeam un errore '
+                   'con il ritmo della marea, perché la tolleranza lo accoglie e il controllo agli incroci può '
+                   'non vederlo, e che cosa chiedere nella specifica.'),
+            'en': ('How a tidal reduction made with a distant tide gauge leaves an error in multibeam data '
+                   'with the rhythm of the tide, why the tolerance absorbs it and the crossline check may '
+                   'miss it, and what to ask for in the specification.'),
+        },
+        'abstract': {
+            'it': ("Un mareografo a 25 km, un'alta marea che nell'area arriva 20 minuti dopo e un'escursione "
+                   "maggiore del 10%: abbastanza per sbagliare di 30 cm le profondità ridotte in alcune ore "
+                   "del giorno, più della metà della tolleranza dell'Order 1a. Il ritardo pesa quasi il "
+                   "doppio dell'escursione, e un controllo agli incroci fra linee acquisite nella stessa fase "
+                   'di marea non lo vede.'),
+            'en': ('A tide gauge 25 km away, high water reaching the area 20 minutes later and a range 10% '
+                   'larger: enough to put the reduced depths 30 cm out for some hours of the day, more than '
+                   'half the Order 1a tolerance. The delay weighs almost twice as much as the range, and a '
+                   'crossline check between lines acquired at the same phase of the tide does not see it.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">Il rilievo multibeam di un tracciato di cavo si chiude con un dato conforme alla S-44 e un controllo agli incroci senza anomalie. Le profondità sono ridotte con la marea osservata dal mareografo del porto, come chiede la specifica. Il porto è a 25 km. La marea non sale e non scende ovunque nello stesso momento e della stessa quantità, e per alcune ore ogni giorno le profondità ridotte del rilievo risultano maggiori del vero di quasi 30 cm.</p>
+
+<p>Questo articolo mostra da dove viene quell'errore, perché la tolleranza lo accoglie e il controllo agli incroci può non vederlo, quanto ne toglie una correzione di tempo e quanto una di escursione, quali obiezioni si sentono e che cosa chiedere nella specifica.</p>
+
+<h2>Che cosa sottrae la riduzione di marea</h2>
+
+<p>Un ecoscandaglio misura la distanza fra il trasduttore, che sale e scende con la superficie dell'acqua, e il fondale. Per ottenere una profondità che non dipenda dall'ora in cui è stata misurata, il processing sottrae l'altezza della marea in quel momento, riferita allo zero idrografico. La sottrazione è giusta se l'altezza sottratta è quella dell'acqua sopra il punto misurato. Il mareografo, però, la misura dove è installato.</p>
+
+<p>L'onda di marea si propaga lungo la costa e sulla piattaforma: arriva in punti diversi in momenti diversi, e con escursioni diverse. Se si sottrae la marea del porto a una profondità misurata altrove, nella profondità ridotta resta la differenza fra le due maree: la marea nell'area del rilievo meno quella del porto, in quel momento.</p>
+
+<p>La differenza fra due sinusoidi con lo stesso periodo è a sua volta una sinusoide con quel periodo. L'errore quindi non è costante: cresce, si annulla, cambia segno e torna, con il ritmo della marea. Per una marea semidiurna, ogni dodici ore e venticinque minuti.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da progetti reali. La marea è ridotta alla sola componente semidiurna principale, una sinusoide con periodo di 12,42 ore: una marea vera ne ha altre, e se ne parla più avanti.</p>
+
+<p>Rilievo multibeam di un tracciato di cavo su fondali di 20 m, a 25 km dal porto in cui è installato il mareografo. Al porto l'escursione di marea è di 3,0 m, cioè un'ampiezza di 1,5 m attorno al livello medio. Nell'area del rilievo l'escursione è di 3,3 m, il 10% in più, e l'alta marea arriva 20 minuti dopo. La specifica chiede di ridurre le profondità con la marea osservata al porto, senza correzioni.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Ore dopo l'alta marea al porto</th><th class="num">Marea al porto (m)</th><th class="num">Marea nell'area (m)</th><th class="num">Errore della profondità ridotta (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">0</td><td class="num">1,50</td><td class="num">1,63</td><td class="num">+0,13</td></tr>
+<tr><td class="num">1</td><td class="num">1,31</td><td class="num">1,56</td><td class="num">+0,24</td></tr>
+<tr><td class="num">2</td><td class="num">0,80</td><td class="num">1,10</td><td class="num">+0,30</td></tr>
+<tr><td class="num">3</td><td class="num">0,08</td><td class="num">0,36</td><td class="num">+0,28</td></tr>
+<tr><td class="num">4</td><td class="num">−0,66</td><td class="num">−0,46</td><td class="num">+0,19</td></tr>
+<tr><td class="num">5</td><td class="num">−1,23</td><td class="num">−1,17</td><td class="num">+0,06</td></tr>
+<tr><td class="num">6</td><td class="num">−1,49</td><td class="num">−1,59</td><td class="num">−0,10</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>L'errore è la marea nell'area meno quella del porto, calcolato prima dell'arrotondamento: in due righe differisce di un centimetro dalla differenza delle colonne arrotondate. Nelle sei ore successive i valori si ripetono con il segno opposto. Quando l'errore è positivo la profondità ridotta è maggiore del vero, quando è negativo è minore. Su una superficie che verrà confrontata con un rilievo precedente, per esempio per seguire la copertura del cavo, entrambi i segni diventano un falso movimento del fondale.</p>
+
+<p>Il massimo, 0,30 m, cade 2 ore e 15 minuti dopo l'alta marea al porto, mentre l'acqua cala. L'errore si annulla 51 minuti prima dell'alta marea al porto e 5 ore e 22 minuti dopo. Una linea acquisita vicino a quei due momenti è quasi esatta; una acquisita due ore più tardi no, con la stessa nave, lo stesso multibeam e lo stesso processing.</p>
+
+<div class="pull"><strong>0,30 m</strong><span>l'errore massimo di una profondità ridotta con la marea di un porto a 25 km: più della metà della tolleranza verticale dell'Order 1a a 20 m, e più dell'intera tolleranza dello Special Order</span></div>
+
+<h2>Perché la tolleranza lo accoglie</h2>
+
+<p>A 20 m di profondità la S-44 ammette per l'Order 1a un'incertezza verticale totale di 0,56 m al 95%: la radice di 0,5² + (0,013 × 20)². L'errore di marea, da solo, ne vale il 54%. Per lo Special Order la tolleranza a 20 m è di 0,29 m, e l'errore di marea da solo la supera.</p>
+
+<p>La tolleranza è il bilancio di tutte le fonti di errore – posizionamento, moto della nave, velocità del suono, immersione dei trasduttori, marea – e questa è una voce sola. Non è nemmeno un errore casuale che si riduce mediando molti fasci: è uguale su tutti i fasci dello stesso ping, cambia lentamente lungo una linea, e una superficie lo conserva tutto. Un dato può restare dentro l'Order 1a in ogni punto e portare comunque, in alcune ore, 30 cm di marea sbagliata.</p>
+
+<h2>Perché il controllo agli incroci può non vederlo</h2>
+
+<p>Il controllo agli incroci confronta due profondità dello stesso punto, misurate da due linee diverse. Se tutte e due portano un errore di marea, all'incrocio si vede la differenza fra due errori, non l'errore. Una linea acquisita 2 ore dopo l'alta marea al porto e una trasversale acquisita mezz'ora più tardi sono sbagliate entrambe di 0,30 m: all'incrocio differiscono di meno di un millimetro.</p>
+
+<p>Lo stesso incrocio, con la trasversale acquisita 8 ore e mezza dopo l'alta marea invece che 2 ore e mezza, mostra una differenza di 0,61 m. Il controllo vede quindi l'errore di marea solo nella misura in cui le linee che si incrociano sono state acquisite in fasi diverse della marea, e lo vede come dispersione delle differenze, senza dire da dove viene. La parte dell'errore comune alle due linee non la vede mai.</p>
+
+<p>La firma si riconosce leggendo le differenze contro l'ora di acquisizione: se crescono con la distanza in fase di marea fra le due linee, la causa è la riduzione. Si riconosce anche nella griglia: fra due linee adiacenti acquisite a un'ora di distanza, nella fascia di sovrapposizione resta un gradino che in questo esempio arriva a 0,15 m.</p>
+
+<h2>Che cosa toglie una correzione</h2>
+
+<p>La cura classica è dividere l'area in zone di marea e dare a ciascuna una correzione di tempo e un rapporto di escursione rispetto al mareografo di riferimento. Le due correzioni non valgono lo stesso.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Correzione applicata alla marea del porto</th><th class="num">Errore massimo (m)</th><th class="num">Quota della TVU Order 1a</th><th class="num">Quota della TVU Special Order</th></tr>
+</thead>
+<tbody>
+<tr><td>nessuna</td><td class="num">0,30</td><td class="num">54%</td><td class="num">104%</td></tr>
+<tr><td>solo rapporto di escursione (× 1,10)</td><td class="num">0,28</td><td class="num">49%</td><td class="num">95%</td></tr>
+<tr><td>solo correzione di tempo (+20 min)</td><td class="num">0,15</td><td class="num">27%</td><td class="num">51%</td></tr>
+<tr><td>tempo ed escursione</td><td class="num">0,00</td><td class="num">0%</td><td class="num">0%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Il ritardo pesa più dell'escursione. Corretto soltanto il tempo, resta la differenza di ampiezza fra le due maree, 1,65 − 1,50 = 0,15 m. Corretta soltanto l'escursione, resta quasi tutto lo sfasamento: venti minuti di ritardo su una marea di 3 m valgono quasi il doppio di un'escursione sbagliata del 10%.</p>
+
+<p>L'ultima riga dà zero solo perché nell'esempio la marea è una sinusoide pura. Una marea vera ha più componenti, con ritardi e rapporti che non sono gli stessi per tutte, e una zona con una sola coppia di correzioni lascia un residuo. Nelle specifiche dei rilievi nautici della NOAA, che usano proprio questo metodo, l'errore tipico della riduzione con differenze di tempo e rapporti di escursione è stimato in 0,10 m al 95%, e può superare facilmente 0,20 m dove la marea è complessa o il meteo agisce in modo diverso sulle varie parti dell'area.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: il mareografo del porto è il riferimento ufficiale. Lo è per lo zero idrografico del porto e per le sue previsioni. Alla riduzione serve invece l'altezza dell'acqua sopra il punto misurato, e il mareografo la misura soltanto dove è installato. Che lo zero idrografico dell'area coincida con quello del porto è una seconda questione, costante nel tempo, che questo articolo non tratta.</p>
+
+<p>La seconda: abbiamo usato la marea osservata, non quella prevista. È la scelta giusta, e la S-44 la preferisce: la marea osservata contiene anche l'effetto del vento e della pressione di quel giorno, che la previsione non conosce. Ma li contiene al porto, e lo sfasamento fra il porto e l'area resta tutto.</p>
+
+<p>La terza: la TVU comprende già la marea. La comprende se qualcuno ce l'ha messa. La S-44 chiede che, quando si riduce con maree osservate o previste, l'incertezza di quei valori entri nel calcolo della TVU. Se la specifica non dice quanto vale quella voce, nessuno l'ha stimata, e una riduzione da un porto a 25 km entra nel bilancio con lo stesso peso di una fatta sul posto.</p>
+
+<p>La quarta: il mareografo non serve, si riduce con il GNSS. Si può: con le quote GNSS della nave riferite all'ellissoide e un modello di separazione fra ellissoide e zero idrografico, la marea non va più misurata altrove. Lontano dalla costa è spesso la soluzione più pratica. Ma l'incertezza si sposta dal mareografo al modello di separazione, che va dichiarato con la sua incertezza come ogni altra voce. E anche dove si riduce con un mareografo, il livello dell'acqua ricavato dal GNSS della nave, filtrato dal moto, è un controllo: confrontato con la marea del porto, ne mostra direttamente il ritardo e il rapporto di escursione. Una differenza costante fra le due curve non disturba il confronto, perché ritardo e rapporto si leggono dall'andamento nel tempo, non dal livello.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Il riferimento di marea con la sua distanza.</strong><span class="t"> Quale mareografo, a quale distanza dall'area, con quali correzioni di tempo e di escursione e da quale fonte sono ricavate.</span></span></li>
+  <li><span class="k">02</span><span><strong>Un mareografo nell'area.</strong><span class="t"> Dove l'area è lontana dal mareografo di riferimento, uno strumento temporaneo nell'area o al suo bordo, in funzione per tutta l'acquisizione, per ricavare le correzioni dai dati invece che da una carta. La NOAA chiede ai suoi mareografi temporanei di registrare almeno da tre ore prima dell'inizio dell'acquisizione a tre ore dopo la fine.</span></span></li>
+  <li><span class="k">03</span><span><strong>La marea nel bilancio di incertezza.</strong><span class="t"> Un valore in centimetri per la voce di marea nella TVU, con il modo in cui è stato stimato.</span></span></li>
+  <li><span class="k">04</span><span><strong>L'ora di ogni linea e la marea applicata.</strong><span class="t"> Nel registro delle linee, così che ogni incrocio e ogni gradino si possano rileggere contro la fase della marea.</span></span></li>
+  <li><span class="k">05</span><span><strong>Gli incroci letti contro la fase.</strong><span class="t"> Le differenze agli incroci riportate anche in funzione del tempo trascorso fra le due linee, non soltanto come statistica complessiva.</span></span></li>
+  <li><span class="k">06</span><span><strong>Il livello dell'acqua dal GNSS come controllo.</strong><span class="t"> Dove la nave ha un posizionamento verticale GNSS adeguato, il livello dell'acqua ricavato confrontato linea per linea con la marea applicata; se si riduce all'ellissoide, il modello di separazione con la sua incertezza.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Una riduzione di marea sottrae l'altezza dell'acqua misurata in un posto da una profondità misurata in un altro. Se i due posti sono lontani, la differenza fra le due maree resta nel dato, con il periodo della marea e un'ampiezza che dipende soprattutto dal ritardo. La tolleranza la accoglie come una voce qualunque, e il controllo agli incroci ne vede solo una parte. Una specifica che dice da quale mareografo si riduce, con quali correzioni e con quale incertezza trasforma una scelta implicita in un numero che si può verificare.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, edizione 6.0.0, settembre 2020: tabella 1, incertezza verticale totale dello Special Order con a = 0,25 m e b = 0,0075 e dell'Order 1a con a = 0,5 m e b = 0,013, al livello di confidenza del 95%; paragrafo 4.3, incertezza delle riduzioni di marea nel calcolo della TVU e preferenza per i valori osservati.</li>
+  <li>NOAA Office of Coast Survey, <em>Hydrographic Survey Specifications and Deliverables</em>, marzo 2022: paragrafo 4.1.6, errore di riduzione con differenze di tempo e rapporti di escursione, tipicamente 0,10 m al 95%; paragrafo 4.2.1, periodo di registrazione dei mareografi temporanei.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rilegge specifiche e dati di rilievo per conto del committente. Se avete un rilievo da ridurre con un mareografo lontano, o differenze agli incroci che nessuno sa spiegare, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The multibeam survey of a cable route closes with data compliant with S-44 and a crossline check without anomalies. Depths are reduced with the tide observed at the port tide gauge, as the specification requires. The port is 25 km away. The tide does not rise and fall everywhere at the same moment and by the same amount, and for some hours every day the survey's reduced depths come out greater than the true depths by almost 30 cm.</p>
+
+<p>This article shows where that error comes from, why the tolerance absorbs it and the crossline check may not see it, how much of it a time correction removes and how much a range correction does, which objections come up and what to ask for in the specification.</p>
+
+<h2>What tidal reduction subtracts</h2>
+
+<p>An echo sounder measures the distance between the transducer, which rises and falls with the water surface, and the seabed. To obtain a depth that does not depend on the time it was measured, processing subtracts the height of the tide at that moment, referred to chart datum. The subtraction is right if the height subtracted is that of the water above the point measured. The tide gauge, however, measures it where it is installed.</p>
+
+<p>The tidal wave travels along the coast and across the shelf: it reaches different places at different times, and with different ranges. If the port's tide is subtracted from a depth measured elsewhere, the difference between the two tides stays in the reduced depth: the tide in the survey area minus the tide at the port, at that moment.</p>
+
+<p>The difference between two sinusoids with the same period is itself a sinusoid with that period. The error is therefore not constant: it grows, vanishes, changes sign and comes back, with the rhythm of the tide. For a semidiurnal tide, every twelve hours and twenty-five minutes.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from real projects. The tide is reduced to its main semidiurnal constituent alone, a sinusoid with a period of 12.42 hours: a real tide has others, and they are discussed further on.</p>
+
+<p>A multibeam survey of a cable route in 20 m of water, 25 km from the port where the tide gauge is installed. At the port the tidal range is 3.0 m, that is an amplitude of 1.5 m about mean level. In the survey area the range is 3.3 m, 10% more, and high water arrives 20 minutes later. The specification requires depths to be reduced with the tide observed at the port, without corrections.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Hours after high water at the port</th><th class="num">Tide at the port (m)</th><th class="num">Tide in the area (m)</th><th class="num">Error in reduced depth (m)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">0</td><td class="num">1.50</td><td class="num">1.63</td><td class="num">+0.13</td></tr>
+<tr><td class="num">1</td><td class="num">1.31</td><td class="num">1.56</td><td class="num">+0.24</td></tr>
+<tr><td class="num">2</td><td class="num">0.80</td><td class="num">1.10</td><td class="num">+0.30</td></tr>
+<tr><td class="num">3</td><td class="num">0.08</td><td class="num">0.36</td><td class="num">+0.28</td></tr>
+<tr><td class="num">4</td><td class="num">−0.66</td><td class="num">−0.46</td><td class="num">+0.19</td></tr>
+<tr><td class="num">5</td><td class="num">−1.23</td><td class="num">−1.17</td><td class="num">+0.06</td></tr>
+<tr><td class="num">6</td><td class="num">−1.49</td><td class="num">−1.59</td><td class="num">−0.10</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The error is the tide in the area minus the tide at the port, computed before rounding: in two rows it differs by one centimetre from the difference of the rounded columns. Over the following six hours the values repeat with the opposite sign. When the error is positive the reduced depth is greater than the truth, when it is negative it is smaller. On a surface that will be compared with an earlier survey, for instance to follow the cover over the cable, either sign becomes a false movement of the seabed.</p>
+
+<p>The maximum, 0.30 m, falls 2 hours 15 minutes after high water at the port, while the water is falling. The error vanishes 51 minutes before high water at the port and 5 hours 22 minutes after it. A line acquired near those two moments is almost exact; one acquired two hours later is not, with the same vessel, the same multibeam and the same processing.</p>
+
+<div class="pull"><strong>0.30 m</strong><span>the maximum error of a depth reduced with the tide of a port 25 km away: more than half the Order 1a vertical tolerance at 20 m, and more than the whole Special Order tolerance</span></div>
+
+<h2>Why the tolerance absorbs it</h2>
+
+<p>In 20 m of water S-44 allows Order 1a a total vertical uncertainty of 0.56 m at 95%: the square root of 0.5² + (0.013 × 20)². The tidal error, on its own, is worth 54% of it. For Special Order the tolerance at 20 m is 0.29 m, and the tidal error on its own exceeds it.</p>
+
+<p>The tolerance is the budget for every source of error – positioning, vessel motion, sound velocity, transducer draft, tide – and this is a single item. Nor is it a random error that shrinks by averaging many beams: it is the same on every beam of a ping, it changes slowly along a line, and a surface keeps all of it. Data can stay within Order 1a at every point and still carry, for some hours, 30 cm of wrong tide.</p>
+
+<h2>Why the crossline check may not see it</h2>
+
+<p>The crossline check compares two depths of the same point, measured by two different lines. If both carry a tidal error, the crossing shows the difference between two errors, not the error. A line acquired 2 hours after high water at the port and a cross line acquired half an hour later are both wrong by 0.30 m: at the crossing they differ by less than a millimetre.</p>
+
+<p>The same crossing, with the cross line acquired eight and a half hours after high water instead of two and a half, shows a difference of 0.61 m. The check therefore sees the tidal error only to the extent that the crossing lines were acquired at different phases of the tide, and it sees it as scatter in the differences, without saying where it comes from. The part of the error common to both lines it never sees.</p>
+
+<p>The signature shows when the differences are read against acquisition time: if they grow with the tidal phase separating the two lines, the cause is the reduction. It also shows in the grid: between two adjacent lines acquired an hour apart, the overlap keeps a step that in this example reaches 0.15 m.</p>
+
+<h2>What a correction removes</h2>
+
+<p>The classic remedy is to divide the area into tide zones and give each a time correction and a range ratio relative to the reference gauge. The two corrections are not worth the same.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Correction applied to the port tide</th><th class="num">Maximum error (m)</th><th class="num">Share of Order 1a TVU</th><th class="num">Share of Special Order TVU</th></tr>
+</thead>
+<tbody>
+<tr><td>none</td><td class="num">0.30</td><td class="num">54%</td><td class="num">104%</td></tr>
+<tr><td>range ratio only (× 1.10)</td><td class="num">0.28</td><td class="num">49%</td><td class="num">95%</td></tr>
+<tr><td>time correction only (+20 min)</td><td class="num">0.15</td><td class="num">27%</td><td class="num">51%</td></tr>
+<tr><td>time and range</td><td class="num">0.00</td><td class="num">0%</td><td class="num">0%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The delay weighs more than the range. With only the time corrected, what remains is the difference in amplitude between the two tides, 1.65 − 1.50 = 0.15 m. With only the range corrected, almost all of the phase shift remains: twenty minutes of delay on a 3 m tide are worth almost twice a range that is 10% wrong.</p>
+
+<p>The last row gives zero only because in the example the tide is a pure sinusoid. A real tide has several constituents, with delays and ratios that are not the same for all of them, and a zone with a single pair of corrections leaves a residual. In NOAA's specifications for nautical charting surveys, which use exactly this method, the typical error of reduction with time differences and range ratios is estimated at 0.10 m at 95%, and can easily exceed 0.20 m where the tide is complex or the weather acts differently on different parts of the area.</p>
+
+<h2>The objections</h2>
+
+<p>The first: the port gauge is the official reference. It is, for the port's chart datum and for its predictions. What the reduction needs instead is the height of the water above the point measured, and the gauge measures it only where it is installed. Whether chart datum in the area coincides with the port's is a second question, constant in time, which this article does not cover.</p>
+
+<p>The second: we used the observed tide, not the predicted one. That is the right choice, and S-44 prefers it: the observed tide also contains the effect of that day's wind and pressure, which the prediction does not know. But it contains them at the port, and the phase shift between the port and the area remains in full.</p>
+
+<p>The third: TVU already includes the tide. It does if someone put it there. S-44 requires that, when soundings are reduced with observed or predicted tides, the uncertainty of those values enters the TVU calculation. If the specification does not say what that item is worth, nobody has estimated it, and a reduction from a port 25 km away enters the budget with the same weight as one made on site.</p>
+
+<p>The fourth: no gauge is needed, the reduction is done with GNSS. It can be: with the vessel's GNSS heights referred to the ellipsoid and a separation model between ellipsoid and chart datum, the tide no longer has to be measured elsewhere. Far from the coast it is often the most practical solution. But the uncertainty moves from the gauge to the separation model, which has to be declared with its uncertainty like any other item. And even where a gauge is used for the reduction, the water level derived from the vessel's GNSS, filtered for motion, is a check: compared with the port tide, it shows the delay and the range ratio directly. A constant difference between the two curves does not disturb the comparison, because delay and ratio are read from the behaviour over time, not from the level.</p>
+
+<h2>What to ask for in the specification</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The tidal reference and its distance.</strong><span class="t"> Which gauge, at what distance from the area, with which time and range corrections and from which source they are derived.</span></span></li>
+  <li><span class="k">02</span><span><strong>A gauge in the area.</strong><span class="t"> Where the area is far from the reference gauge, a temporary instrument in the area or at its edge, running for the whole acquisition, so that the corrections are derived from data instead of from a chart. NOAA requires its temporary gauges to record from at least three hours before acquisition starts to three hours after it ends.</span></span></li>
+  <li><span class="k">03</span><span><strong>The tide in the uncertainty budget.</strong><span class="t"> A value in centimetres for the tidal item in the TVU, with the way it was estimated.</span></span></li>
+  <li><span class="k">04</span><span><strong>The time of every line and the tide applied.</strong><span class="t"> In the line log, so that every crossing and every step can be re-read against the phase of the tide.</span></span></li>
+  <li><span class="k">05</span><span><strong>Crossings read against phase.</strong><span class="t"> Crossing differences reported also as a function of the time elapsed between the two lines, not only as an overall statistic.</span></span></li>
+  <li><span class="k">06</span><span><strong>GNSS water level as a check.</strong><span class="t"> Where the vessel has adequate GNSS vertical positioning, the derived water level compared line by line with the tide applied; if the reduction is to the ellipsoid, the separation model with its uncertainty.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>A tidal reduction subtracts the height of the water measured in one place from a depth measured in another. If the two places are far apart, the difference between the two tides stays in the data, with the period of the tide and an amplitude that depends mostly on the delay. The tolerance absorbs it like any other item, and the crossline check sees only part of it. A specification that states which gauge the reduction uses, with which corrections and with what uncertainty, turns an implicit choice into a number that can be checked.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>IHO, S-44 <em>Standards for Hydrographic Surveys</em>, Edition 6.0.0, September 2020: Table 1, total vertical uncertainty for Special Order with a = 0.25 m and b = 0.0075 and for Order 1a with a = 0.5 m and b = 0.013, at the 95% confidence level; section 4.3, uncertainty of tidal reductions in the TVU calculation and preference for observed values.</li>
+  <li>NOAA Office of Coast Survey, <em>Hydrographic Survey Specifications and Deliverables</em>, March 2022: section 4.1.6, error of reduction with time differences and range ratios, typically 0.10 m at 95%; section 4.2.1, recording period of temporary tide gauges.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews specifications and survey data on behalf of the client. If you have a survey to reduce with a distant tide gauge, or crossline differences nobody can explain, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'dune-o-artefatto',
         'topic': 'advisory',
         'date': '2026-12-02',
