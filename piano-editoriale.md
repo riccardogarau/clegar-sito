@@ -53,6 +53,7 @@ Già online, da non riprendere:
 | Quanti ricambi a bordo | Operational Excellence | «un ricambio per componente» contro esemplari installati, guasti di Poisson con m = n · T / MTBF, probabilità di fermo per mancanza del pezzo, giorni persi attesi in funzione del tempo di arrivo del pezzo, obiettivo sulla campagna ripartito sui componenti, MTBF del costruttore contro storia di flotta (IEC 61709), off-hire che sposta il costo e non la data, acquisizione degradata scritta in specifica |
 | La precisione di un USBL | Owner's Engineering | precisione in percentuale della distanza obliqua, statistica della scheda (CEP50, DRMS, sigma) contro tolleranza al 95%, fattori di conversione per errore circolare e allungato, distanza obliqua massima e layback come parametro di programma, heading come errore costante, ripetibilità contro precisione assoluta, distanza obliqua nel registro delle linee |
 | Dune o artefatto di moto | Technical Advisory | residuo di heave al periodo d'incontro con le onde, passo delle bande come velocità per periodo d'incontro, linee reciproche e linea trasversale come prova geometrica, tolleranza S-44 che limita il punto e non la forma, spettro dell'heave come controllo, filtro lungo la linea che toglie anche il fondale vero, superfici per linea contro griglia finale |
+| La marea del porto | Marine Geoscience | riduzione di marea con un mareografo lontano, errore come differenza fra due sinusoidi con il periodo della marea, ritardo contro rapporto di escursione, quota della TVU Order 1a e Special Order, incroci che confrontano due errori e non vedono la parte comune, gradino fra linee adiacenti, zone di marea con correzioni di tempo e di escursione (NOAA HSSD 4.1.6), mareografo temporaneo nell'area, livello dell'acqua dal GNSS come controllo, modello di separazione |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
@@ -153,7 +154,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   suono, che riguarda la rifrazione, né la due diligence, che riguarda la
   copertura di un cavo su sand wave vere.)*
 
-### Marine Geoscience — 4 articoli pubblicati
+### Marine Geoscience — 5 articoli pubblicati
 - [x] Spaziatura delle linee: che cosa non si vede fra una linea e l'altra — 2026-10-26
   *(pubblicato come "la striscia in cui un masso non si vede": l'esempio è
   l'ombra del side scan che si accorcia vicino alla linea. Non riprende il
@@ -165,6 +166,16 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   articolo non lo rifà: l'esempio è un termoclino che scende durante la
   giornata senza che la sonda al trasduttore lo veda, e la firma nel tempo –
   cresce con le ore dal profilo, torna a zero con il profilo nuovo.)*
+- [x] La marea del porto: l'errore di un mareografo a 25 km dal rilievo — 2026-12-04
+  *(aggiunto il 2026-12-04: Marine Geoscience e Project Management erano a
+  pari merito con quattro articoli, vinceva Marine Geoscience per ordine, e
+  non aveva voci in arretrato. L'esempio è una riduzione con la marea di un
+  porto a 25 km, con alta marea 20 minuti più tardi ed escursione del 10%
+  maggiore nell'area: errore fino a 0,30 m, il 54% della TVU Order 1a a 20 m.
+  Non riprende il crossline check, che riguarda l'accordo verticale agli
+  incroci, né il profilo di velocità del suono, che riguarda la rifrazione,
+  né l'accettazione della mobilitazione, che usa il mareografo solo per
+  l'immersione dei trasduttori; lo zero idrografico dell'area resta fuori.)*
 
 ### Project Management — 4 articoli pubblicati
 - [x] Le interfacce fra contractor: dove si rompono e chi le tiene — 2026-10-16
