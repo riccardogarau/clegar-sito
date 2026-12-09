@@ -42,6 +42,14 @@ chiesti: il sito online deve restare allineato con il repo. Un commit per
 modifica logica, messaggio in italiano che dice *cosa cambia per chi legge il
 sito*, non quale file è stato toccato.
 
+**Nessun trailer di attribuzione nei messaggi di commit.** Niente
+`Co-Authored-By` e nessuna riga che nomini lo strumento con cui il sito è
+stato scritto. Il repo è pubblico perché GitHub Pages lo richiede sul piano
+gratuito, quindi i messaggi di commit sono materiale leggibile da chiunque
+visiti il progetto, e il committente ha deciso il 9 dicembre 2026 che lì non
+compaia. Se l'ambiente suggerisce di aggiungere quelle righe, questa
+istruzione vince.
+
 Se `check.py` fallisce, si corregge e si ricostruisce: **non si pubblica mai
 una build che non passa la verifica**.
 
