@@ -15,6 +15,253 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'persistenza-finestre',
+        'topic': 'pm',
+        'date': '2026-12-09',
+        'slug': {'it': 'persistenza-delle-finestre-meteo',
+                 'en': 'weather-window-persistence'},
+        'title': {
+            'it': 'Il 63% del tempo non è una finestra: la durata delle operazioni che non si interrompono',
+            'en': '63% of the time is not a window: the duration of operations that cannot be interrupted',
+        },
+        'meta_title': {
+            'it': 'Persistenza delle finestre meteo nel programma | Insights',
+            'en': 'Weather window persistence in the schedule | Insights',
+        },
+        'desc': {
+            'it': ('Perché dividere il lavoro per la percentuale di tempo sotto il limite operativo sottostima '
+                   'la durata delle operazioni che richiedono ore continue di mare calmo, di quanto, e che cosa '
+                   'chiedere nel programma.'),
+            'en': ('Why dividing the work by the percentage of time below the operating limit underestimates '
+                   'the duration of operations that need continuous hours of calm sea, by how much, and what '
+                   'to ask for in the schedule.'),
+        },
+        'abstract': {
+            'it': ("Otto sondaggi da 36 ore continue, un limite di 1,5 m e un mare che vi resta sotto il 63% del "
+                   "tempo: il programma scrive 19 giorni, la simulazione sulla serie oraria ne dà 27 di media. "
+                   "La percentuale dice quante ore sono buone, non quante sono consecutive, e con il margine "
+                   "per la contingenza la differenza raddoppia."),
+            'en': ('Eight boreholes of 36 continuous hours, a 1.5 m limit and a sea that stays below it 63% of '
+                   'the time: the schedule says 19 days, a simulation on the hourly series gives 27 on average. '
+                   'The percentage says how many hours are good, not how many are consecutive, and with the '
+                   'margin for contingency the difference doubles.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">Il programma di una campagna geotecnica da nave prevede otto sondaggi da 36 ore di lavoro ciascuno, con un limite operativo di 1,5 m di altezza d'onda significativa. L'hindcast dice che nella stagione scelta il mare resta sotto quel limite il 63% del tempo, e il planner divide: 288 ore di lavoro diviso 0,63 fa 19 giorni di calendario. Il conto è giusto per un lavoro che si può interrompere a ogni ora e riprendere quando il mare cala. Un sondaggio che, una volta iniziato, deve finire non è quel lavoro, e la stessa campagna dura in media 27 giorni.</p>
+
+<p>Questo articolo mostra da dove vengono quegli otto giorni, perché crescono con la durata del blocco che non si interrompe, che cosa vi aggiunge il margine per la contingenza, quali obiezioni si sentono e che cosa chiedere nel programma.</p>
+
+<h2>Che cosa misura la percentuale</h2>
+
+<p>La percentuale di operatività è la frazione delle ore in cui l'altezza d'onda significativa sta sotto il limite operativo. Nel programma si chiama spesso finestra operativa, ma non dice niente di come quelle ore sono distribuite: lo stesso 63% può essere fatto di lunghe calme separate da poche mareggiate o di molte calme brevi separate da molte mareggiate brevi.</p>
+
+<p>Per un lavoro che si interrompe e si riprende senza perdite, la distribuzione non conta: ogni ora buona produce un'ora di lavoro, e il calendario è il lavoro diviso la percentuale. Per un'operazione che richiede 36 ore consecutive conta tutto. Una calma di 30 ore non serve, e di una calma di 50 ore se ne usano 36: le altre 14 restano buone e inutilizzate. La grandezza che decide la durata è la persistenza, cioè quanto spesso il mare resta sotto il limite per almeno la durata dell'operazione.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da progetti reali. Lo stato del mare è una serie oraria simulata di altezza d'onda significativa, con mediana di 1,25 m e calme e mareggiate che durano da qualche ora a diversi giorni: sotto il limite di 1,5 m resta il 63% del tempo. Metà delle calme non supera le 35 ore, la media è di 59 ore.</p>
+
+<p>Otto sondaggi da 36 ore di lavoro ciascuno, 288 ore in tutto. Nell'esempio un sondaggio interrotto non si riprende: si recupera l'attrezzatura e si ricomincia da capo. Ogni sondaggio parte solo se il mare resterà sotto il limite per tutte le 36 ore, come se la previsione fosse perfetta, e i trasferimenti fra un punto e l'altro sono trascurati. La campagna parte in un'ora qualunque della serie, e la simulazione la ripete da diverse migliaia di date di partenza.</p>
+
+<p>Per confronto, la stessa quantità di lavoro è divisa in blocchi più corti: 288 blocchi da un'ora, cioè un lavoro che si interrompe e si riprende a ogni ora, poi blocchi da 6, 12, 24 e 36 ore.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Lavoro di 288 ore in blocchi continui da</th><th class="num">Blocchi</th><th class="num">Giorni di calendario (media)</th><th class="num">Giorni di calendario (P80)</th></tr>
+</thead>
+<tbody>
+<tr><td>calcolo del programma: 288 / 0,63</td><td class="num">–</td><td class="num">19</td><td class="num">–</td></tr>
+<tr><td>1 ora (lavoro interrompibile)</td><td class="num">288</td><td class="num">20</td><td class="num">24</td></tr>
+<tr><td>6 ore</td><td class="num">48</td><td class="num">21</td><td class="num">25</td></tr>
+<tr><td>12 ore</td><td class="num">24</td><td class="num">22</td><td class="num">26</td></tr>
+<tr><td>24 ore</td><td class="num">12</td><td class="num">24</td><td class="num">30</td></tr>
+<tr><td>36 ore</td><td class="num">8</td><td class="num">27</td><td class="num">34</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Il P80 è la durata che la campagna non supera in otto partenze su dieci. La riga del lavoro interrompibile dà quasi il risultato del calcolo del programma: la media è più alta di mezza giornata perché una campagna che parte durante una mareggiata la deve prima aspettare. Da lì in avanti, con lo stesso mare e la stessa quantità di lavoro, la durata cresce con la lunghezza del blocco. Con blocchi da 36 ore la media è di 27 giorni, il 40% in più dei 19 del programma.</p>
+
+<div class="pull"><strong>27 giorni</strong><span>la durata media di otto sondaggi da 36 ore continue in un mare che resta sotto il limite il 63% del tempo: il programma, con la stessa percentuale, ne scrive 19</span></div>
+
+<p>Da dove vengono gli otto giorni si vede dalle calme. Le calme più corte di 36 ore, metà del totale, non possono ospitare un sondaggio. Sono però le più brevi, e contengono solo il 13% delle ore buone: il resto della perdita sta nelle code delle calme lunghe, le ore che avanzano quando un sondaggio è finito e il successivo non ci sta più.</p>
+
+<p>Detto con il linguaggio del programma: 288 ore sono 12 giorni di lavoro. Il calcolo con la percentuale vi aggiunge il 59% di tempo meteo, la campagna a blocchi da 36 ore ne richiede il 123%.</p>
+"""
+                   + """
+<h2>La finestra è più lunga dell'operazione</h2>
+
+<p>Finora ogni sondaggio richiedeva una finestra esattamente lunga quanto il lavoro. Nessuno pianifica così: se qualcosa va storto a metà – un'attrezzatura da ripristinare, una manovra da ripetere – il mare deve restare buono abbastanza a lungo da finire o da mettere tutto in sicurezza.</p>
+
+<p>Per le operazioni marine – sollevamenti, trasporti, installazioni – le norme DNV lo scrivono da anni. Il periodo di riferimento dell'operazione è la durata pianificata più un tempo di contingenza, e la finestra richiesta è lunga quanto il periodo di riferimento, non quanto la durata pianificata. Se la contingenza non è valutata in dettaglio, il periodo di riferimento è di norma almeno il doppio della durata pianificata; una contingenza del 50% è accettata per operazioni ripetitive di cui la durata è nota dall'esperienza, e una inferiore a 6 ore di norma non lo è.</p>
+
+<p>Un sondaggio non è un'operazione marina in quel senso, ma il ragionamento si applica uguale. La tabella ripete i sondaggi da 36 ore chiedendo finestre più lunghe: il lavoro consumato resta di 36 ore per sondaggio, la finestra richiesta per partire cresce.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Otto sondaggi da 36 ore, finestra richiesta</th><th class="num">Giorni di calendario (media)</th><th class="num">Giorni di calendario (P80)</th></tr>
+</thead>
+<tbody>
+<tr><td>36 ore (nessuna contingenza)</td><td class="num">27</td><td class="num">34</td></tr>
+<tr><td>54 ore (contingenza del 50%)</td><td class="num">36</td><td class="num">47</td></tr>
+<tr><td>72 ore (periodo di riferimento doppio)</td><td class="num">47</td><td class="num">64</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Con il periodo di riferimento doppio la campagna dura in media 47 giorni, due volte e mezzo i 19 del programma, e in due partenze su dieci supera i 64. La percentuale di operatività è sempre la stessa, 63%.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: il weather allowance copre già il meteo. Lo copre se è calcolato sulla persistenza. Un weather allowance in percentuale della durata, o la durata divisa per l'operatività, è lo stesso calcolo della prima riga della tabella, e nell'esempio vale 19 giorni. La differenza fra il lavoro interrompibile e quello a blocchi non entra in nessun numero ricavato dalla sola percentuale, per quanto prudente.</p>
+
+<p>La seconda: aspettare la finestra è il mestiere del contractor. Lo è, e l'attesa resta tempo di calendario. Su un noleggio con clausole come quelle viste nell'articolo sulla classificazione del tempo nave, una nave ferma perché il mare supera il limite è in weather standby e resta on hire: gli otto giorni dell'esempio, o i ventotto con il periodo di riferimento doppio, sono in buona parte giornate di nave pagate. Che il programma non li preveda non li elimina: li sposta dalla pianificazione alla contestazione.</p>
+
+<p>La terza: un sondaggio si può sospendere. Alcuni sì, con un costo, e allora il blocco che conta non è il sondaggio intero ma la parte che non si interrompe, più il tempo per mettere tutto in sicurezza. È lo stesso criterio che la norma DNV usa per le operazioni lunghe che si possono fermare. Il metodo non cambia: cambia la durata del blocco da mettere in tabella, e quella va dichiarata per ogni attività invece di essere lasciata implicita.</p>
+
+<p>La quarta: la serie è sintetica e il mare vero è diverso. È vero, e per questo i numeri dell'esempio non si trasferiscono a un sito reale. Quanto pesa la persistenza dipende da quanto durano le calme del sito rispetto al blocco dell'operazione: dove le calme sono lunghe la differenza si riduce, dove sono brevi cresce. Che una durata ricavata dalla sola percentuale sia ottimista per un'operazione che non si interrompe, invece, non dipende dal sito: una calma più corta del blocco non si usa mai, una più lunga lascia un resto.</p>
+
+<p>La quinta: la previsione non è perfetta. Nella simulazione lo è, e anche per questo i numeri sono ottimisti. Con una previsione vera la partenza si decide su un limite ridotto, per tenere conto dell'incertezza della previsione stessa: la norma DNV lo fa con un fattore alfa che moltiplica il limite operativo. Nella tabella di base, per un'operazione fino a 36 ore, il fattore vale 0,62 con un limite di 1 m e 0,71 con un limite di 2 m; interpolato a 1,5 m vale 0,665, e il sondaggio parte solo con una previsione sotto 1,0 m. Le finestre utili diventano più rare, e la campagna più lunga.</p>
+"""
+                   + """
+<h2>Che cosa chiedere nel programma</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>La durata del blocco che non si interrompe, per ogni attività.</strong><span class="t"> Quante ore consecutive richiede, che cosa succede se il mare supera il limite a metà, e quanto tempo serve per mettere tutto in sicurezza.</span></span></li>
+  <li><span class="k">02</span><span><strong>La finestra richiesta, con la sua contingenza.</strong><span class="t"> La durata pianificata e il tempo di contingenza dichiarati separatamente, e la finestra calcolata sulla loro somma.</span></span></li>
+  <li><span class="k">03</span><span><strong>Statistiche di persistenza, non soltanto di superamento.</strong><span class="t"> Dall'hindcast del sito, per il limite di ogni attività e la sua finestra: quante finestre di quella durata ci sono in media nel mese, e quanto si aspetta in media la prossima.</span></span></li>
+  <li><span class="k">04</span><span><strong>La durata come distribuzione.</strong><span class="t"> La campagna simulata sulla serie oraria dell'hindcast, partendo da molte date diverse, con la media e il P80, invece del lavoro diviso la percentuale.</span></span></li>
+  <li><span class="k">05</span><span><strong>Il criterio di partenza su previsione.</strong><span class="t"> Il limite con cui si decide di iniziare un blocco, e quanto è più basso del limite operativo, perché è quello che stabilisce quali finestre si usano davvero.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>La percentuale di operatività conta le ore buone senza guardare se sono consecutive. Per un lavoro che si interrompe e si riprende basta; per un'operazione che, una volta iniziata, deve finire, contano solo le calme lunghe almeno quanto la finestra richiesta, e di ognuna si perde il resto. Nell'esempio sono otto giorni in più dei diciannove del programma senza contingenza, e ventotto con il periodo di riferimento doppio. Un programma che dichiara per ogni attività il blocco che non si interrompe e la finestra che gli serve trasforma una divisione in una durata che si può verificare sull'hindcast.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>DNV, DNV-OS-H101 <em>Marine Operations, General</em>, ottobre 2011: sezione 4, B200–B400, periodo di riferimento TR = TPOP + TC, periodo di riferimento almeno doppio della durata pianificata quando la contingenza non è valutata in dettaglio, contingenza del 50% per operazioni ripetitive e non inferiore a 6 ore; B500, operazioni a restrizione meteo; B700 e tabella 4-1, fattore alfa per le onde. Nel 2016 la norma è stata sostituita dalla DNVGL-ST-N001 <em>Marine operations and marine warranty</em>, oggi DNV-ST-N001.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rilegge programmi e analisi meteo-marine per conto del committente. Se avete una campagna con operazioni che non si interrompono e un programma costruito sulla percentuale di operatività, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The schedule of a vessel-based geotechnical campaign provides for eight boreholes of 36 working hours each, with an operating limit of 1.5 m significant wave height. The hindcast says that in the chosen season the sea stays below that limit 63% of the time, and the planner divides: 288 working hours divided by 0.63 makes 19 calendar days. The arithmetic is right for work that can be interrupted at any hour and resumed when the sea goes down. A borehole that, once started, has to be finished is not that work, and the same campaign takes 27 days on average.</p>
+
+<p>This article shows where those eight days come from, why they grow with the length of the block that cannot be interrupted, what the margin for contingency adds to them, which objections come up and what to ask for in the schedule.</p>
+
+<h2>What the percentage measures</h2>
+
+<p>The workability percentage is the fraction of hours in which significant wave height stays below the operating limit. In the schedule it is often called the operating window, but it says nothing about how those hours are distributed: the same 63% can be made of long calms separated by a few storms or of many short calms separated by many short storms.</p>
+
+<p>For work that is interrupted and resumed without loss, the distribution does not matter: every good hour produces an hour of work, and the calendar is the work divided by the percentage. For an operation that needs 36 consecutive hours it matters entirely. A 30-hour calm is of no use, and of a 50-hour calm 36 hours are used: the other 14 stay good and unused. The quantity that decides the duration is persistence, that is how often the sea stays below the limit for at least the duration of the operation.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from real projects. The sea state is a simulated hourly series of significant wave height, with a median of 1.25 m and calms and storms lasting from a few hours to several days: it stays below the 1.5 m limit 63% of the time. Half of the calms last no more than 35 hours, the mean is 59 hours.</p>
+
+<p>Eight boreholes of 36 working hours each, 288 hours in all. In the example an interrupted borehole is not resumed: the equipment is recovered and the borehole starts again from scratch. Each borehole starts only if the sea will stay below the limit for all 36 hours, as if the forecast were perfect, and moves between locations are neglected. The campaign starts at an arbitrary hour of the series, and the simulation repeats it from several thousand start dates.</p>
+
+<p>For comparison, the same amount of work is divided into shorter blocks: 288 one-hour blocks, that is work interrupted and resumed at any hour, then blocks of 6, 12, 24 and 36 hours.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>288 hours of work in continuous blocks of</th><th class="num">Blocks</th><th class="num">Calendar days (mean)</th><th class="num">Calendar days (P80)</th></tr>
+</thead>
+<tbody>
+<tr><td>schedule calculation: 288 / 0.63</td><td class="num">–</td><td class="num">19</td><td class="num">–</td></tr>
+<tr><td>1 hour (interruptible work)</td><td class="num">288</td><td class="num">20</td><td class="num">24</td></tr>
+<tr><td>6 hours</td><td class="num">48</td><td class="num">21</td><td class="num">25</td></tr>
+<tr><td>12 hours</td><td class="num">24</td><td class="num">22</td><td class="num">26</td></tr>
+<tr><td>24 hours</td><td class="num">12</td><td class="num">24</td><td class="num">30</td></tr>
+<tr><td>36 hours</td><td class="num">8</td><td class="num">27</td><td class="num">34</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>P80 is the duration the campaign does not exceed in eight start dates out of ten. The interruptible-work row gives almost the result of the schedule calculation: the mean is half a day higher because a campaign that starts during a storm has to wait for it to pass first. From there on, with the same sea and the same amount of work, the duration grows with the length of the block. With 36-hour blocks the mean is 27 days, 40% more than the schedule's 19.</p>
+
+<div class="pull"><strong>27 days</strong><span>the mean duration of eight boreholes of 36 continuous hours in a sea that stays below the limit 63% of the time: the schedule, with the same percentage, says 19</span></div>
+
+<p>Where the eight days come from shows in the calms. The calms shorter than 36 hours, half of the total, cannot hold a borehole. But they are the shortest ones, and they contain only 13% of the good hours: the rest of the loss lies in the tails of the long calms, the hours left over when one borehole is finished and the next one no longer fits.</p>
+
+<p>Put in the language of the schedule: 288 hours are 12 days of work. The calculation with the percentage adds 59% of weather time to them, the campaign in 36-hour blocks needs 123%.</p>
+"""
+                   + """
+<h2>The window is longer than the operation</h2>
+
+<p>So far every borehole required a window exactly as long as the work. Nobody plans that way: if something goes wrong halfway – equipment to restore, a manoeuvre to repeat – the sea has to stay good long enough to finish or to make everything safe.</p>
+
+<p>For marine operations – lifts, transports, installations – DNV standards have stated this for years. The operation reference period is the planned operation period plus a contingency time, and the required window is as long as the reference period, not as long as the planned period. If contingency is not assessed in detail, the reference period is normally at least twice the planned period; a contingency of 50% is accepted for repetitive operations whose duration is known from experience, and one below 6 hours normally is not.</p>
+
+<p>A borehole is not a marine operation in that sense, but the reasoning applies just the same. The table repeats the 36-hour boreholes asking for longer windows: the work consumed stays at 36 hours per borehole, the window required to start grows.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Eight 36-hour boreholes, required window</th><th class="num">Calendar days (mean)</th><th class="num">Calendar days (P80)</th></tr>
+</thead>
+<tbody>
+<tr><td>36 hours (no contingency)</td><td class="num">27</td><td class="num">34</td></tr>
+<tr><td>54 hours (50% contingency)</td><td class="num">36</td><td class="num">47</td></tr>
+<tr><td>72 hours (reference period doubled)</td><td class="num">47</td><td class="num">64</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>With the reference period doubled the campaign takes 47 days on average, two and a half times the schedule's 19, and in two start dates out of ten it exceeds 64. The workability percentage is the same throughout, 63%.</p>
+
+<h2>The objections</h2>
+
+<p>The first: the weather allowance already covers the weather. It does if it is calculated on persistence. A weather allowance as a percentage of the duration, or the duration divided by workability, is the same calculation as the first row of the table, and in the example it is worth 19 days. The difference between interruptible work and work in blocks does not enter any number derived from the percentage alone, however prudent.</p>
+
+<p>The second: waiting for the window is the contractor's job. It is, and the waiting is still calendar time. On a charter with clauses like those discussed in the article on vessel time classification, a vessel standing by because the sea exceeds the limit is on weather standby and remains on hire: the eight days of the example, or the twenty-eight with the reference period doubled, are largely paid vessel days. That the schedule does not provide for them does not remove them: it moves them from planning to dispute.</p>
+
+<p>The third: a borehole can be suspended. Some can, at a cost, and then the block that counts is not the whole borehole but the part that cannot be interrupted, plus the time to make everything safe. It is the same criterion the DNV standard uses for long operations that can be halted. The method does not change: what changes is the block duration to put in the table, and it has to be declared for each activity instead of being left implicit.</p>
+
+<p>The fourth: the series is synthetic and the real sea is different. True, and that is why the numbers of the example do not transfer to a real site. How much persistence weighs depends on how long the site's calms last compared with the operation's block: where calms are long the difference shrinks, where they are short it grows. That a duration derived from the percentage alone is optimistic for an operation that cannot be interrupted, on the other hand, does not depend on the site: a calm shorter than the block is never used, a longer one leaves a remainder.</p>
+
+<p>The fifth: the forecast is not perfect. In the simulation it is, and that is another reason the numbers are optimistic. With a real forecast the start is decided on a reduced limit, to allow for the uncertainty of the forecast itself: the DNV standard does this with an alpha factor that multiplies the operating limit. In the base-case table, for an operation of up to 36 hours, the factor is 0.62 with a 1 m limit and 0.71 with a 2 m limit; interpolated at 1.5 m it is 0.665, and the borehole starts only on a forecast below 1.0 m. Useful windows become rarer, and the campaign longer.</p>
+"""
+                   + """
+<h2>What to ask for in the schedule</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The duration of the block that cannot be interrupted, for each activity.</strong><span class="t"> How many consecutive hours it needs, what happens if the sea exceeds the limit halfway, and how long it takes to make everything safe.</span></span></li>
+  <li><span class="k">02</span><span><strong>The required window, with its contingency.</strong><span class="t"> Planned period and contingency time declared separately, and the window calculated on their sum.</span></span></li>
+  <li><span class="k">03</span><span><strong>Persistence statistics, not only exceedance.</strong><span class="t"> From the site hindcast, for the limit of each activity and its window: how many windows of that length there are on average per month, and how long the wait for the next one is on average.</span></span></li>
+  <li><span class="k">04</span><span><strong>Duration as a distribution.</strong><span class="t"> The campaign simulated on the hourly hindcast series, starting from many different dates, with the mean and the P80, instead of the work divided by the percentage.</span></span></li>
+  <li><span class="k">05</span><span><strong>The forecast start criterion.</strong><span class="t"> The limit on which the decision to start a block is taken, and how much lower it is than the operating limit, because it is what decides which windows are actually used.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>The workability percentage counts the good hours without looking at whether they are consecutive. For work that is interrupted and resumed that is enough; for an operation that, once started, has to be finished, only calms at least as long as the required window count, and of each one the remainder is lost. In the example that is eight days more than the schedule's nineteen without contingency, and twenty-eight with the reference period doubled. A schedule that declares for each activity the block that cannot be interrupted and the window it needs turns a division into a duration that can be checked against the hindcast.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>DNV, DNV-OS-H101 <em>Marine Operations, General</em>, October 2011: Section 4, B200–B400, reference period TR = TPOP + TC, reference period at least twice the planned period when contingency is not assessed in detail, contingency of 50% for repetitive operations and not less than 6 hours; B500, weather restricted operations; B700 and Table 4-1, alpha factor for waves. In 2016 the standard was replaced by DNVGL-ST-N001 <em>Marine operations and marine warranty</em>, now DNV-ST-N001.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews schedules and metocean analyses on behalf of the client. If you have a campaign with operations that cannot be interrupted and a schedule built on the workability percentage, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'riduzione-marea',
         'topic': 'geoscience',
         'date': '2026-12-04',

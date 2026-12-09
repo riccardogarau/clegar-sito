@@ -1271,3 +1271,62 @@ or ask for a gauge in the area.
 https://www.clegar.it/en/insights/tidal-reduction-distant-gauge/
 
 #offshore #marinesurvey #hydrography #multibeam #offshorewind
+
+---
+
+## Persistenza delle finestre meteo – 9 dicembre 2026
+
+### Italiano
+
+Il mare resta sotto il limite operativo il 63% del tempo. Per
+un'operazione che, una volta iniziata, deve finire, quel numero dice poco.
+
+La percentuale conta le ore buone, non guarda se sono consecutive. Il
+programma divide il lavoro per la percentuale, e il conto è giusto per un
+lavoro che si interrompe a ogni ora e si riprende quando il mare cala.
+
+Un sondaggio che richiede ore continue di mare calmo non è quel lavoro. Una
+calma più corta del sondaggio non serve, e di una calma più lunga si perde
+il resto. In un esempio sintetico – otto sondaggi, stesso mare, stessa
+percentuale – la campagna dura in media molto più di quanto scrive il
+programma, e la differenza raddoppia se la finestra deve coprire anche la
+contingenza.
+
+Il weather allowance non la recupera se è ricavato dalla stessa
+percentuale, per quanto prudente.
+
+Il programma deve dichiarare per ogni attività quante ore non si possono
+interrompere e di quale finestra hanno bisogno, e l'hindcast deve dare statistiche
+di persistenza, non soltanto di superamento.
+
+https://www.clegar.it/insights/persistenza-delle-finestre-meteo/
+
+#offshore #projectmanagement #offshorewind #metocean #geotechnical
+
+### English
+
+The sea stays below the operating limit 63% of the time. For an operation
+that, once started, has to be finished, that number says little.
+
+The percentage counts the good hours without looking at whether they are
+consecutive. The schedule divides the work by the percentage, and the
+arithmetic is right for work that is interrupted at any hour and resumed
+when the sea goes down.
+
+A borehole that needs continuous hours of calm sea is not that work. A calm
+shorter than the borehole is of no use, and of a longer one the remainder
+is lost. In an illustrative example – eight boreholes, same sea, same
+percentage – the campaign takes far longer on average than the schedule
+says, and the difference doubles if the window also has to cover
+contingency.
+
+The weather allowance does not recover it if it is derived from the same
+percentage, however prudent.
+
+The schedule has to declare for each activity how many hours cannot be
+interrupted and what window they need, and the hindcast has to provide
+persistence statistics, not only exceedance.
+
+https://www.clegar.it/en/insights/weather-window-persistence/
+
+#offshore #projectmanagement #offshorewind #metocean #geotechnical
