@@ -53,6 +53,7 @@ Già online, da non riprendere:
 | Quanti ricambi a bordo | Operational Excellence | «un ricambio per componente» contro esemplari installati, guasti di Poisson con m = n · T / MTBF, probabilità di fermo per mancanza del pezzo, giorni persi attesi in funzione del tempo di arrivo del pezzo, obiettivo sulla campagna ripartito sui componenti, MTBF del costruttore contro storia di flotta (IEC 61709), off-hire che sposta il costo e non la data, acquisizione degradata scritta in specifica |
 | La precisione di un USBL | Owner's Engineering | precisione in percentuale della distanza obliqua, statistica della scheda (CEP50, DRMS, sigma) contro tolleranza al 95%, fattori di conversione per errore circolare e allungato, distanza obliqua massima e layback come parametro di programma, heading come errore costante, ripetibilità contro precisione assoluta, distanza obliqua nel registro delle linee |
 | Dune o artefatto di moto | Technical Advisory | residuo di heave al periodo d'incontro con le onde, passo delle bande come velocità per periodo d'incontro, linee reciproche e linea trasversale come prova geometrica, tolleranza S-44 che limita il punto e non la forma, spettro dell'heave come controllo, filtro lungo la linea che toglie anche il fondale vero, superfici per linea contro griglia finale |
+| La persistenza delle finestre meteo | Project Management | percentuale di operatività contro persistenza, lavoro interrompibile contro blocchi continui, calme più corte del blocco e resti delle calme lunghe, durata come distribuzione (media e P80) simulata sulla serie oraria, periodo di riferimento TR = TPOP + TC e contingenza, fattore alfa sul limite di partenza (DNV-OS-H101), statistiche di persistenza dall'hindcast |
 | La marea del porto | Marine Geoscience | riduzione di marea con un mareografo lontano, errore come differenza fra due sinusoidi con il periodo della marea, ritardo contro rapporto di escursione, quota della TVU Order 1a e Special Order, incroci che confrontano due errori e non vedono la parte comune, gradino fra linee adiacenti, zone di marea con correzioni di tempo e di escursione (NOAA HSSD 4.1.6), mareografo temporaneo nell'area, livello dell'acqua dal GNSS come controllo, modello di separazione |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
@@ -177,7 +178,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   né l'accettazione della mobilitazione, che usa il mareografo solo per
   l'immersione dei trasduttori; lo zero idrografico dell'area resta fuori.)*
 
-### Project Management — 4 articoli pubblicati
+### Project Management — 5 articoli pubblicati
 - [x] Le interfacce fra contractor: dove si rompono e chi le tiene — 2026-10-16
   *(tratta la stessa parola con due significati in due contratti separati. Non
   si sovrappone alla readiness review, che riapre una voce chiusa su una
@@ -196,6 +197,15 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   float, né il merge bias, che riguarda probabilità, né la coda fra
   acquisizione e processing, che riguarda l'attesa fra due fasi: qui si
   tratta di come un indice di avanzamento misura il ritardo.)*
+- [x] Il 63% del tempo non è una finestra: la durata delle operazioni che non si interrompono — 2026-12-09
+  *(aggiunto il 2026-12-09: Project Management era l'unica linea con quattro
+  articoli e non aveva voci in arretrato. L'esempio è una campagna di otto
+  sondaggi da 36 ore continue con limite Hs 1,5 m e operatività del 63%: 19
+  giorni nel programma, 27 di media simulati sulla serie oraria, 47 con il
+  periodo di riferimento doppio. Non riprende il critical path, che usa la
+  percentuale di operatività per decidere quale path vincola, né il merge
+  bias, che riguarda probabilità di path paralleli: qui si tratta della
+  persistenza e del blocco che non si interrompe.)*
 
 ## Che cosa si consegna per ogni articolo
 
