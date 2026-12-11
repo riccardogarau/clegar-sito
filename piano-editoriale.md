@@ -55,12 +55,13 @@ Già online, da non riprendere:
 | Dune o artefatto di moto | Technical Advisory | residuo di heave al periodo d'incontro con le onde, passo delle bande come velocità per periodo d'incontro, linee reciproche e linea trasversale come prova geometrica, tolleranza S-44 che limita il punto e non la forma, spettro dell'heave come controllo, filtro lungo la linea che toglie anche il fondale vero, superfici per linea contro griglia finale |
 | La persistenza delle finestre meteo | Project Management | percentuale di operatività contro persistenza, lavoro interrompibile contro blocchi continui, calme più corte del blocco e resti delle calme lunghe, durata come distribuzione (media e P80) simulata sulla serie oraria, periodo di riferimento TR = TPOP + TC e contingenza, fattore alfa sul limite di partenza (DNV-OS-H101), statistiche di persistenza dall'hindcast |
 | La marea del porto | Marine Geoscience | riduzione di marea con un mareografo lontano, errore come differenza fra due sinusoidi con il periodo della marea, ritardo contro rapporto di escursione, quota della TVU Order 1a e Special Order, incroci che confrontano due errori e non vedono la parte comune, gradino fra linee adiacenti, zone di marea con correzioni di tempo e di escursione (NOAA HSSD 4.1.6), mareografo temporaneo nell'area, livello dell'acqua dal GNSS come controllo, modello di separazione |
+| Autonomia della nave e scali | Operational Excellence | autonomia in giorni come quantità a bordo diviso consumo, consumo per modo (transito, rilievo, DP, attesa del meteo), autonomia dell'offerta calcolata sul rilievo contro campagna in DP, numero di scali a gradini, scalo nel brutto tempo solo se scelto e margine che aggiunge scali, rifornimento in mare e cambio equipaggio in elicottero, giorni di scalo registrati come transito, autonomia residua nel rapporto giornaliero |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
 ## Arretrato
 
-### Operational Excellence — 5 articoli pubblicati
+### Operational Excellence — 6 articoli pubblicati
 - [x] La classificazione del tempo nave: chi paga la giornata in cui non si è lavorato — 2026-10-05
 - [x] Readiness review: che cosa si verifica prima che la nave parta — 2026-10-05
   *(tratta persone, documenti, permessi, interfacce e contingenze. La verifica
@@ -89,6 +90,18 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   classificazione del tempo nave, che riguarda chi paga la giornata, né la
   readiness review, che verifica ciò che c'è a bordo senza dimensionarlo; il
   calcolo sulla campagna usa l'aritmetica del merge bias e lo cita.)*
+
+- [x] 35 giorni di autonomia, uno scalo ogni 20: quanto dura davvero una tratta in campagna — 2026-12-11
+  *(aggiunto il 2026-12-11: tutte e cinque le linee erano a pari merito con
+  cinque articoli, vinceva Operational Excellence per ordine, e non aveva
+  voci in arretrato. L'esempio è un'autonomia dichiarata di 35 giorni,
+  calcolata sul consumo di un rilievo, che in una campagna geotecnica al 70%
+  in DP diventa 20,2: quattro scali invece di due in 90 giorni sul posto,
+  cinque giorni di calendario in più. Non riprende la classificazione del
+  tempo nave, che riguarda chi paga la giornata, né la persistenza delle
+  finestre meteo, che riguarda le calme, né i ricambi, che riguardano i
+  guasti. Le clausole SUPPLYTIME sul carburante non sono state citate perché
+  non è stato possibile verificarne il testo.)*
 
 ### Owner's Engineering — 5 articoli pubblicati
 - [x] Il witnessing di una calibrazione: che cosa si firma e che cosa si guarda — 2026-10-08
