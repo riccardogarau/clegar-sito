@@ -1330,3 +1330,62 @@ persistence statistics, not only exceedance.
 https://www.clegar.it/en/insights/weather-window-persistence/
 
 #offshore #projectmanagement #offshorewind #metocean #geotechnical
+
+---
+
+## Autonomia della nave e scali – 11 dicembre 2026
+
+### Italiano
+
+L'offerta dichiara 35 giorni di autonomia. In una campagna geotecnica la
+stessa nave torna in porto ogni 20.
+
+Il numero non è sbagliato. L'autonomia in giorni è una divisione: il
+carburante a bordo diviso un consumo giornaliero. Il numeratore sta nella
+scheda della nave, il denominatore dipende dal lavoro – transito, rilievo,
+posizionamento dinamico, attesa del meteo – e la scheda non dice quale ha
+usato.
+
+In un esempio sintetico i 35 giorni sono l'autonomia con il consumo di un
+rilievo geofisico. La campagna passa sette decimi del tempo in DP, che
+consuma più del doppio. Il programma prevede due scali in 90 giorni sul
+posto; la nave ne fa quattro.
+
+Nel rapporto giornaliero quei giorni compaiono come transito e sosta in
+porto, attività classificate correttamente. Nessuna categoria dice che il
+programma non li prevedeva.
+
+Nell'offerta servono l'autonomia per risorsa e il consumo per modo, ricavato
+dai registri di bordo. Nel programma, il piano degli scali calcolato su ogni
+fase della campagna.
+
+https://www.clegar.it/insights/autonomia-della-nave-e-scali/
+
+#offshore #marinesurvey #operationalexcellence #offshorewind #geotechnical
+
+### English
+
+The proposal declares 35 days of endurance. On a geotechnical campaign the
+same vessel goes back to port every 20.
+
+The figure is not wrong. Endurance in days is a division: the fuel on board
+divided by a daily consumption. The numerator is on the vessel's datasheet;
+the denominator depends on the work – transit, survey, dynamic positioning,
+waiting on weather – and the datasheet does not say which one it used.
+
+In an illustrative example the 35 days are the endurance at the consumption
+of a geophysical survey. The campaign spends seven tenths of its time on DP,
+which burns more than twice as much. The schedule provides for two port
+calls in 90 days on site; the vessel makes four.
+
+In the daily report those days show up as transit and time in port,
+activities correctly classified. No category says that the schedule did not
+provide for them.
+
+The proposal needs endurance by resource and consumption by mode, taken from
+the vessel's logs. The schedule needs a port call plan calculated on each
+phase of the campaign.
+
+https://www.clegar.it/en/insights/vessel-endurance-and-port-calls/
+
+#offshore #marinesurvey #operationalexcellence #offshorewind #geotechnical

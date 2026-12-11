@@ -15,6 +15,233 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'autonomia-scali',
+        'topic': 'excellence',
+        'date': '2026-12-11',
+        'slug': {'it': 'autonomia-della-nave-e-scali',
+                 'en': 'vessel-endurance-and-port-calls'},
+        'title': {
+            'it': '35 giorni di autonomia, uno scalo ogni 20: quanto dura davvero una tratta in campagna',
+            'en': '35 days’ endurance, a port call every 20: how long a leg really lasts on a campaign',
+        },
+        'meta_title': {
+            'it': 'Autonomia della nave e scali nel programma | Insights',
+            'en': 'Vessel endurance and port calls in the schedule | Insights',
+        },
+        'desc': {
+            'it': ("Perché l'autonomia dichiarata da una nave dipende dal consumo con cui è calcolata, quanti "
+                   "scali in più ne derivano in una campagna in DP, e che cosa chiedere nell'offerta e nel "
+                   "programma."),
+            'en': ('Why the endurance a vessel declares depends on the consumption it is calculated with, how '
+                   'many extra port calls follow on a DP campaign, and what to ask for in the proposal and '
+                   'the schedule.'),
+        },
+        'abstract': {
+            'it': ("L'offerta dichiara 35 giorni di autonomia e il programma prevede due scali in 90 giorni di "
+                   "lavoro sul posto. In una campagna geotecnica che passa il 70% del tempo in DP il carburante "
+                   "dura 20 giorni, e gli scali sono quattro: cinque giorni di calendario che il programma non "
+                   "riporta e che il rapporto giornaliero registra come transito."),
+            'en': ('The proposal declares 35 days of endurance and the schedule provides for two port calls in '
+                   '90 days on site. On a geotechnical campaign that spends 70% of its time on DP the fuel lasts '
+                   '20 days, and there are four calls: five calendar days the schedule does not show and the '
+                   'daily report records as transit.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">L'offerta per una campagna geotecnica da nave dichiara un'autonomia di 35 giorni. Il sito è a 180 miglia dal porto di appoggio, il lavoro richiede 90 giorni sul posto, e il programma prevede due scali per il rifornimento: 90 giorni divisi in tratte da 35. La nave ne fa quattro. Il numero dell'offerta non è sbagliato: è l'autonomia con il consumo di un rilievo geofisico, mentre la campagna passa sette decimi del tempo in posizionamento dinamico (DP), che consuma più del doppio.</p>
+
+<p>Questo articolo mostra perché l'autonomia non è una caratteristica della nave ma il rapporto fra ciò che ha a bordo e il consumo con cui lo usa, quanti scali e quanti giorni ne derivano nell'esempio, quali obiezioni si sentono e che cosa chiedere nell'offerta e nel programma.</p>
+
+<h2>Che cosa misura l'autonomia</h2>
+
+<p>L'autonomia in giorni è una divisione: una quantità a bordo divisa per un consumo giornaliero. Il numeratore sta nella scheda della nave – capacità dei serbatoi, acqua dolce, viveri. Il denominatore no, perché dipende da che cosa fa la nave: in transito, in rilievo a quattro o cinque nodi, ferma in DP su un punto, o in attesa che il mare cali. Lo stesso serbatoio dura un numero di giorni diverso in ciascuno di questi modi, e un'autonomia scritta senza il modo non dice per quale vale.</p>
+
+<p>Le quantità a bordo, poi, sono più d'una. Carburante, acqua dolce e viveri hanno ciascuno la propria autonomia, e lo stesso vale per la rotazione dell'equipaggio quando il cambio si fa in porto. Il ritmo degli scali lo decide la più corta. Nell'esempio è il carburante, e il resto dell'articolo segue quello.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da una nave o da un progetto reali. La nave parte con 380 m³ di gasolio utilizzabile e deve arrivare in porto con almeno 40 m³, la riserva che l'armatore si è dato. Il sito è a 180 miglia: a 10 nodi sono 18 ore di transito in ciascun verso, e 13,5 m³ di carburante con un consumo di transito di 18 m³ al giorno. Tolti la riserva, l'andata e il ritorno, per il lavoro sul posto restano 313 m³ a ogni tratta, cioè fra uno scalo e il successivo.</p>
+
+<p>Sul posto la nave consuma 9 m³ al giorno in rilievo, 20 in DP e 5 in attesa del meteo. Il mare consente di lavorare il 70% del tempo; nel restante 30% la nave aspetta. Ogni scalo richiede l'andata, il ritorno e 24 ore in banchina: 60 ore, due giorni e mezzo.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Impiego sul posto</th><th class="num">Consumo (m³/giorno)</th><th class="num">Autonomia sul posto (giorni)</th></tr>
+</thead>
+<tbody>
+<tr><td>solo rilievo</td><td class="num">9,0</td><td class="num">34,8</td></tr>
+<tr><td>solo DP</td><td class="num">20,0</td><td class="num">15,7</td></tr>
+<tr><td>solo attesa del meteo</td><td class="num">5,0</td><td class="num">62,6</td></tr>
+<tr><td>campagna di rilievo: 70% rilievo, 30% attesa</td><td class="num">7,8</td><td class="num">40,1</td></tr>
+<tr><td>campagna geotecnica: 70% DP, 30% attesa</td><td class="num">15,5</td><td class="num">20,2</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>La prima riga è il numero dell'offerta: 313 m³ divisi per 9 fanno 34,8 giorni, arrotondati a 35. È l'autonomia giusta per il lavoro che quella nave fa più spesso. Nella campagna geotecnica, con lo stesso serbatoio, scende a 20,2 giorni: il DP consuma più del doppio del rilievo, e le ore di attesa, che consumano poco, non bastano a compensare.</p>
+
+<div class="pull"><strong>20 giorni</strong><span>l'autonomia della nave nella campagna geotecnica dell'esempio: l'offerta ne dichiara 35, calcolati sul consumo di un rilievo</span></div>
+"""
+                   + """
+<h2>Gli scali che ne derivano</h2>
+
+<p>Novanta giorni sul posto con 35 giorni di autonomia richiedono due scali, ai giorni 35 e 70. Con 20,2 giorni ne richiedono quattro, ai giorni 20,2, 40,4, 60,6 e 80,8, e l'ultima tratta dura 9,2 giorni.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th></th><th class="num">Programma</th><th class="num">Campagna</th></tr>
+</thead>
+<tbody>
+<tr><td>Autonomia sul posto (giorni)</td><td class="num">35</td><td class="num">20,2</td></tr>
+<tr><td>Scali</td><td class="num">2</td><td class="num">4</td></tr>
+<tr><td>Giorni di scalo</td><td class="num">5,0</td><td class="num">10,0</td></tr>
+<tr><td>Giorni di calendario, con i transiti di inizio e fine</td><td class="num">96,5</td><td class="num">101,5</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>I due scali in più valgono cinque giorni di calendario, il 5% della campagna. E il numero di scali non cresce in proporzione: cresce a gradini. Con 20,2 giorni di autonomia, fino a 80 giorni sul posto bastano tre scali; oltre ne serve un quarto, e nell'esempio i giorni sono 90. Una campagna che il meteo allunga di qualche giorno può aggiungere uno scalo intero, che a sua volta la allunga ancora.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: l'autonomia dichiarata è corretta. Lo è, per il modo in cui è calcolata. Il difetto non sta nel numero ma nell'uso: il programma ha diviso la durata della campagna per un'autonomia calcolata su un altro lavoro. Una scheda che desse il consumo per modo renderebbe il conto immediato; una che dà un solo numero in giorni lo nasconde.</p>
+
+<p>La seconda: lo scalo si fa quando il mare è brutto, e allora non costa niente. Costa meno se lo si sceglie, non se capita. Uno scalo che cade a caso rispetto al meteo trova il mare lavorabile per il 70% delle sue ore, come ogni altro momento della campagna, e quelle ore di lavoro vanno recuperate sul posto: in media il calendario si allunga dell'intera durata dello scalo. Per far cadere lo scalo in una mareggiata bisogna poterla aspettare, cioè partire con un margine di carburante. Con tre giorni di margine la tratta scende a 17,2 giorni, e gli scali in 90 giorni passano da quattro a cinque. Lo scambio fra margine e numero di scali è una scelta da fare nel programma, non a bordo il giorno in cui il carburante scarseggia.</p>
+
+<p>La terza: il carburante si può prendere in mare, e l'equipaggio si può cambiare con l'elicottero o con una nave di appoggio. Si può, e spesso costa meno di uno scalo. Ma anche queste soluzioni hanno un limite di stato del mare per il trasferimento, un costo e un ritmo, e il ritmo lo decide di nuovo il consumo. Se il contractor intende usarle, il posto per dirlo è l'offerta, con la frequenza e le condizioni, non il rapporto giornaliero.</p>
+
+<p>La quarta: cinque giorni su cento sono pochi. Sono pochi rispetto alla campagna, non rispetto al float che la separa dalla milestone successiva, e soprattutto non compaiono come scostamento da nessuna parte. Nel rapporto giornaliero i giorni di scalo sono transito e sosta in porto, attività classificate correttamente: nessuna categoria dice che il programma non li prevedeva. Lo scostamento si vede alla fine, distribuito su voci tutte legittime.</p>
+
+<p>La quinta: i consumi sono sintetici, e una nave vera consuma in modo diverso. È vero, e il consumo in DP dipende anche dal mare e dalla corrente: per questo i numeri dell'esempio non si trasferiscono a una nave reale. Si trasferisce il meccanismo. Se il lavoro previsto consuma più di quello su cui è calcolata l'autonomia, la tratta si accorcia nella stessa proporzione. I consumi veri stanno nei registri di bordo delle campagne precedenti, ed è da lì che vanno presi.</p>
+"""
+                   + """
+<h2>Che cosa chiedere nell'offerta e nel programma</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>L'autonomia per risorsa, non un numero solo.</strong><span class="t"> Carburante, acqua dolce, viveri e rotazione dell'equipaggio, ciascuno con la propria durata, e l'indicazione di quale vincola gli scali.</span></span></li>
+  <li><span class="k">02</span><span><strong>Il consumo per modo di impiego.</strong><span class="t"> Transito, rilievo, DP, attesa del meteo e sosta in porto, in m³ al giorno, ricavati dai registri di bordo delle campagne precedenti e non dalla scheda della nave.</span></span></li>
+  <li><span class="k">03</span><span><strong>La riserva e la durata dello scalo.</strong><span class="t"> Con quanto carburante la nave deve arrivare in porto, quante ore servono in banchina e da quale porto, perché da lì dipende il transito.</span></span></li>
+  <li><span class="k">04</span><span><strong>Il piano degli scali nel programma.</strong><span class="t"> Calcolato sul consumo di ogni fase della campagna, con le date previste, il margine con cui si parte per poter scegliere il momento, e le eventuali alternative in mare con i loro limiti.</span></span></li>
+  <li><span class="k">05</span><span><strong>L'autonomia residua nel rapporto giornaliero.</strong><span class="t"> I giorni di autonomia che restano al consumo della fase in corso, accanto ai giorni che mancano allo scalo previsto. Quando il primo numero scende sotto il secondo, lo scalo si anticipa, e il programma va aggiornato quel giorno, non a fine campagna.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>L'autonomia in giorni è una quantità a bordo divisa per un consumo, e il consumo dipende dal lavoro. Un'autonomia dichiarata senza il modo con cui è calcolata vale per un lavoro che forse non è il vostro: nell'esempio, 35 giorni in rilievo diventano 20 in una campagna in DP, e due scali diventano quattro. Un'offerta che dà i consumi per modo e un programma che ne ricava gli scali trasformano un numero di scheda in un piano che si può verificare dal primo giorno di campagna.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>Su questo sito: <em>Il 63% del tempo non è una finestra: la durata delle operazioni che non si interrompono</em>, per il meteo trattato come persistenza e non come percentuale; <em>La classificazione del tempo nave: chi paga la giornata in cui non si è lavorato</em>, per le categorie del rapporto giornaliero; <em>Le lessons learned che nessuno rilegge, e come si scrive una nota che verrà usata</em>, per la misura scritta come parametro invece che come percentuale.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rilegge offerte e programmi operativi per conto del committente. Se avete una campagna con un piano degli scali costruito sull'autonomia di scheda, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The proposal for a vessel-based geotechnical campaign declares an endurance of 35 days. The site is 180 miles from the supply port, the work needs 90 days on site, and the schedule provides for two port calls to replenish: 90 days divided into legs of 35. The vessel makes four. The figure in the proposal is not wrong: it is the endurance at the consumption of a geophysical survey, while the campaign spends seven tenths of its time on dynamic positioning (DP), which burns more than twice as much.</p>
+
+<p>This article shows why endurance is not a property of the vessel but the ratio between what it has on board and the consumption it uses it at, how many port calls and how many days follow in the example, which objections come up and what to ask for in the proposal and the schedule.</p>
+
+<h2>What endurance measures</h2>
+
+<p>Endurance in days is a division: a quantity on board divided by a daily consumption. The numerator is on the vessel's datasheet – tank capacity, fresh water, provisions. The denominator is not, because it depends on what the vessel is doing: in transit, surveying at four or five knots, holding on DP over a location, or waiting for the sea to go down. The same tank lasts a different number of days in each of these modes, and an endurance written without the mode does not say which one it applies to.</p>
+
+<p>And there is more than one quantity on board. Fuel, fresh water and provisions each have their own endurance, and so does the crew rotation when the change is made in port. The rhythm of the port calls is set by the shortest. In the example it is the fuel, and the rest of the article follows that.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real vessel or project. The vessel sails with 380 m³ of usable gas oil and has to reach port with at least 40 m³, the reserve its owner has set. The site is 180 miles away: at 10 knots that is 18 hours of transit each way, and 13.5 m³ of fuel at a transit consumption of 18 m³ per day. After the reserve, the outbound and the return transit, 313 m³ are left for the work on site on each leg, that is between one port call and the next.</p>
+
+<p>On site the vessel burns 9 m³ per day surveying, 20 on DP and 5 waiting on weather. The sea allows work 70% of the time; for the remaining 30% the vessel waits. Each port call takes the outbound transit, the return and 24 hours alongside: 60 hours, two and a half days.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Use on site</th><th class="num">Consumption (m³/day)</th><th class="num">Endurance on site (days)</th></tr>
+</thead>
+<tbody>
+<tr><td>survey only</td><td class="num">9.0</td><td class="num">34.8</td></tr>
+<tr><td>DP only</td><td class="num">20.0</td><td class="num">15.7</td></tr>
+<tr><td>waiting on weather only</td><td class="num">5.0</td><td class="num">62.6</td></tr>
+<tr><td>survey campaign: 70% survey, 30% waiting</td><td class="num">7.8</td><td class="num">40.1</td></tr>
+<tr><td>geotechnical campaign: 70% DP, 30% waiting</td><td class="num">15.5</td><td class="num">20.2</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The first row is the figure in the proposal: 313 m³ divided by 9 makes 34.8 days, rounded to 35. It is the right endurance for the work that vessel does most often. On the geotechnical campaign, with the same tank, it falls to 20.2 days: DP burns more than twice as much as surveying, and the hours of waiting, which burn little, are not enough to make up for it.</p>
+
+<div class="pull"><strong>20 days</strong><span>the vessel's endurance on the geotechnical campaign of the example: the proposal declares 35, calculated at the consumption of a survey</span></div>
+"""
+                   + """
+<h2>The port calls that follow</h2>
+
+<p>Ninety days on site with 35 days of endurance need two port calls, on days 35 and 70. With 20.2 days they need four, on days 20.2, 40.4, 60.6 and 80.8, and the last leg lasts 9.2 days.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th></th><th class="num">Schedule</th><th class="num">Campaign</th></tr>
+</thead>
+<tbody>
+<tr><td>Endurance on site (days)</td><td class="num">35</td><td class="num">20.2</td></tr>
+<tr><td>Port calls</td><td class="num">2</td><td class="num">4</td></tr>
+<tr><td>Port call days</td><td class="num">5.0</td><td class="num">10.0</td></tr>
+<tr><td>Calendar days, with the opening and closing transits</td><td class="num">96.5</td><td class="num">101.5</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The two extra calls are worth five calendar days, 5% of the campaign. And the number of calls does not grow in proportion: it grows in steps. With 20.2 days of endurance, up to 80 days on site three calls are enough; beyond that a fourth is needed, and in the example the days are 90. A campaign that the weather stretches by a few days can add a whole port call, which in turn stretches it further.</p>
+
+<h2>The objections</h2>
+
+<p>The first: the declared endurance is correct. It is, for the mode it is calculated in. The fault is not in the figure but in its use: the schedule divided the duration of the campaign by an endurance calculated on different work. A datasheet giving consumption by mode would make the calculation immediate; one giving a single figure in days hides it.</p>
+
+<p>The second: the port call is made when the sea is bad, and then it costs nothing. It costs less if it is chosen, not if it happens. A port call falling at random with respect to the weather finds the sea workable for 70% of its hours, like any other moment of the campaign, and those working hours have to be made up on site: on average the calendar grows by the whole duration of the call. To make the call fall in a storm one has to be able to wait for the storm, that is sail with a fuel margin. With three days of margin the leg falls to 17.2 days, and the calls in 90 days go from four to five. The trade-off between margin and number of calls is a choice to make in the schedule, not on board on the day fuel runs low.</p>
+
+<p>The third: fuel can be taken at sea, and the crew can be changed by helicopter or by a support vessel. It can, and it often costs less than a port call. But these solutions too have a sea state limit for the transfer, a cost and a rhythm, and the rhythm is again set by consumption. If the contractor intends to use them, the place to say so is the proposal, with the frequency and the conditions, not the daily report.</p>
+
+<p>The fourth: five days out of a hundred are few. They are few compared with the campaign, not compared with the float that separates it from the next milestone, and above all they do not show up as a deviation anywhere. In the daily report the port call days are transit and time in port, activities correctly classified: no category says that the schedule did not provide for them. The deviation shows at the end, spread over items that are all legitimate.</p>
+
+<p>The fifth: the consumptions are synthetic, and a real vessel burns differently. True, and consumption on DP also depends on sea and current: that is why the numbers of the example do not transfer to a real vessel. The mechanism does. If the planned work burns more than the work the endurance is calculated on, the leg shortens in the same proportion. The real consumptions are in the vessel's logs from previous campaigns, and that is where they have to be taken from.</p>
+"""
+                   + """
+<h2>What to ask for in the proposal and the schedule</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Endurance by resource, not a single figure.</strong><span class="t"> Fuel, fresh water, provisions and crew rotation, each with its own duration, and a statement of which one constrains the port calls.</span></span></li>
+  <li><span class="k">02</span><span><strong>Consumption by mode of use.</strong><span class="t"> Transit, survey, DP, waiting on weather and time in port, in m³ per day, taken from the vessel's logs of previous campaigns and not from its datasheet.</span></span></li>
+  <li><span class="k">03</span><span><strong>The reserve and the duration of a port call.</strong><span class="t"> How much fuel the vessel has to reach port with, how many hours are needed alongside and from which port, because the transit depends on it.</span></span></li>
+  <li><span class="k">04</span><span><strong>The port call plan in the schedule.</strong><span class="t"> Calculated on the consumption of each phase of the campaign, with the planned dates, the margin the vessel sails with so the moment can be chosen, and any alternatives at sea with their limits.</span></span></li>
+  <li><span class="k">05</span><span><strong>Remaining endurance in the daily report.</strong><span class="t"> The days of endurance left at the consumption of the current phase, next to the days remaining to the planned port call. When the first number falls below the second, the call is brought forward, and the schedule is updated that day, not at the end of the campaign.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>Endurance in days is a quantity on board divided by a consumption, and the consumption depends on the work. An endurance declared without the mode it is calculated in applies to work that may not be yours: in the example, 35 days of surveying become 20 on a DP campaign, and two port calls become four. A proposal that gives consumption by mode and a schedule that derives the port calls from it turn a datasheet figure into a plan that can be checked from the first day of the campaign.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>On this site: <em>63% of the time is not a window: the duration of operations that cannot be interrupted</em>, for weather treated as persistence rather than as a percentage; <em>Classifying vessel time: who pays for the day nothing was done</em>, for the categories of the daily report; <em>The lessons learned nobody rereads, and how to write a note that will be used</em>, for a measure written as a parameter rather than as a percentage.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews proposals and operational schedules on behalf of the client. If you have a campaign with a port call plan built on datasheet endurance, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'persistenza-finestre',
         'topic': 'pm',
         'date': '2026-12-09',
