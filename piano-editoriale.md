@@ -56,6 +56,7 @@ Già online, da non riprendere:
 | La persistenza delle finestre meteo | Project Management | percentuale di operatività contro persistenza, lavoro interrompibile contro blocchi continui, calme più corte del blocco e resti delle calme lunghe, durata come distribuzione (media e P80) simulata sulla serie oraria, periodo di riferimento TR = TPOP + TC e contingenza, fattore alfa sul limite di partenza (DNV-OS-H101), statistiche di persistenza dall'hindcast |
 | La marea del porto | Marine Geoscience | riduzione di marea con un mareografo lontano, errore come differenza fra due sinusoidi con il periodo della marea, ritardo contro rapporto di escursione, quota della TVU Order 1a e Special Order, incroci che confrontano due errori e non vedono la parte comune, gradino fra linee adiacenti, zone di marea con correzioni di tempo e di escursione (NOAA HSSD 4.1.6), mareografo temporaneo nell'area, livello dell'acqua dal GNSS come controllo, modello di separazione |
 | Autonomia della nave e scali | Operational Excellence | autonomia in giorni come quantità a bordo diviso consumo, consumo per modo (transito, rilievo, DP, attesa del meteo), autonomia dell'offerta calcolata sul rilievo contro campagna in DP, numero di scali a gradini, scalo nel brutto tempo solo se scelto e margine che aggiunge scali, rifornimento in mare e cambio equipaggio in elicottero, giorni di scalo registrati come transito, autonomia residua nel rapporto giornaliero |
+| L'altezza del magnetometro | Owner's Engineering | anomalia di un oggetto compatto che decresce con il cubo della distanza (quadrato per una condotta), punto peggiore a metà fra le linee e alla profondità di sepoltura, altezza massima ricavata da distanza di rilevamento, spaziatura e sepoltura, altezza media contro altezza punto per punto, sand wave che alzano il towfish, linee di riempimento contro altezza oltre cui nessuna spaziatura basta, target di riferimento misurato a più distanze in mobilitazione, gradiometro con la quarta potenza, copertura calcolata ogni giorno dal registro delle altezze |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
@@ -103,7 +104,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   guasti. Le clausole SUPPLYTIME sul carburante non sono state citate perché
   non è stato possibile verificarne il testo.)*
 
-### Owner's Engineering — 5 articoli pubblicati
+### Owner's Engineering — 6 articoli pubblicati
 - [x] Il witnessing di una calibrazione: che cosa si firma e che cosa si guarda — 2026-10-08
   *(tratta il patch test di roll e il residuo della passata di conferma: la
   verifica a tappeto della mobilitazione resta alla voce successiva, che
@@ -136,6 +137,18 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   trasduttori, né il rappresentante a bordo, che riguarda la perdita delle
   correzioni GNSS: qui si tratta della statistica con cui è scritta una
   precisione acustica.)*
+- [x] Quattro metri dal fondale: l'altezza di un magnetometro e i target che non vede — 2026-12-14
+  *(aggiunto il 2026-12-14: Owner's Engineering, Technical Advisory, Marine
+  Geoscience e Project Management erano a pari merito con cinque articoli,
+  vinceva Owner's Engineering per ordine, e non aveva voci in arretrato.
+  L'esempio è un rilievo UXO con linee ogni 5 m e limite di 4 m: una linea
+  con altezza media di 3,9 m lascia scoperto il 16% della striscia per un
+  target sepolto a 1 m, perché sulle sand wave il sensore sale a 4,8 e 5,2 m.
+  Non riprende la spaziatura delle linee, che riguarda l'ombra del side scan
+  sotto la linea, né l'USBL, che riguarda la statistica di una precisione di
+  posizione, né il rappresentante a bordo, che riguarda le correzioni GNSS
+  perse. CIRIA C754 non è stata citata perché l'anno di edizione risulta
+  incerto (2015 o 2016) e il testo non è stato consultato.)*
 
 ### Technical Advisory & Assurance — 5 articoli pubblicati
 - [x] La seconda opinione prima di firmare un'accettazione — 2026-10-09
