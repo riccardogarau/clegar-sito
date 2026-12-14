@@ -1389,3 +1389,62 @@ phase of the campaign.
 https://www.clegar.it/en/insights/vessel-endurance-and-port-calls/
 
 #offshore #marinesurvey #operationalexcellence #offshorewind #geotechnical
+
+---
+
+## Altezza del magnetometro – 14 dicembre 2026
+
+### Italiano
+
+La linea vola a 3,9 m di media dal fondale, e la specifica chiede al massimo
+4. Sul 16% della striscia fra due linee, un target sepolto a un metro non si vede.
+
+Un oggetto ferroso compatto produce un'anomalia che decresce con il cubo
+della distanza dal sensore. E la distanza che conta non è l'altezza: è quella
+dal punto peggiore, a metà fra due linee e alla profondità di sepoltura che
+la specifica chiede di indagare.
+
+In un esempio sintetico, quando il sensore sale la copertura non cala in
+proporzione: oltre un certo punto crolla, e mezzo metro basta a passare dalla
+striscia quasi intera a niente. E i tratti alti cadono sulle sand wave, dove il towfish
+non segue il fondale e un oggetto ha più probabilità di essere sepolto.
+
+Una media conforme non dice niente di quei tratti. L'altezza va verificata
+punto per punto, e la copertura calcolata ogni giorno dal registro delle
+altezze, mentre la nave è ancora in zona e le linee di riempimento costano
+poco.
+
+Nella specifica servono il target di riferimento, la profondità di sepoltura
+e un'altezza massima ricavata da queste, non scelta.
+
+https://www.clegar.it/insights/altezza-del-magnetometro/
+
+#offshore #marinesurvey #UXO #offshorewind #hydrography
+
+### English
+
+The line flies 3.9 m above the seabed on average, and the specification asks
+for 4 at most. Over 16% of the strip between two lines, a target buried one
+metre deep goes unseen.
+
+A compact ferrous object produces an anomaly that falls off with the cube of
+its distance from the sensor. And the distance that matters is not the
+altitude: it is the distance to the worst point, halfway between two lines
+and at the burial depth the specification asks to search to.
+
+In an illustrative example, as the sensor rises coverage does not drop in
+proportion: beyond a certain point it collapses, and half a metre is enough
+to go from almost the whole strip to nothing. And the high segments fall on sand waves,
+where the towfish does not follow the seabed and an object is more likely to
+be buried.
+
+A compliant mean says nothing about those segments. Altitude has to be
+checked point by point, and coverage computed every day from the altitude
+log, while the vessel is still in the area and infill lines cost little.
+
+The specification needs the reference target, the burial depth, and a
+maximum altitude derived from them, not chosen.
+
+https://www.clegar.it/en/insights/magnetometer-altitude/
+
+#offshore #marinesurvey #UXO #offshorewind #hydrography

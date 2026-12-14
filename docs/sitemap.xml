@@ -164,6 +164,24 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.clegar.it/insights/altezza-del-magnetometro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/altezza-del-magnetometro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/magnetometer-altitude/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/altezza-del-magnetometro/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.clegar.it/en/insights/magnetometer-altitude/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/altezza-del-magnetometro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/magnetometer-altitude/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/altezza-del-magnetometro/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.clegar.it/insights/autonomia-della-nave-e-scali/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/autonomia-della-nave-e-scali/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/vessel-endurance-and-port-calls/"/>

@@ -15,6 +15,232 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'altezza-magnetometro',
+        'topic': 'owners',
+        'date': '2026-12-14',
+        'slug': {'it': 'altezza-del-magnetometro',
+                 'en': 'magnetometer-altitude'},
+        'title': {
+            'it': "Quattro metri dal fondale: l'altezza di un magnetometro e i target che non vede",
+            'en': 'Four metres above the seabed: magnetometer altitude and the targets it does not see',
+        },
+        'meta_title': {
+            'it': 'Altezza del magnetometro in un rilievo UXO | Insights',
+            'en': 'Magnetometer altitude on a UXO survey | Insights',
+        },
+        'desc': {
+            'it': ("Perché in un rilievo magnetometrico per UXO l'altezza del sensore va ricavata dalla distanza "
+                   "di rilevamento, dalla spaziatura e dalla sepoltura, e verificata punto per punto invece che "
+                   "in media."),
+            'en': ('Why on a UXO magnetometer survey the sensor altitude has to be derived from detection range, '
+                   'line spacing and burial depth, and checked point by point rather than on average.'),
+        },
+        'abstract': {
+            'it': ("La specifica chiede linee ogni 5 m e il sensore a non più di 4 m dal fondale, e la linea "
+                   "registra un'altezza media di 3,9 m. Sul 16% della striscia fra quella linea e la successiva, "
+                   "però, un target sepolto a un metro non supera la soglia: l'anomalia decresce con il cubo "
+                   "della distanza, e la distanza conta in ogni punto, non in media."),
+            'en': ('The specification asks for lines every 5 m and the sensor no more than 4 m above the seabed, '
+                   'and the line logs a mean altitude of 3.9 m. Over 16% of the strip between that line and the '
+                   'next, though, a target buried one metre deep does not exceed the threshold: the anomaly falls '
+                   'off with the cube of distance, and distance counts at every point, not on average.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">La specifica di un rilievo magnetometrico per la ricerca di ordigni inesplosi (UXO) chiede linee ogni 5 m e il sensore a non più di 4 m dal fondale. Il registro di una linea riporta un'altezza media di 3,9 m, e la linea passa il controllo. Su quasi un sesto della striscia fra quella linea e la successiva, però, un oggetto come il target di riferimento, sepolto a un metro, non darebbe un'anomalia sopra la soglia di rilevamento. La media è giusta. Il difetto è che l'anomalia non dipende dall'altezza media, ma dalla distanza fra il sensore e l'oggetto nel punto in cui l'oggetto si trova, e decresce con il cubo di quella distanza.</p>
+
+<p>Questo articolo mostra come altezza, spaziatura delle linee e profondità di sepoltura si combinano in una sola distanza, che cosa ne deriva nell'esempio, quali obiezioni si sentono e che cosa chiedere nella specifica e nel controllo giornaliero.</p>
+
+<h2>Perché conta la distanza, e con il cubo</h2>
+
+<p>Un oggetto ferroso compatto deforma il campo magnetico terrestre come un dipolo, e l'anomalia che produce decresce con il cubo della distanza dal sensore: a distanza doppia ne resta un ottavo. Per un oggetto lungo, come una condotta, la diminuzione è più lenta, con il quadrato. Gli ordigni che si cercano sono compatti rispetto alle distanze in gioco, e per loro vale il cubo.</p>
+
+<p>La distanza che conta, però, non è l'altezza del sensore. Un oggetto che sta fra due linee è di lato rispetto a entrambe, e uno sepolto sta sotto il fondale: la sua distanza dal sensore è l'ipotenusa di un triangolo che ha per cateti la distanza laterale dalla linea e la somma di altezza e profondità di sepoltura. Il punto peggiore è a metà fra due linee, alla profondità massima a cui la specifica chiede di cercare.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da un rilievo o da un progetto reali. In mobilitazione, un target di riferimento che rappresenta il più piccolo oggetto da trovare dà un'anomalia di 24 nT a 3 m dal sensore. Il piano di processing fissa la soglia di rilevamento a 3 nT, in base al rumore misurato in linea. Con la legge del cubo l'anomalia scende a 3 nT a 6 m: oltre quella distanza il target non si distingue dal rumore. La specifica chiede linee ogni 5 m e oggetti fino a 1 m sotto il fondale.</p>
+
+<p>Nel punto peggiore – 2,5 m di lato dalla linea, 1 m sotto il fondale – la distanza e l'anomalia cambiano con l'altezza così:</p>
+"""
+                   + """
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Altezza del sensore (m)</th><th class="num">Distanza dal punto peggiore (m)</th><th class="num">Anomalia nel punto peggiore (nT)</th><th class="num">Larghezza rilevata da una linea (m)</th><th class="num">Striscia coperta, linee a 5 m (%)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">3,0</td><td class="num">4,72</td><td class="num">6,17</td><td class="num">8,94</td><td class="num">100</td></tr>
+<tr><td class="num">3,5</td><td class="num">5,15</td><td class="num">4,75</td><td class="num">7,94</td><td class="num">100</td></tr>
+<tr><td class="num">4,0</td><td class="num">5,59</td><td class="num">3,71</td><td class="num">6,63</td><td class="num">100</td></tr>
+<tr><td class="num">4,5</td><td class="num">6,04</td><td class="num">2,94</td><td class="num">4,80</td><td class="num">95,9</td></tr>
+<tr><td class="num">4,8</td><td class="num">6,32</td><td class="num">2,57</td><td class="num">3,07</td><td class="num">61,4</td></tr>
+<tr><td class="num">5,0</td><td class="num">6,50</td><td class="num">2,36</td><td class="num">0</td><td class="num">0</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>La larghezza rilevata è la fascia, centrata sulla linea, in cui un oggetto sepolto a 1 m resta entro 6 m dal sensore. Fino a 4 m di altezza le fasce di due linee adiacenti si sovrappongono, e la specifica è rispettata con margine. Il limite vero è 4,45 m, dove la fascia è larga esattamente 5 m. Oltre, la copertura non cala in proporzione: fra 4,5 e 5 m passa dal 96% a zero, perché a 5 m di altezza un oggetto sepolto a 1 m è a 6 m dal sensore anche quando sta esattamente sotto la linea.</p>
+
+<p>La linea del registro è lunga 2 km. Per 1.500 m il towfish vola a 3,5 m dal fondale. Dove la linea attraversa un campo di sand wave il fondale si abbassa fra una cresta e l'altra, il towfish non lo segue del tutto, e l'altezza sale a 4,8 m per 300 m e a 5,2 m per altri 200. L'altezza media è 3,9 m. La linea adiacente attraversa le stesse sand wave, e si assume che voli alle stesse altezze:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Tratto</th><th class="num">Lunghezza (m)</th><th class="num">Altezza (m)</th><th class="num">Striscia coperta (%)</th></tr>
+</thead>
+<tbody>
+<tr><td>fuori dalle sand wave</td><td class="num">1.500</td><td class="num">3,5</td><td class="num">100</td></tr>
+<tr><td>sand wave, prima parte</td><td class="num">300</td><td class="num">4,8</td><td class="num">61,4</td></tr>
+<tr><td>sand wave, seconda parte</td><td class="num">200</td><td class="num">5,2</td><td class="num">0</td></tr>
+<tr><td>linea intera</td><td class="num">2.000</td><td class="num">3,9</td><td class="num">84,2</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="pull"><strong>16%</strong><span>la parte della striscia fra due linee in cui un target sepolto a 1 m non supera la soglia, su una linea con altezza media di 3,9 m, conforme alla specifica</span></div>
+
+<p>Per un oggetto appoggiato sul fondale, invece, la stessa linea è coperta per intero: anche a 5,2 m di altezza la fascia rilevata è larga 6,0 m, più della spaziatura. La stessa altezza è adeguata o no a seconda della profondità a cui la specifica chiede di cercare, ed è per questo che la profondità va scritta insieme all'altezza.</p>
+"""
+                   + """
+<h2>Le obiezioni</h2>
+
+<p>La prima: la specifica dice 4 m, e la media è 3,9. La specifica dice 4 m perché a quell'altezza il target si vede, e l'anomalia si forma nel punto in cui l'oggetto si trova, non in media. Un limite di altezza verificato con la media accetta qualunque linea abbia abbastanza tratti bassi da compensare quelli alti. Nell'esempio i tratti alti cadono sulle sand wave, dove il sedimento si muove e un oggetto ha più probabilità di essere sepolto.</p>
+
+<p>La seconda: sulle sand wave non si può volare più bassi senza rischiare il towfish. È vero, ed è una ragione per non abbassarlo, non per accettare il dato. Il rimedio dipende dall'altezza. A 4,8 m la fascia rilevata è larga 3,1 m: linee di riempimento a metà fra quelle esistenti portano la spaziatura a 2,5 m e chiudono le lacune. A 5,2 m nessuna spaziatura basta, perché un oggetto sepolto a 1 m è oltre i 6 m anche sotto la linea. Lì servono un sistema che porti il sensore più vicino al fondale, oppure la decisione scritta di accettare quel rischio residuo, con la sua estensione, nel registro dei rischi.</p>
+
+<p>La terza: la legge del cubo è un'approssimazione. Lo è. Vale per oggetti compatti a distanze grandi rispetto alle loro dimensioni, e l'anomalia dipende anche dall'orientamento dell'oggetto, dalla sua magnetizzazione permanente e dall'inclinazione del campo terrestre: il manuale di Breiner avverte che le stime ricavate dalla massa possono sbagliare di un fattore da 2 a 5, o più. Per questo l'esempio parte da un'anomalia misurata su un target di riferimento e non da una massa. Misurata a due o tre distanze, la stessa prova dà anche l'esponente con cui l'anomalia decresce, e il conto si rifà con quello.</p>
+
+<p>La quarta: con un gradiometro il problema non si pone. Si pone allo stesso modo, ed è più ripido. Il gradiometro misura la differenza fra due sensori, che elimina le variazioni lente del campo comuni a entrambi; ma il gradiente di un'anomalia che decresce con il cubo decresce con la quarta potenza. Il rumore è più basso, e un metro in più di distanza costa di più. Il conto è lo stesso, con la soglia e l'esponente del gradiometro.</p>
+
+<p>La quinta: i numeri sono sintetici. Lo sono, e un'anomalia di 24 nT a 3 m o una soglia di 3 nT non si trasferiscono a un rilievo reale. Si trasferisce il meccanismo: l'altezza ammissibile si ricava dalla distanza di rilevamento, dalla spaziatura e dalla profondità di sepoltura, e un limite ricavato così si verifica punto per punto.</p>
+
+<h2>Che cosa chiedere nella specifica e nel controllo giornaliero</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Il target di riferimento e la profondità.</strong><span class="t"> Il più piccolo oggetto da trovare e la profondità massima di sepoltura a cui cercarlo, scritti nella specifica. Senza la profondità, un limite di altezza non ha un riferimento.</span></span></li>
+  <li><span class="k">02</span><span><strong>L'anomalia misurata in mobilitazione.</strong><span class="t"> Sul target di riferimento, a due o tre distanze e nell'orientamento meno favorevole, perché quello dell'oggetto in mare non si conosce, con la soglia di rilevamento ricavata dal rumore misurato in linea. Da lì vengono la distanza di rilevamento e l'esponente.</span></span></li>
+  <li><span class="k">03</span><span><strong>L'altezza massima ricavata, non scelta.</strong><span class="t"> Dalla distanza di rilevamento, da metà della spaziatura e dalla profondità di sepoltura: nell'esempio la radice di 6² meno 2,5², meno 1, cioè 4,45 m. Il limite di specifica sta sotto questo valore, con un margine dichiarato.</span></span></li>
+  <li><span class="k">04</span><span><strong>L'altezza come requisito punto per punto.</strong><span class="t"> La percentuale di linea sopra il limite, non la media, e la distanza fra l'altimetro e il sensore quando non sono nello stesso punto del towfish.</span></span></li>
+  <li><span class="k">05</span><span><strong>La copertura calcolata ogni giorno.</strong><span class="t"> Dal registro delle altezze e dalla posizione misurata del sensore, non dalla linea di progetto, una mappa delle lacune per la profondità di specifica, letta dal rappresentante del committente mentre la nave è ancora in zona: le linee di riempimento costano meno da lì che con una nuova mobilitazione. Dove nessuna spaziatura basta, la decisione – un altro sistema o un rischio residuo accettato – si scrive.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>L'anomalia di un oggetto compatto decresce con il cubo della distanza, e la distanza che conta è quella fra il sensore e l'oggetto nel punto peggiore: metà della spaziatura di lato, altezza più profondità di sepoltura in verticale. Un limite di altezza ricavato da questa geometria si verifica punto per punto. Verificato in media, nell'esempio lascia il 16% della striscia senza copertura per un oggetto sepolto a 1 m, su una linea conforme.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>S. Breiner, <em>Applications Manual for Portable Magnetometers</em>, Geometrics, edizione 1999: per la diminuzione dell'anomalia con il cubo della distanza negli oggetti compatti e con il quadrato in una condotta, e per l'incertezza delle stime ricavate dalla massa.</li>
+  <li>Su questo sito: <em>La spaziatura delle linee: la striscia in cui un masso non si vede, con la copertura al 100%</em>, per la stessa domanda posta al side scan, dove la lacuna sta sotto la linea e non fra le linee; <em>Lo 0,2% della distanza obliqua: che cosa promette la precisione di un USBL</em>, per la posizione misurata del sensore trainato; <em>Che cosa decide in giornata un rappresentante a bordo: il tratto da rifare prima di lasciare l'area</em>, per il costo del ritorno su un tratto già rilevato.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rappresenta i committenti a bordo e prepara le specifiche che danno al rappresentante un criterio da applicare in giornata. Se state scrivendo i requisiti di un rilievo UXO, o leggendo i registri di uno in corso, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The specification for a magnetometer survey searching for unexploded ordnance (UXO) asks for lines every 5 m and the sensor no more than 4 m above the seabed. The log of one line reports a mean altitude of 3.9 m, and the line passes the check. Over almost a sixth of the strip between that line and the next, though, an object like the reference target, buried one metre deep, would not produce an anomaly above the detection threshold. The mean is right. The fault is that the anomaly does not depend on the mean altitude but on the distance between the sensor and the object at the point where the object lies, and it falls off with the cube of that distance.</p>
+
+<p>This article shows how altitude, line spacing and burial depth combine into a single distance, what follows in the example, which objections come up and what to ask for in the specification and in the daily check.</p>
+
+<h2>Why distance matters, and with the cube</h2>
+
+<p>A compact ferrous object distorts the Earth's magnetic field like a dipole, and the anomaly it produces falls off with the cube of its distance from the sensor: at twice the distance an eighth is left. For a long object, such as a pipeline, the fall-off is slower, with the square. The ordnance being searched for is compact compared with the distances involved, and for it the cube applies.</p>
+
+<p>The distance that matters, though, is not the sensor altitude. An object lying between two lines is off to the side of both, and a buried one lies below the seabed: its distance from the sensor is the hypotenuse of a triangle whose sides are the lateral offset from the line and the sum of altitude and burial depth. The worst point is halfway between two lines, at the greatest depth the specification asks to search to.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real survey or project. During mobilisation, a reference target representing the smallest object to be found gives an anomaly of 24 nT at 3 m from the sensor. The processing plan sets the detection threshold at 3 nT, based on the noise measured on line. By the cube law the anomaly falls to 3 nT at 6 m: beyond that distance the target cannot be told apart from noise. The specification asks for lines every 5 m and objects down to 1 m below the seabed.</p>
+
+<p>At the worst point – 2.5 m to the side of the line, 1 m below the seabed – distance and anomaly change with altitude as follows:</p>
+"""
+                   + """
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Sensor altitude (m)</th><th class="num">Distance to the worst point (m)</th><th class="num">Anomaly at the worst point (nT)</th><th class="num">Width detected by one line (m)</th><th class="num">Strip covered, lines at 5 m (%)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">3.0</td><td class="num">4.72</td><td class="num">6.17</td><td class="num">8.94</td><td class="num">100</td></tr>
+<tr><td class="num">3.5</td><td class="num">5.15</td><td class="num">4.75</td><td class="num">7.94</td><td class="num">100</td></tr>
+<tr><td class="num">4.0</td><td class="num">5.59</td><td class="num">3.71</td><td class="num">6.63</td><td class="num">100</td></tr>
+<tr><td class="num">4.5</td><td class="num">6.04</td><td class="num">2.94</td><td class="num">4.80</td><td class="num">95.9</td></tr>
+<tr><td class="num">4.8</td><td class="num">6.32</td><td class="num">2.57</td><td class="num">3.07</td><td class="num">61.4</td></tr>
+<tr><td class="num">5.0</td><td class="num">6.50</td><td class="num">2.36</td><td class="num">0</td><td class="num">0</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The detected width is the band, centred on the line, within which an object buried 1 m deep stays within 6 m of the sensor. Up to 4 m of altitude the bands of two adjacent lines overlap, and the specification is met with a margin. The real limit is 4.45 m, where the band is exactly 5 m wide. Beyond it, coverage does not drop in proportion: between 4.5 and 5 m it goes from 96% to zero, because at 5 m of altitude an object buried 1 m deep is 6 m from the sensor even when it lies directly below the line.</p>
+
+<p>The logged line is 2 km long. For 1,500 m the towfish flies 3.5 m above the seabed. Where the line crosses a sand wave field the seabed drops between one crest and the next, the towfish does not fully follow it, and the altitude rises to 4.8 m for 300 m and to 5.2 m for another 200. The mean altitude is 3.9 m. The adjacent line crosses the same sand waves, and is assumed to fly at the same altitudes:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Segment</th><th class="num">Length (m)</th><th class="num">Altitude (m)</th><th class="num">Strip covered (%)</th></tr>
+</thead>
+<tbody>
+<tr><td>outside the sand waves</td><td class="num">1,500</td><td class="num">3.5</td><td class="num">100</td></tr>
+<tr><td>sand waves, first part</td><td class="num">300</td><td class="num">4.8</td><td class="num">61.4</td></tr>
+<tr><td>sand waves, second part</td><td class="num">200</td><td class="num">5.2</td><td class="num">0</td></tr>
+<tr><td>whole line</td><td class="num">2,000</td><td class="num">3.9</td><td class="num">84.2</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="pull"><strong>16%</strong><span>the part of the strip between two lines where a target buried 1 m deep does not exceed the threshold, on a line with a mean altitude of 3.9 m, compliant with the specification</span></div>
+
+<p>For an object lying on the seabed, on the other hand, the same line is covered in full: even at 5.2 m of altitude the detected band is 6.0 m wide, more than the line spacing. The same altitude is adequate or not depending on the depth the specification asks to search to, and that is why the depth has to be written down together with the altitude.</p>
+"""
+                   + """
+<h2>The objections</h2>
+
+<p>The first: the specification says 4 m, and the mean is 3.9. The specification says 4 m because at that altitude the target can be seen, and the anomaly forms at the point where the object lies, not on average. An altitude limit checked against the mean accepts any line with enough low segments to make up for the high ones. In the example the high segments fall on the sand waves, where sediment moves and an object is more likely to be buried.</p>
+
+<p>The second: over sand waves one cannot fly lower without putting the towfish at risk. True, and it is a reason not to lower it, not a reason to accept the data. The remedy depends on the altitude. At 4.8 m the detected band is 3.1 m wide: infill lines halfway between the existing ones bring the spacing to 2.5 m and close the gaps. At 5.2 m no spacing is enough, because an object buried 1 m deep is beyond 6 m even below the line. There, what is needed is a system that takes the sensor closer to the seabed, or a written decision to accept that residual risk, with its extent, in the risk register.</p>
+
+<p>The third: the cube law is an approximation. It is. It holds for compact objects at distances large compared with their size, and the anomaly also depends on the orientation of the object, on its permanent magnetisation and on the inclination of the Earth's field: Breiner's manual warns that estimates derived from mass may be off by a factor of 2 to 5, or more. That is why the example starts from an anomaly measured on a reference target and not from a mass. Measured at two or three distances, the same test also gives the exponent with which the anomaly falls off, and the calculation is redone with that.</p>
+
+<p>The fourth: with a gradiometer the problem does not arise. It arises in the same way, and more steeply. A gradiometer measures the difference between two sensors, which removes the slow field variations common to both; but the gradient of an anomaly that falls off with the cube falls off with the fourth power. The noise is lower, and an extra metre of distance costs more. The calculation is the same, with the threshold and the exponent of the gradiometer.</p>
+
+<p>The fifth: the numbers are synthetic. They are, and an anomaly of 24 nT at 3 m or a threshold of 3 nT do not transfer to a real survey. The mechanism does: the admissible altitude is derived from detection range, line spacing and burial depth, and a limit derived that way is checked point by point.</p>
+
+<h2>What to ask for in the specification and in the daily check</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The reference target and the depth.</strong><span class="t"> The smallest object to be found and the greatest burial depth to search to, written into the specification. Without the depth, an altitude limit has nothing to refer to.</span></span></li>
+  <li><span class="k">02</span><span><strong>The anomaly measured during mobilisation.</strong><span class="t"> On the reference target, at two or three distances and in the least favourable orientation, because that of the object at sea is unknown, with the detection threshold derived from the noise measured on line. Detection range and exponent come from there.</span></span></li>
+  <li><span class="k">03</span><span><strong>The maximum altitude derived, not chosen.</strong><span class="t"> From the detection range, half the line spacing and the burial depth: in the example the square root of 6² minus 2.5², minus 1, that is 4.45 m. The specification limit sits below this value, with a stated margin.</span></span></li>
+  <li><span class="k">04</span><span><strong>Altitude as a point-by-point requirement.</strong><span class="t"> The percentage of line above the limit, not the mean, and the offset between altimeter and sensor when they are not at the same point on the towfish.</span></span></li>
+  <li><span class="k">05</span><span><strong>Coverage computed every day.</strong><span class="t"> From the altitude log and the measured sensor position, not the planned line, a map of the gaps for the specified depth, read by the client representative while the vessel is still in the area: infill lines cost less from there than with a new mobilisation. Where no spacing is enough, the decision – another system or an accepted residual risk – is written down.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>The anomaly of a compact object falls off with the cube of distance, and the distance that matters is the one between the sensor and the object at the worst point: half the line spacing to the side, altitude plus burial depth vertically. An altitude limit derived from this geometry is checked point by point. Checked on average, in the example it leaves 16% of the strip uncovered for an object buried 1 m deep, on a compliant line.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>S. Breiner, <em>Applications Manual for Portable Magnetometers</em>, Geometrics, 1999 edition: for the fall-off of the anomaly with the cube of distance for compact objects and with the square for a pipeline, and for the uncertainty of estimates derived from mass.</li>
+  <li>On this site: <em>Line spacing: the strip where a boulder goes unseen at 100% coverage</em>, for the same question asked of side scan, where the gap lies below the line and not between lines; <em>0.2% of slant range: what a USBL accuracy figure promises</em>, for the measured position of the towed sensor; <em>What a client representative decides on board within the day: the segment to rerun before leaving the area</em>, for the cost of returning to a segment already surveyed.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR represents clients on board and prepares the specifications that give the representative a criterion to apply within the day. If you are writing the requirements for a UXO survey, or reading the logs of one under way, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'autonomia-scali',
         'topic': 'excellence',
         'date': '2026-12-11',

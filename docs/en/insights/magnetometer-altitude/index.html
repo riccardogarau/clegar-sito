@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnetometer altitude on a UXO survey | Insights</title>
+<meta name="description" content="Why on a UXO magnetometer survey the sensor altitude has to be derived from detection range, line spacing and burial depth, and checked point by point rather than on average.">
+<link rel="canonical" href="https://www.clegar.it/en/insights/magnetometer-altitude/">
+<link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/altezza-del-magnetometro/">
+<link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/magnetometer-altitude/">
+<link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/altezza-del-magnetometro/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CLEGAR">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Magnetometer altitude on a UXO survey | Insights">
+<meta property="og:description" content="Why on a UXO magnetometer survey the sensor altitude has to be derived from detection range, line spacing and burial depth, and checked point by point rather than on average.">
+<meta property="og:url" content="https://www.clegar.it/en/insights/magnetometer-altitude/">
+<meta property="og:image" content="https://www.clegar.it/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Magnetometer altitude on a UXO survey | Insights">
+<meta name="twitter:description" content="Why on a UXO magnetometer survey the sensor altitude has to be derived from detection range, line spacing and burial depth, and checked point by point rather than on average.">
+<meta name="twitter:image" content="https://www.clegar.it/assets/og.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B2545">
+<!-- Google Search Console: sostituire con il proprio codice di verifica -->
+<!-- <meta name="google-site-verification" content="INCOLLA_QUI_IL_CODICE"> -->
+<link rel="icon" href="../../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Four metres above the seabed: magnetometer altitude and the targets it does not see","description":"Why on a UXO magnetometer survey the sensor altitude has to be derived from detection range, line spacing and burial depth, and checked point by point rather than on average.","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"en","author":{"@type":"Organization","name":"CLEGAR","url":"https://www.clegar.it/"},"publisher":{"@id":"https://www.clegar.it/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.clegar.it/en/insights/magnetometer-altitude/"},"image":"https://www.clegar.it/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.clegar.it/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.clegar.it/en/insights/"},{"@type":"ListItem","position":3,"name":"Four metres above the seabed: magnetometer altitude and the targets it does not see","item":"https://www.clegar.it/en/insights/magnetometer-altitude/"}]}</script>
+
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" aria-label="CLEGAR" href="../../../">
+      <img src="../../../assets/logo.png" alt="CLEGAR — Marine Geoscience &amp; Offshore Advisory">
+    </a>
+    <div class="masthead-meta">
+      <a class="hide-sm" href="mailto:info@clegar.it">info@clegar.it</a>
+      <div class="langsw" role="group" aria-label="Language / Lingua">
+        <a href="../../../insights/" hreflang="it">IT</a><a href="../../../en/insights/" aria-current="true">EN</a></div>
+      <a class="btn-contact" href="../../../en/contact/">
+        <span class="en">Talk to us</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="tabbar" aria-label="Main navigation">
+  <div class="tabbar-inner">
+    <a class="tab" href="../../../en/">Home</a>
+    <a class="tab" href="../../../en/marine-geoscience/">Marine Geoscience</a>
+    <a class="tab" href="../../../en/project-management/">Project Management</a>
+    <a class="tab" href="../../../en/technical-advisory/">Technical Advisory</a>
+    <a class="tab" href="../../../en/owners-engineering/">Owner's Engineering</a>
+    <a class="tab" href="../../../en/operational-excellence/">Operational Excellence</a>
+    <a class="tab" href="../../../en/insights/" aria-current="page">Insights</a>
+    <a class="tab" href="../../../en/contact/">Contact</a>
+  </div>
+</nav>
+<main id="main">
+<section class="page">
+  <div class="svc-hero"><div class="wrap">
+<div class="art-meta"><time datetime="2026-12-14">14 December 2026</time><a href="../../../en/owners-engineering/">Owner's Engineering</a></div><h1>Four metres above the seabed: magnetometer altitude and the targets it does not see</h1>
+  </div></div>
+  <div class="band band-white band-pad"><div class="wrap">
+    <div class="article">
+<p class="lede">The specification for a magnetometer survey searching for unexploded ordnance (UXO) asks for lines every 5 m and the sensor no more than 4 m above the seabed. The log of one line reports a mean altitude of 3.9 m, and the line passes the check. Over almost a sixth of the strip between that line and the next, though, an object like the reference target, buried one metre deep, would not produce an anomaly above the detection threshold. The mean is right. The fault is that the anomaly does not depend on the mean altitude but on the distance between the sensor and the object at the point where the object lies, and it falls off with the cube of that distance.</p>
+
+<p>This article shows how altitude, line spacing and burial depth combine into a single distance, what follows in the example, which objections come up and what to ask for in the specification and in the daily check.</p>
+
+<h2>Why distance matters, and with the cube</h2>
+
+<p>A compact ferrous object distorts the Earth's magnetic field like a dipole, and the anomaly it produces falls off with the cube of its distance from the sensor: at twice the distance an eighth is left. For a long object, such as a pipeline, the fall-off is slower, with the square. The ordnance being searched for is compact compared with the distances involved, and for it the cube applies.</p>
+
+<p>The distance that matters, though, is not the sensor altitude. An object lying between two lines is off to the side of both, and a buried one lies below the seabed: its distance from the sensor is the hypotenuse of a triangle whose sides are the lateral offset from the line and the sum of altitude and burial depth. The worst point is halfway between two lines, at the greatest depth the specification asks to search to.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real survey or project. During mobilisation, a reference target representing the smallest object to be found gives an anomaly of 24 nT at 3 m from the sensor. The processing plan sets the detection threshold at 3 nT, based on the noise measured on line. By the cube law the anomaly falls to 3 nT at 6 m: beyond that distance the target cannot be told apart from noise. The specification asks for lines every 5 m and objects down to 1 m below the seabed.</p>
+
+<p>At the worst point – 2.5 m to the side of the line, 1 m below the seabed – distance and anomaly change with altitude as follows:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Sensor altitude (m)</th><th class="num">Distance to the worst point (m)</th><th class="num">Anomaly at the worst point (nT)</th><th class="num">Width detected by one line (m)</th><th class="num">Strip covered, lines at 5 m (%)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">3.0</td><td class="num">4.72</td><td class="num">6.17</td><td class="num">8.94</td><td class="num">100</td></tr>
+<tr><td class="num">3.5</td><td class="num">5.15</td><td class="num">4.75</td><td class="num">7.94</td><td class="num">100</td></tr>
+<tr><td class="num">4.0</td><td class="num">5.59</td><td class="num">3.71</td><td class="num">6.63</td><td class="num">100</td></tr>
+<tr><td class="num">4.5</td><td class="num">6.04</td><td class="num">2.94</td><td class="num">4.80</td><td class="num">95.9</td></tr>
+<tr><td class="num">4.8</td><td class="num">6.32</td><td class="num">2.57</td><td class="num">3.07</td><td class="num">61.4</td></tr>
+<tr><td class="num">5.0</td><td class="num">6.50</td><td class="num">2.36</td><td class="num">0</td><td class="num">0</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The detected width is the band, centred on the line, within which an object buried 1 m deep stays within 6 m of the sensor. Up to 4 m of altitude the bands of two adjacent lines overlap, and the specification is met with a margin. The real limit is 4.45 m, where the band is exactly 5 m wide. Beyond it, coverage does not drop in proportion: between 4.5 and 5 m it goes from 96% to zero, because at 5 m of altitude an object buried 1 m deep is 6 m from the sensor even when it lies directly below the line.</p>
+
+<p>The logged line is 2 km long. For 1,500 m the towfish flies 3.5 m above the seabed. Where the line crosses a sand wave field the seabed drops between one crest and the next, the towfish does not fully follow it, and the altitude rises to 4.8 m for 300 m and to 5.2 m for another 200. The mean altitude is 3.9 m. The adjacent line crosses the same sand waves, and is assumed to fly at the same altitudes:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Segment</th><th class="num">Length (m)</th><th class="num">Altitude (m)</th><th class="num">Strip covered (%)</th></tr>
+</thead>
+<tbody>
+<tr><td>outside the sand waves</td><td class="num">1,500</td><td class="num">3.5</td><td class="num">100</td></tr>
+<tr><td>sand waves, first part</td><td class="num">300</td><td class="num">4.8</td><td class="num">61.4</td></tr>
+<tr><td>sand waves, second part</td><td class="num">200</td><td class="num">5.2</td><td class="num">0</td></tr>
+<tr><td>whole line</td><td class="num">2,000</td><td class="num">3.9</td><td class="num">84.2</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="pull"><strong>16%</strong><span>the part of the strip between two lines where a target buried 1 m deep does not exceed the threshold, on a line with a mean altitude of 3.9 m, compliant with the specification</span></div>
+
+<p>For an object lying on the seabed, on the other hand, the same line is covered in full: even at 5.2 m of altitude the detected band is 6.0 m wide, more than the line spacing. The same altitude is adequate or not depending on the depth the specification asks to search to, and that is why the depth has to be written down together with the altitude.</p>
+
+<h2>The objections</h2>
+
+<p>The first: the specification says 4 m, and the mean is 3.9. The specification says 4 m because at that altitude the target can be seen, and the anomaly forms at the point where the object lies, not on average. An altitude limit checked against the mean accepts any line with enough low segments to make up for the high ones. In the example the high segments fall on the sand waves, where sediment moves and an object is more likely to be buried.</p>
+
+<p>The second: over sand waves one cannot fly lower without putting the towfish at risk. True, and it is a reason not to lower it, not a reason to accept the data. The remedy depends on the altitude. At 4.8 m the detected band is 3.1 m wide: infill lines halfway between the existing ones bring the spacing to 2.5 m and close the gaps. At 5.2 m no spacing is enough, because an object buried 1 m deep is beyond 6 m even below the line. There, what is needed is a system that takes the sensor closer to the seabed, or a written decision to accept that residual risk, with its extent, in the risk register.</p>
+
+<p>The third: the cube law is an approximation. It is. It holds for compact objects at distances large compared with their size, and the anomaly also depends on the orientation of the object, on its permanent magnetisation and on the inclination of the Earth's field: Breiner's manual warns that estimates derived from mass may be off by a factor of 2 to 5, or more. That is why the example starts from an anomaly measured on a reference target and not from a mass. Measured at two or three distances, the same test also gives the exponent with which the anomaly falls off, and the calculation is redone with that.</p>
+
+<p>The fourth: with a gradiometer the problem does not arise. It arises in the same way, and more steeply. A gradiometer measures the difference between two sensors, which removes the slow field variations common to both; but the gradient of an anomaly that falls off with the cube falls off with the fourth power. The noise is lower, and an extra metre of distance costs more. The calculation is the same, with the threshold and the exponent of the gradiometer.</p>
+
+<p>The fifth: the numbers are synthetic. They are, and an anomaly of 24 nT at 3 m or a threshold of 3 nT do not transfer to a real survey. The mechanism does: the admissible altitude is derived from detection range, line spacing and burial depth, and a limit derived that way is checked point by point.</p>
+
+<h2>What to ask for in the specification and in the daily check</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The reference target and the depth.</strong><span class="t"> The smallest object to be found and the greatest burial depth to search to, written into the specification. Without the depth, an altitude limit has nothing to refer to.</span></span></li>
+  <li><span class="k">02</span><span><strong>The anomaly measured during mobilisation.</strong><span class="t"> On the reference target, at two or three distances and in the least favourable orientation, because that of the object at sea is unknown, with the detection threshold derived from the noise measured on line. Detection range and exponent come from there.</span></span></li>
+  <li><span class="k">03</span><span><strong>The maximum altitude derived, not chosen.</strong><span class="t"> From the detection range, half the line spacing and the burial depth: in the example the square root of 6² minus 2.5², minus 1, that is 4.45 m. The specification limit sits below this value, with a stated margin.</span></span></li>
+  <li><span class="k">04</span><span><strong>Altitude as a point-by-point requirement.</strong><span class="t"> The percentage of line above the limit, not the mean, and the offset between altimeter and sensor when they are not at the same point on the towfish.</span></span></li>
+  <li><span class="k">05</span><span><strong>Coverage computed every day.</strong><span class="t"> From the altitude log and the measured sensor position, not the planned line, a map of the gaps for the specified depth, read by the client representative while the vessel is still in the area: infill lines cost less from there than with a new mobilisation. Where no spacing is enough, the decision – another system or an accepted residual risk – is written down.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>The anomaly of a compact object falls off with the cube of distance, and the distance that matters is the one between the sensor and the object at the worst point: half the line spacing to the side, altitude plus burial depth vertically. An altitude limit derived from this geometry is checked point by point. Checked on average, in the example it leaves 16% of the strip uncovered for an object buried 1 m deep, on a compliant line.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>S. Breiner, <em>Applications Manual for Portable Magnetometers</em>, Geometrics, 1999 edition: for the fall-off of the anomaly with the cube of distance for compact objects and with the square for a pipeline, and for the uncertainty of estimates derived from mass.</li>
+  <li>On this site: <em>Line spacing: the strip where a boulder goes unseen at 100% coverage</em>, for the same question asked of side scan, where the gap lies below the line and not between lines; <em>0.2% of slant range: what a USBL accuracy figure promises</em>, for the measured position of the towed sensor; <em>What a client representative decides on board within the day: the segment to rerun before leaving the area</em>, for the cost of returning to a segment already surveyed.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR represents clients on board and prepares the specifications that give the representative a criterion to apply within the day. If you are writing the requirements for a UXO survey, or reading the logs of one under way, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+</div>
+    <div class="artnext"><h2>Service line</h2><ul><li><a href="../../../en/owners-engineering/">Owner's Engineering</a></li></ul><h2>More on this topic</h2><ul><li><a href="../../../en/insights/usbl-accuracy-figure/">0.2% of slant range: what a USBL accuracy figure promises</a></li><li><a href="../../../en/insights/cpt-zero-drift/">Zero drift in a CPT: what to read after every test, while the pontoon is still on location</a></li><li><a href="../../../en/insights/what-the-client-representative-decides-on-board/">What a client representative decides on board within the day: the segment to rerun before leaving the area</a></li><li><a href="../../../en/insights/mobilisation-acceptance/">Mobilisation acceptance, item by item: the checks that cannot fail</a></li><li><a href="../../../en/insights/witnessing-a-calibration/">Witnessing a calibration: what you sign and what you look at</a></li></ul></div><div class="share"><span class="share-label">Share</span><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.clegar.it%2Fen%2Finsights%2Fmagnetometer-altitude%2F" target="_blank" rel="noopener">LinkedIn</a><a class="share-btn" href="mailto:?subject=Four%20metres%20above%20the%20seabed%3A%20magnetometer%20altitude%20and%20the%20targets%20it%20does%20not%20see&amp;body=Four%20metres%20above%20the%20seabed%3A%20magnetometer%20altitude%20and%20the%20targets%20it%20does%20not%20see%0Ahttps%3A%2F%2Fwww.clegar.it%2Fen%2Finsights%2Fmagnetometer-altitude%2F">Email</a><button class="share-btn" type="button" data-share-url="https://www.clegar.it/en/insights/magnetometer-altitude/" data-share-title="Four metres above the seabed: magnetometer altitude and the targets it does not see">Copy link</button></div>
+    <a class="art-back" href="../../../en/insights/">&larr; All articles</a>
+  </div></div>
+</section>
+</main>
+<footer class="foot">
+  <img class="foot-mark" src="../../../assets/mark.png" alt="">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <img class="foot-word" src="../../../assets/logo-white.png" alt="CLEGAR">
+        
+        <p class="en">Independent consultancy in marine geoscience, project management and technical assurance for offshore.</p>
+      </div>
+      <div>
+        <h5 class="en">Services</h5>
+        <nav class="foot-nav">
+          <a href="../../../en/marine-geoscience/">Marine Geoscience</a>
+          <a href="../../../en/project-management/">Project Management</a>
+          <a href="../../../en/technical-advisory/">Technical Advisory &amp; Assurance</a>
+          <a href="../../../en/owners-engineering/">Owner's Engineering</a>
+          <a href="../../../en/operational-excellence/">Operational Excellence</a>
+        </nav>
+      </div>
+      <div>
+        <h5 class="en">Contact</h5>
+        <p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+        <p><a href="https://www.linkedin.com/company/clegar" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> CLEGAR S.r.l. – P.IVA/VAT 07422540828</span>
+      <span><a class="en" href="../../../en/privacy/">Privacy and cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../../assets/site.js" defer></script>
+</body>
+</html>
