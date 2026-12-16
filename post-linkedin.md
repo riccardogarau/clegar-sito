@@ -1448,3 +1448,58 @@ maximum altitude derived from them, not chosen.
 https://www.clegar.it/en/insights/magnetometer-altitude/
 
 #offshore #marinesurvey #UXO #offshorewind #hydrography
+
+---
+
+## Valore caratteristico di uno strato – 16 dicembre 2026
+
+### Italiano
+
+Otto prove nello stesso strato di argilla, gli stessi otto valori. Due valori
+caratteristici corretti, e uno sta il 25% sotto l'altro.
+
+L'Eurocodice 7 chiama "valore caratteristico" due stime diverse. Se il
+meccanismo mobilita un volume esteso di terreno, conta la media su quel
+volume, e la stima prudente è la media con confidenza del 95%. Se la rottura
+può essere locale, conta il punto più debole, e la stima è il 5° percentile.
+
+In un esempio sintetico la prima serve a una fondazione a gravità larga
+decine di metri, la seconda a un mudmat posato fra due prove. Aggiungere
+prove nell'area avvicina la media prudente alla media; il 5° percentile,
+invece, si ferma presto, perché il suo limite è la dispersione del terreno.
+Per il mudmat la prova che conta è una sola: quella nel punto in cui viene
+posato.
+
+Un rapporto che dà un solo valore per lo strato ha già scelto per il
+progettista, senza dirlo. Nella revisione la prima domanda è: per quale
+struttura?
+
+https://www.clegar.it/insights/valore-caratteristico-di-uno-strato/
+
+#offshore #geotechnical #offshorewind #siteinvestigation #engineering
+
+### English
+
+Eight tests in the same clay layer, the same eight values. Two correct
+characteristic values, and one lies 25% below the other.
+
+Eurocode 7 calls two different estimates a "characteristic value". If the
+mechanism mobilises a large volume of ground, what counts is the mean over
+that volume, and the cautious estimate is the mean at 95% confidence. If
+failure can be local, what counts is the weakest point, and the estimate is
+the 5% fractile.
+
+In an illustrative example the first serves a gravity foundation tens of
+metres wide, the second a mudmat installed between two tests. Adding tests
+in the area brings the cautious mean closer to the mean; the 5% fractile,
+on the other hand, soon stops, because its limit is the scatter of the
+ground. For the mudmat only one test counts: the one at the point where it
+is installed.
+
+A report that gives a single value for the layer has already chosen for the
+designer, without saying so. In the review the first question is: for which
+structure?
+
+https://www.clegar.it/en/insights/characteristic-value-of-a-soil-layer/
+
+#offshore #geotechnical #offshorewind #siteinvestigation #engineering

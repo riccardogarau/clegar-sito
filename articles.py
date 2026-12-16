@@ -15,6 +15,267 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'valore-caratteristico',
+        'topic': 'advisory',
+        'date': '2026-12-16',
+        'slug': {'it': 'valore-caratteristico-di-uno-strato',
+                 'en': 'characteristic-value-of-a-soil-layer'},
+        'title': {
+            'it': 'Trenta o quaranta kPa: il valore caratteristico di uno strato e la domanda che lo decide',
+            'en': 'Thirty or forty kPa: the characteristic value of a soil layer and the question that decides it',
+        },
+        'meta_title': {
+            'it': 'Valore caratteristico: media prudente o 5° percentile | Insights',
+            'en': 'Characteristic value: cautious mean or 5% fractile | Insights',
+        },
+        'desc': {
+            'it': ("Perché lo stesso strato, con le stesse prove, ha due valori caratteristici diversi a seconda "
+                   "che il meccanismo dipenda dalla media su un volume esteso o dal terreno in un punto, e che "
+                   "cosa chiedere in un Interpretive Report."),
+            'en': ('Why the same layer, with the same tests, has two different characteristic values depending '
+                   'on whether the mechanism depends on the average over a large volume or on the ground at one '
+                   'point, and what to ask for in an Interpretive Report.'),
+        },
+        'abstract': {
+            'it': ("Otto CPT nello stesso strato di argilla, media 45 kPa. La media prudente al 95% è 39,9 kPa, "
+                   "il 5° percentile 29,8: il 25% in meno, dagli stessi dati. Entrambi sono valori caratteristici "
+                   "corretti, per strutture diverse, e un rapporto che ne dà uno solo per lo strato lascia al "
+                   "progettista la scelta che spettava all'interpretazione."),
+            'en': ('Eight CPTs in the same clay layer, mean 45 kPa. The cautious mean at 95% is 39.9 kPa, the 5% '
+                   'fractile 29.8: 25% less, from the same data. Both are correct characteristic values, for '
+                   'different structures, and a report that gives only one for the layer leaves the designer '
+                   'with a choice that belonged to the interpretation.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">Il rapporto geotecnico di un sito assegna a uno strato di argilla una resistenza al taglio non drenata caratteristica di 29,8 kPa. Le otto prove da cui viene hanno una media di 45 kPa. Lo stesso calcolo, sugli stessi otto valori, poteva dare 39,9 kPa, e sarebbe stato altrettanto corretto. La differenza non sta nei dati né nell'aritmetica, ma in una domanda a cui il rapporto non risponde: il valore serve a una struttura che mobilita lo strato su una superficie estesa, o a una che dipende dal terreno in un punto solo?</p>
+
+<p>Questo articolo mostra che cosa distingue i due valori, quanto si allontanano nell'esempio, quali obiezioni si sentono e che cosa chiedere in un Interpretive Report e nella sua revisione.</p>
+
+<h2>Una parola, due statistiche</h2>
+
+<p>L'Eurocodice 7, nell'edizione EN 1997-1:2004, definisce il valore caratteristico di un parametro geotecnico come una stima prudente del valore che governa lo stato limite. Quando lo si ricava con metodi statistici, chiede che la probabilità di un valore peggiore non superi il 5%, e distingue due casi. Se il meccanismo coinvolge un volume di terreno esteso, il valore che conta è la media su quel volume, e la stima prudente è la media con un livello di confidenza del 95%. Se la rottura può essere locale, il valore che conta è quello del punto più debole, e la stima prudente è il 5° percentile.</p>
+
+<p>Le due stime rispondono a domande diverse. La prima chiede quanto possa essere più bassa la media vera, dato che la si è stimata con poche prove: è un'incertezza sulla stima, e aggiungendo prove si riduce, tanto che con molte prove la media prudente si avvicina alla media. La seconda chiede quanto possa essere debole il terreno in un punto in cui non si è provato: lì pesa la dispersione del terreno stesso, che aggiungendo prove si misura meglio ma non diminuisce. Con molte prove, per una distribuzione normale, il 5° percentile si avvicina alla media meno 1,645 deviazioni standard, non alla media.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da un sito o da un progetto reali. Un sito è indagato con otto CPT. A 2 m sotto il fondale tutte attraversano lo stesso strato di argilla, e la resistenza al taglio non drenata ricavata a quella quota, con lo stesso Nkt per tutte, è questa:</p>
+"""
+                   + """
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Prova</th><th class="num">CPT-01</th><th class="num">CPT-02</th><th class="num">CPT-03</th><th class="num">CPT-04</th><th class="num">CPT-05</th><th class="num">CPT-06</th><th class="num">CPT-07</th><th class="num">CPT-08</th></tr>
+</thead>
+<tbody>
+<tr><td>su a 2 m (kPa)</td><td class="num">34</td><td class="num">56</td><td class="num">42</td><td class="num">49</td><td class="num">38</td><td class="num">53</td><td class="num">41</td><td class="num">47</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>La media è 45,0 kPa, la deviazione standard 7,56 kPa, il coefficiente di variazione 16,8%. Con la dispersione ricavata dalle prove stesse, entrambe le stime si scrivono come la media meno un multiplo della deviazione standard, e il multiplo viene dalla t di Student al 95% con 7 gradi di libertà, cioè 1,895:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Stima</th><th>Moltiplicatore</th><th class="num">Valore (kPa)</th></tr>
+</thead>
+<tbody>
+<tr><td>media delle prove</td><td>0</td><td class="num">45,0</td></tr>
+<tr><td>media prudente, confidenza 95%</td><td>1,895 / √8 = 0,670</td><td class="num">39,9</td></tr>
+<tr><td>5° percentile, confidenza 95%</td><td>1,895 × √(1 + 1/8) = 2,010</td><td class="num">29,8</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="pull"><strong>25%</strong><span>quanto il 5° percentile sta sotto la media prudente, ricavati dagli stessi otto valori dello stesso strato</span></div>
+
+<p>Sul sito sono previste due strutture, entrambe con gonne che penetrano fino a 2 m, dove scorrerebbero sullo strato. Una fondazione a gravità larga decine di metri sta al centro dell'area indagata: la superficie di scorrimento attraversa lo strato per tutta la sua larghezza, e la resistenza che conta è la media lungo quella superficie. Per lei il valore è 39,9 kPa. Un mudmat largo pochi metri va posato in un punto fra le prove, dove nessuna CPT è stata spinta: la resistenza che conta è quella del terreno in quel punto, che può essere uno qualunque dei valori del sito. Per lui il valore è 29,8 kPa.</p>
+
+<p>Il rapporto dà 29,8 kPa per lo strato, senza dire per quale struttura. Se lo usa la fondazione a gravità, la sua resistenza allo scorrimento in condizioni non drenate, che è l'area della base per su, risulta il 25% più bassa di quella che i dati sostengono, e la differenza diventa base più larga, più zavorra o un altro tipo di fondazione.</p>
+
+<p>Più prove spostano le due stime in modo diverso. Con la stessa media e la stessa deviazione standard:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Numero di prove</th><th class="num">t di Student al 95%</th><th class="num">Media prudente (kPa)</th><th class="num">5° percentile (kPa)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">4</td><td class="num">2,353</td><td class="num">36,1</td><td class="num">25,1</td></tr>
+<tr><td class="num">8</td><td class="num">1,895</td><td class="num">39,9</td><td class="num">29,8</td></tr>
+<tr><td class="num">16</td><td class="num">1,753</td><td class="num">41,7</td><td class="num">31,3</td></tr>
+<tr><td class="num">32</td><td class="num">1,696</td><td class="num">42,7</td><td class="num">32,0</td></tr>
+<tr><td class="num">infinite</td><td class="num">1,645</td><td class="num">45,0</td><td class="num">32,6</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Oltre le 16 prove il 5° percentile può guadagnare al più 1,3 kPa: il limite è la dispersione del terreno, non il numero delle prove. La media prudente, invece, continua a salire verso 45. Per la fondazione a gravità ogni prova in più nell'area alza il valore di progetto; per il mudmat la prova che conta è un'altra, una CPT nel punto in cui viene posato, che sostituisce la dispersione del sito con una misura.</p>
+"""
+                   + """
+<h2>Le obiezioni</h2>
+
+<p>La prima: il valore caratteristico è sotto tutte le prove. La più bassa è 34 kPa, il 5° percentile 29,8. È ciò che deve essere. Con otto valori da una distribuzione normale, il più basso cade in media 1,42 deviazioni standard sotto la media, cioè a circa 34 kPa come nell'esempio; il 5° percentile del terreno sta a 1,645, e l'incertezza su media e deviazione, stimate con otto prove, porta il moltiplicatore a 2,01. La prova più bassa non è il punto più debole del sito: è il più debole fra gli otto in cui si è guardato.</p>
+
+<p>La seconda: usare sempre il valore più basso è dalla parte della sicurezza. Lo è, e costa: nell'esempio il 25% della resistenza allo scorrimento di una fondazione a gravità. Una revisione che accetta il valore basso ovunque approva quel 25% senza chiedere a che cosa serva. E il verso opposto esiste: se il rapporto desse 39,9 kPa per lo strato e lo usasse il mudmat, e il terreno del sito avesse davvero media 45 e deviazione 7,56, un punto su quattro starebbe sotto il valore di progetto.</p>
+
+<p>La terza: la resistenza al taglio non ha una distribuzione normale. Spesso è più vicina a una lognormale, e con quella il 5° percentile dell'esempio diventa 31,6 kPa invece di 29,8. La distribuzione va dichiarata, ma sposta il risultato di meno di 2 kPa; la scelta fra media e percentile lo sposta di 10.</p>
+
+<p>La quarta: nell'argilla la resistenza cresce con la profondità. Per questo le prove dell'esempio sono alla stessa quota. Otto valori presi a quote diverse hanno una dispersione che in buona parte è il trend, e una deviazione standard calcolata sui valori grezzi è gonfiata da quel trend e abbassa il valore caratteristico. La statistica si fa sugli scarti da una retta di regressione con la profondità, con n – 2 gradi di libertà invece di n – 1, come mostra Takács.</p>
+
+<p>La quinta: la superficie di scorrimento di una fondazione non media su tutto il sito. È vero, e la media prudente presuppone che la superficie sia estesa rispetto alla distanza su cui il terreno cambia. Se lo strato ha zone più deboli grandi quanto la fondazione, il valore giusto sta fra i due, e la revisione chiede su che cosa il rapporto abbia basato la scelta. Un valore dato senza motivazione non lascia nemmeno lo spazio per la domanda.</p>
+
+<p>La sesta: il progetto non segue l'Eurocodice 7. Per l'offshore il riferimento può essere un altro, e DNV-RP-C207 tratta proprio la rappresentazione statistica dei dati di terreno e l'interpretazione dei valori caratteristici. I dettagli cambiano da un documento all'altro; la domanda – media su un volume o valore in un punto – resta, e la risposta va scritta.</p>
+
+<p>La settima: i numeri sono sintetici. Lo sono, e 45 kPa con un coefficiente di variazione del 16,8% non si trasferiscono a un sito reale. Si trasferisce il meccanismo: con gli stessi dati, la media prudente e il 5° percentile possono distare un quarto del valore, e quale dei due usare lo decide la struttura, non la statistica.</p>
+
+<h2>Che cosa chiedere nell'Interpretive Report e nella revisione</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Un valore per strato e per meccanismo.</strong><span class="t"> Non un solo valore caratteristico per strato, ma uno per ogni uso, con lo stato limite e il volume di terreno che quel meccanismo mobilita.</span></span></li>
+  <li><span class="k">02</span><span><strong>La statistica dichiarata.</strong><span class="t"> Media prudente o percentile, livello di confidenza, distribuzione, numero di valori e gradi di libertà: con questi dati un revisore rifà il conto in pochi minuti, senza questi lo può solo accettare.</span></span></li>
+  <li><span class="k">03</span><span><strong>I valori di partenza.</strong><span class="t"> Le prove usate, quelle escluse e perché, le quote e il fattore di correlazione con cui la resistenza è stata ricavata. Un valore caratteristico senza i valori da cui viene non si verifica.</span></span></li>
+  <li><span class="k">04</span><span><strong>Il trend tolto prima della statistica.</strong><span class="t"> Per i parametri che cambiano con la profondità, la retta di regressione, gli scarti e la dispersione calcolata su quelli, non sui valori grezzi.</span></span></li>
+  <li><span class="k">05</span><span><strong>La prova nel punto, dove conta.</strong><span class="t"> Per le strutture che dipendono dal terreno in un punto, una CPT in quel punto, prevista già nella specifica della campagna: senza, il loro valore resta al 5° percentile del sito qualunque sia il numero delle prove altrove.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>"Valore caratteristico" nomina due stime diverse: la media prudente, per i meccanismi che mobilitano un volume esteso, e il 5° percentile, per quelli che dipendono da un punto. Dagli stessi otto valori dell'esempio la prima dà 39,9 kPa, la seconda 29,8, il 25% in meno. Un rapporto che ne dà una sola per lo strato ha già scelto per il progettista, senza dirlo. La revisione comincia chiedendo per quale struttura.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>CEN, EN 1997-1:2004, <em>Eurocodice 7 – Progettazione geotecnica – Parte 1: Regole generali</em>: per la definizione del valore caratteristico come stima prudente, il limite del 5% per i metodi statistici e la distinzione fra media con confidenza del 95% e 5° percentile.</li>
+  <li>A. Takács, <em>Some statistical aspects of the semi-probabilistic approach (partial factoring) of the EUROCODE 7</em>, Periodica Polytechnica Civil Engineering, 55/1 (2011), pp. 45–52: per i moltiplicatori con dispersione nota e ricavata dalle prove, e per i parametri che variano con la profondità.</li>
+  <li>DNV-RP-C207, <em>Statistical representation of soil data</em>, edizione 2019, emendata nel 2021: per la rappresentazione statistica dei dati di terreno nei progetti offshore.</li>
+  <li>Su questo sito: <em>La deriva dello zero di un CPT: che cosa si legge dopo ogni prova, finché il pontone è sul punto</em>, per un errore nei valori di partenza che nessuna statistica corregge; <em>La seconda opinione prima di firmare un’accettazione: che cosa il QC del contractor non controlla</em>, per la revisione delle assunzioni di un'interpretazione; <em>Il controllo a campione: che cosa dice un campione senza errori</em>, per che cosa può dimostrare un campione piccolo.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rivede per i committenti i rapporti geotecnici e le basi di progetto prima che diventino le dimensioni di una fondazione. Se state leggendo un Interpretive Report, o scrivendo la specifica della campagna che lo produrrà, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The geotechnical report for a site assigns a clay layer a characteristic undrained shear strength of 29.8 kPa. The eight tests it comes from have a mean of 45 kPa. The same calculation, on the same eight values, could have given 39.9 kPa, and would have been just as correct. The difference lies neither in the data nor in the arithmetic, but in a question the report does not answer: is the value for a structure that mobilises the layer over a large surface, or for one that depends on the ground at a single point?</p>
+
+<p>This article shows what separates the two values, how far apart they are in the example, which objections come up and what to ask for in an Interpretive Report and in its review.</p>
+
+<h2>One word, two statistics</h2>
+
+<p>Eurocode 7, in the EN 1997-1:2004 edition, defines the characteristic value of a geotechnical parameter as a cautious estimate of the value affecting the occurrence of the limit state. When it is derived with statistical methods, it asks that the probability of a worse value be no greater than 5%, and it distinguishes two cases. If the mechanism involves a large volume of ground, the value that matters is the mean over that volume, and the cautious estimate is the mean at a 95% confidence level. If failure can be local, the value that matters is that of the weakest point, and the cautious estimate is the 5% fractile.</p>
+
+<p>The two estimates answer different questions. The first asks how much lower the true mean could be, given that it was estimated from few tests: it is an uncertainty about the estimate, and adding tests reduces it, so much so that with many tests the cautious mean approaches the mean. The second asks how weak the ground could be at a point where no test was made: there the scatter of the ground itself counts, which adding tests measures better but does not reduce. With many tests, for a normal distribution, the 5% fractile approaches the mean minus 1.645 standard deviations, not the mean.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real site or project. A site is investigated with eight CPTs. At 2 m below the seabed all of them cross the same clay layer, and the undrained shear strength derived at that depth, with the same Nkt for all, is as follows:</p>
+"""
+                   + """
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Test</th><th class="num">CPT-01</th><th class="num">CPT-02</th><th class="num">CPT-03</th><th class="num">CPT-04</th><th class="num">CPT-05</th><th class="num">CPT-06</th><th class="num">CPT-07</th><th class="num">CPT-08</th></tr>
+</thead>
+<tbody>
+<tr><td>su at 2 m (kPa)</td><td class="num">34</td><td class="num">56</td><td class="num">42</td><td class="num">49</td><td class="num">38</td><td class="num">53</td><td class="num">41</td><td class="num">47</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The mean is 45.0 kPa, the standard deviation 7.56 kPa, the coefficient of variation 16.8%. With the scatter derived from the tests themselves, both estimates are written as the mean minus a multiple of the standard deviation, and the multiple comes from Student's t at 95% with 7 degrees of freedom, that is 1.895:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Estimate</th><th>Multiplier</th><th class="num">Value (kPa)</th></tr>
+</thead>
+<tbody>
+<tr><td>mean of the tests</td><td>0</td><td class="num">45.0</td></tr>
+<tr><td>cautious mean, 95% confidence</td><td>1.895 / √8 = 0.670</td><td class="num">39.9</td></tr>
+<tr><td>5% fractile, 95% confidence</td><td>1.895 × √(1 + 1/8) = 2.010</td><td class="num">29.8</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="pull"><strong>25%</strong><span>how far the 5% fractile lies below the cautious mean, both derived from the same eight values of the same layer</span></div>
+
+<p>Two structures are planned on the site, both with skirts penetrating to 2 m, where they would slide on the layer. A gravity foundation tens of metres wide stands at the centre of the investigated area: the sliding surface crosses the layer across its whole width, and the strength that matters is the mean along that surface. For it the value is 39.9 kPa. A mudmat a few metres wide is to be installed at a point between the tests, where no CPT was pushed: the strength that matters is that of the ground at that point, which could be any of the values on the site. For it the value is 29.8 kPa.</p>
+
+<p>The report gives 29.8 kPa for the layer, without saying for which structure. If the gravity foundation uses it, its undrained sliding resistance, which is the base area times su, comes out 25% lower than the data support, and the difference turns into a wider base, more ballast or another type of foundation.</p>
+
+<p>More tests move the two estimates differently. With the same mean and the same standard deviation:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Number of tests</th><th class="num">Student's t at 95%</th><th class="num">Cautious mean (kPa)</th><th class="num">5% fractile (kPa)</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">4</td><td class="num">2.353</td><td class="num">36.1</td><td class="num">25.1</td></tr>
+<tr><td class="num">8</td><td class="num">1.895</td><td class="num">39.9</td><td class="num">29.8</td></tr>
+<tr><td class="num">16</td><td class="num">1.753</td><td class="num">41.7</td><td class="num">31.3</td></tr>
+<tr><td class="num">32</td><td class="num">1.696</td><td class="num">42.7</td><td class="num">32.0</td></tr>
+<tr><td class="num">infinite</td><td class="num">1.645</td><td class="num">45.0</td><td class="num">32.6</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Beyond 16 tests the 5% fractile can gain 1.3 kPa at most: the limit is the scatter of the ground, not the number of tests. The cautious mean, on the other hand, keeps rising towards 45. For the gravity foundation, every additional test in the area raises the design value; for the mudmat the test that counts is a different one, a CPT at the point where it is installed, which replaces the scatter of the site with a measurement.</p>
+"""
+                   + """
+<h2>The objections</h2>
+
+<p>The first: the characteristic value is below every test. The lowest is 34 kPa, the 5% fractile 29.8. That is what it should be. With eight values from a normal distribution, the lowest falls on average 1.42 standard deviations below the mean, that is at about 34 kPa as in the example; the 5% fractile of the ground lies at 1.645, and the uncertainty on mean and deviation, estimated from eight tests, brings the multiplier to 2.01. The lowest test is not the weakest point on the site: it is the weakest of the eight where anyone looked.</p>
+
+<p>The second: always using the lower value is on the safe side. It is, and it costs: in the example, 25% of the sliding resistance of a gravity foundation. A review that accepts the lower value everywhere approves that 25% without asking what it is for. And the opposite direction exists: if the report gave 39.9 kPa for the layer and the mudmat used it, and the ground on the site really had a mean of 45 and a deviation of 7.56, one point in four would lie below the design value.</p>
+
+<p>The third: shear strength is not normally distributed. It is often closer to a lognormal, and with that the 5% fractile of the example becomes 31.6 kPa instead of 29.8. The distribution has to be stated, but it moves the result by less than 2 kPa; the choice between mean and fractile moves it by 10.</p>
+
+<p>The fourth: in clay, strength increases with depth. That is why the tests in the example are at the same depth. Eight values taken at different depths have a scatter that is largely the trend, and a standard deviation computed on the raw values is inflated by that trend and lowers the characteristic value. The statistics are done on the deviations from a regression line against depth, with n – 2 degrees of freedom instead of n – 1, as Takács shows.</p>
+
+<p>The fifth: the sliding surface of a foundation does not average over the whole site. True, and the cautious mean assumes that the surface is large compared with the distance over which the ground changes. If the layer has weaker zones as large as the foundation, the right value lies between the two, and the review asks what the report based its choice on. A value given without a reason does not even leave room for the question.</p>
+
+<p>The sixth: the project does not follow Eurocode 7. Offshore the reference may be a different one, and DNV-RP-C207 deals precisely with the statistical representation of soil data and the interpretation of characteristic values. The details change from one document to another; the question – mean over a volume or value at a point – remains, and the answer has to be written down.</p>
+
+<p>The seventh: the numbers are synthetic. They are, and 45 kPa with a coefficient of variation of 16.8% do not transfer to a real site. The mechanism does: from the same data, the cautious mean and the 5% fractile can be a quarter of the value apart, and which of the two to use is decided by the structure, not by the statistics.</p>
+
+<h2>What to ask for in the Interpretive Report and in the review</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>One value per layer and per mechanism.</strong><span class="t"> Not a single characteristic value per layer, but one for each use, with the limit state and the volume of ground that mechanism mobilises.</span></span></li>
+  <li><span class="k">02</span><span><strong>The statistics stated.</strong><span class="t"> Cautious mean or fractile, confidence level, distribution, number of values and degrees of freedom: with these a reviewer redoes the calculation in a few minutes, without them they can only accept it.</span></span></li>
+  <li><span class="k">03</span><span><strong>The starting values.</strong><span class="t"> The tests used, those excluded and why, the depths and the correlation factor from which the strength was derived. A characteristic value without the values it comes from cannot be checked.</span></span></li>
+  <li><span class="k">04</span><span><strong>The trend removed before the statistics.</strong><span class="t"> For parameters that change with depth, the regression line, the deviations and the scatter computed on those, not on the raw values.</span></span></li>
+  <li><span class="k">05</span><span><strong>The test at the point, where it matters.</strong><span class="t"> For structures that depend on the ground at one point, a CPT at that point, provided for already in the specification of the campaign: without it, their value stays at the 5% fractile of the site however many tests are made elsewhere.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>"Characteristic value" names two different estimates: the cautious mean, for mechanisms that mobilise a large volume, and the 5% fractile, for those that depend on a point. From the same eight values of the example the first gives 39.9 kPa, the second 29.8, 25% less. A report that gives only one for the layer has already chosen for the designer, without saying so. The review starts by asking for which structure.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>CEN, EN 1997-1:2004, <em>Eurocode 7 – Geotechnical design – Part 1: General rules</em>: for the definition of the characteristic value as a cautious estimate, the 5% limit for statistical methods and the distinction between the mean at 95% confidence and the 5% fractile.</li>
+  <li>A. Takács, <em>Some statistical aspects of the semi-probabilistic approach (partial factoring) of the EUROCODE 7</em>, Periodica Polytechnica Civil Engineering, 55/1 (2011), pp. 45–52: for the multipliers with known scatter and with scatter derived from the tests, and for parameters that vary with depth.</li>
+  <li>DNV-RP-C207, <em>Statistical representation of soil data</em>, 2019 edition, amended in 2021: for the statistical representation of soil data in offshore projects.</li>
+  <li>On this site: <em>Zero drift in a CPT: what to read after every test, while the pontoon is still on location</em>, for an error in the starting values that no statistics can correct; <em>A second opinion before signing an acceptance: what the contractor’s QC does not check</em>, for the review of the assumptions of an interpretation; <em>Spot checks: what a sample with no errors actually says</em>, for what a small sample can prove.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews geotechnical reports and design bases for clients before they become the dimensions of a foundation. If you are reading an Interpretive Report, or writing the specification of the campaign that will produce one, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'altezza-magnetometro',
         'topic': 'owners',
         'date': '2026-12-14',
