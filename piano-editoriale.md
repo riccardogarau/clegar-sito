@@ -58,6 +58,7 @@ Già online, da non riprendere:
 | Autonomia della nave e scali | Operational Excellence | autonomia in giorni come quantità a bordo diviso consumo, consumo per modo (transito, rilievo, DP, attesa del meteo), autonomia dell'offerta calcolata sul rilievo contro campagna in DP, numero di scali a gradini, scalo nel brutto tempo solo se scelto e margine che aggiunge scali, rifornimento in mare e cambio equipaggio in elicottero, giorni di scalo registrati come transito, autonomia residua nel rapporto giornaliero |
 | L'altezza del magnetometro | Owner's Engineering | anomalia di un oggetto compatto che decresce con il cubo della distanza (quadrato per una condotta), punto peggiore a metà fra le linee e alla profondità di sepoltura, altezza massima ricavata da distanza di rilevamento, spaziatura e sepoltura, altezza media contro altezza punto per punto, sand wave che alzano il towfish, linee di riempimento contro altezza oltre cui nessuna spaziatura basta, target di riferimento misurato a più distanze in mobilitazione, gradiometro con la quarta potenza, copertura calcolata ogni giorno dal registro delle altezze |
 | Il valore caratteristico di uno strato | Technical Advisory | media prudente al 95% contro 5° percentile, stima di una media contro valore in un punto non provato, moltiplicatori con t di Student (varianza ricavata dalle prove), prove in più che alzano la media prudente ma non oltre la dispersione il percentile, CPT nel punto della struttura locale, valore sotto tutte le prove, normale contro lognormale, trend con la profondità e regressione con n – 2, superficie di scorrimento contro scala della variabilità, un valore per strato e per meccanismo nell'Interpretive Report |
+| La densità dei sounding multibeam | Marine Geoscience | densità che cala con il quadrato della profondità (larghezza della fascia e intervallo fra impulsi), requisito di 5 sounding nel 95% delle celle su una cella fissa, media contro minimo su un reticolo, due impulsi per ciclo, velocità, fascia più stretta e cella più grande come leve, impronta del fascio lungo la rotta contro dimensione della cella, cella legata all'oggetto per fascia di profondità (NOAA HSSD 6.4 e 6.9), griglia della densità come deliverable |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
@@ -193,7 +194,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   I numeri di clausola di EN 1997-1 non sono stati citati perché le fonti
   consultate non concordavano e il testo originale non è stato letto.)*
 
-### Marine Geoscience — 5 articoli pubblicati
+### Marine Geoscience — 6 articoli pubblicati
 - [x] Spaziatura delle linee: che cosa non si vede fra una linea e l'altra — 2026-10-26
   *(pubblicato come "la striscia in cui un masso non si vede": l'esempio è
   l'ombra del side scan che si accorcia vicino alla linea. Non riprende il
@@ -215,6 +216,18 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   incroci, né il profilo di velocità del suono, che riguarda la rifrazione,
   né l'accettazione della mobilitazione, che usa il mareografo solo per
   l'immersione dei trasduttori; lo zero idrografico dell'area resta fuori.)*
+- [x] Cinque sounding per cella: la profondità a cui una griglia da 1 m smette di reggere — 2026-12-18
+  *(aggiunto il 2026-12-18: Marine Geoscience e Project Management erano a
+  pari merito con cinque articoli, vinceva Marine Geoscience per ordine, e
+  non aveva voci in arretrato. L'esempio è un tracciato da 20 a 100 m con una
+  griglia di 1 m e 5 sounding nel 95% delle celle, rilevato a 4,5 nodi: oltre
+  i 57 m il requisito non si rispetta, sul 54% del tracciato, e a 60 m una
+  media di 6,6 sounding per m² lascia il 12% delle celle a 4. Non riprende la
+  spaziatura delle linee, che riguarda l'ombra del side scan sotto la linea e
+  cita l'impronta del multibeam solo alla verticale, né il crossline check,
+  che riguarda l'accordo verticale. Fonte verificata: NOAA HSSD versione
+  2026.0.02, paragrafi 6.4 e 6.9; il mese di edizione non compare sul
+  documento e non è stato citato.)*
 
 ### Project Management — 5 articoli pubblicati
 - [x] Le interfacce fra contractor: dove si rompono e chi le tiene — 2026-10-16
