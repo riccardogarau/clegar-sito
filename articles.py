@@ -15,6 +15,261 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'densita-multibeam',
+        'topic': 'geoscience',
+        'date': '2026-12-18',
+        'slug': {'it': 'densita-dei-sounding-multibeam',
+                 'en': 'multibeam-sounding-density'},
+        'title': {
+            'it': 'Cinque sounding per cella: la profondità a cui una griglia da 1 m smette di reggere',
+            'en': 'Five soundings per cell: the depth at which a 1 m grid stops holding up',
+        },
+        'meta_title': {
+            'it': 'Densità multibeam e dimensione della cella | Insights',
+            'en': 'Multibeam sounding density and grid cell size | Insights',
+        },
+        'desc': {
+            'it': ("Perché un requisito di 5 sounding per cella su una griglia di 1 m è, di fatto, una velocità "
+                   "massima che si stringe con la profondità, quali leve ha il contractor e quanto costano, e che "
+                   "cosa scrivere nella specifica di un rilievo multibeam."),
+            'en': ('Why a requirement of 5 soundings per cell on a 1 m grid is in effect a maximum speed that '
+                   'tightens with depth, which levers the contractor has and what they cost, and what to write '
+                   'in a multibeam survey specification.'),
+        },
+        'abstract': {
+            'it': ("Un tracciato da 20 a 100 m, una griglia di 1 m con 5 sounding nel 95% delle celle, un "
+                   "multibeam a 4,5 nodi. Oltre i 57 m il requisito non si rispetta: a 60 m la media è 6,6 "
+                   "sounding per metro quadrato, ma il 12% delle celle ne ha 4. A 100 m basta una cella di 2 m, "
+                   "e la NOAA ne prevede una di 4."),
+            'en': ('A route from 20 to 100 m, a 1 m grid with 5 soundings in 95% of cells, a multibeam at 4.5 '
+                   'knots. Beyond 57 m the requirement cannot be met: at 60 m the average is 6.6 soundings per '
+                   'square metre, but 12% of cells hold 4. At 100 m a 2 m cell is enough, and NOAA provides for '
+                   'a 4 m one.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">La specifica di un rilievo per il tracciato di un cavo chiede un modello del fondale a celle di 1 m, con almeno 5 sounding multibeam nel 95% delle celle. Il tracciato scende da 20 a 100 m di profondità, e il requisito viene da un progetto sottocosta, dove era ragionevole. Il contractor offre un multibeam e una velocità di 4,5 nodi, e nessuno dei due documenti mette in relazione le due cose. Oltre i 57 m, a quella velocità, il requisito non si può rispettare.</p>
+
+<p>Un requisito di densità sembra una richiesta sulla qualità del dato. È invece un limite alla velocità della nave, e un limite che si stringe con la profondità. Questo articolo mostra da dove viene, quanto pesa nell'esempio, quali leve ha il contractor e quanto costano, e che cosa scrivere nella specifica.</p>
+
+<h2>La densità cala con il quadrato della profondità</h2>
+
+<p>A ogni impulso un multibeam misura una fila di sounding di traverso alla rotta. Quanti ne cadono su un metro quadrato di fondale dipende da due distanze: fra due sounding della stessa fila, e fra due file successive.</p>
+
+<p>La prima è la larghezza della fascia divisa per il numero di sounding. Con un'apertura di 60 gradi per lato la fascia è larga 2 × tan 60° × D, cioè 3,46 volte la profondità D: a parità di sounding per impulso, la distanza fra l'uno e l'altro cresce in proporzione alla profondità.</p>
+
+<p>La seconda è la velocità della nave moltiplicata per l'intervallo fra due impulsi. Prima di emettere il successivo, il sistema deve ricevere l'eco del fascio più esterno, che a 60 gradi dalla verticale percorre una distanza obliqua doppia della profondità, all'andata e al ritorno. Con il suono a 1.500 m/s l'intervallo minimo è 4 × D / 1.500 secondi, e anche questa distanza cresce in proporzione alla profondità.</p>
+
+<p>I sounding per metro quadrato sono l'inverso del prodotto delle due distanze, e quindi calano con il quadrato della profondità: a 100 m sono un venticinquesimo di quelli a 20 m. Una cella di dimensione fissa ne riceve sempre meno man mano che il fondale scende, e da una certa profondità in poi non ne riceve abbastanza.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da un progetto reale. Tracciato di 60 km, con la profondità che cresce in modo regolare da 20 m all'approdo a 100 m all'arrivo. Specifica: griglia a celle di 1 m su tutto il corridoio, almeno 5 sounding nel 95% delle celle. Offerta: multibeam con 512 sounding per impulso a passo costante sul fondale, apertura di 60 gradi per lato, un impulso per ciclo, 4,5 nodi, fasce di linee adiacenti sovrapposte per il 20% della larghezza. La frequenza degli impulsi è la massima consentita dal tempo di andata e ritorno del suono: un sistema reale non fa di meglio, quindi i numeri che seguono sono favorevoli al contractor.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Profondità (m)</th><th class="num">Impulsi al secondo</th><th class="num">Distanza fra le file (m)</th><th class="num">Distanza fra i sounding (m)</th><th class="num">Sounding per m²</th><th class="num">Celle sotto 5 sounding</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">20</td><td class="num">18,75</td><td class="num">0,12</td><td class="num">0,14</td><td class="num">59,7</td><td class="num">0%</td></tr>
+<tr><td class="num">40</td><td class="num">9,38</td><td class="num">0,25</td><td class="num">0,27</td><td class="num">14,9</td><td class="num">0%</td></tr>
+<tr><td class="num">50</td><td class="num">7,50</td><td class="num">0,31</td><td class="num">0,34</td><td class="num">9,6</td><td class="num">0%</td></tr>
+<tr><td class="num">60</td><td class="num">6,25</td><td class="num">0,37</td><td class="num">0,41</td><td class="num">6,6</td><td class="num">12%</td></tr>
+<tr><td class="num">70</td><td class="num">5,36</td><td class="num">0,43</td><td class="num">0,47</td><td class="num">4,9</td><td class="num">46%</td></tr>
+<tr><td class="num">80</td><td class="num">4,69</td><td class="num">0,49</td><td class="num">0,54</td><td class="num">3,7</td><td class="num">74%</td></tr>
+<tr><td class="num">100</td><td class="num">3,75</td><td class="num">0,62</td><td class="num">0,68</td><td class="num">2,4</td><td class="num">87%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Fino a 50 m ogni cella ha almeno 6 sounding. Le celle sotto 5 sounding superano il 5% a 57 m di profondità, che sul tracciato dell'esempio si raggiungono al km 27,8. Da lì all'arrivo la griglia consegnata non può rispettare la specifica, qualunque cosa faccia chi elabora il dato.</p>
+
+<div class="pull"><strong>54%</strong><span>del tracciato in cui la griglia da 1 m, alla velocità dell'offerta, non arriva a 5 sounding nel 95% delle celle</span></div>
+
+<h2>La media non è il minimo</h2>
+
+<p>A 60 m i sounding sono in media 6,6 per metro quadrato, più dei 5 richiesti, eppure il 12% delle celle non ci arriva. Il motivo è che i sounding cadono su un reticolo. Lungo la rotta le file distano 0,37 m, e un metro ne contiene 3 nel 70% delle celle e 2 nel 30%. Di traverso i sounding distano 0,41 m, e un metro ne contiene 3 nel 46% delle celle e 2 nel 54%. Dove capitano insieme due file e due sounding per fila, la cella ne ha 4: succede nel 30% × 54%, cioè nel 16% delle celle viste da una linea sola.</p>
+
+<p>Con il 20% di sovrapposizione, un quarto del fondale è visto da due linee e riceve i sounding di entrambe: lì nessuna cella resta sotto 5. Pesata su tutto il fondale, la quota scende dal 16% al 12%, e resta più del doppio del 5% ammesso.</p>
+
+<p>Il reticolo regolare, poi, è il caso migliore. In mare il beccheggio e l'imbardata spostano le file l'una rispetto all'altra, e una distribuzione dispersa lascia più celle povere: se i sounding cadessero del tutto a caso, con la stessa media di 6,6, quelle sotto 5 sarebbero il 21% nella parte vista da una linea sola. Il requisito si confronta con il minimo, e il minimo dipende dalla geometria, non dalla media.</p>
+
+<h2>Le leve del contractor</h2>
+
+<p>Per rientrare nel requisito a 100 m, la profondità peggiore del tracciato, il contractor ha quattro leve: più impulsi per ciclo, meno velocità, una fascia più stretta, una cella più grande. La tabella le confronta con l'offerta; il tempo è quello di acquisizione nel tratto profondo, a parità di corridoio, con l'offerta pari a 1.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Configurazione a 100 m</th><th class="num">Cella (m)</th><th class="num">Celle sotto 5 sounding</th><th class="num">Tempo di acquisizione</th></tr>
+</thead>
+<tbody>
+<tr><td>Offerta: un impulso per ciclo, 60° per lato, 4,5 nodi</td><td class="num">1</td><td class="num">87%</td><td class="num">1,00</td></tr>
+<tr><td>Due impulsi per ciclo, 60° per lato, 4,5 nodi</td><td class="num">1</td><td class="num">39%</td><td class="num">1,00</td></tr>
+<tr><td>Due impulsi per ciclo, 60° per lato, 2,9 nodi</td><td class="num">1</td><td class="num">0%</td><td class="num">1,55</td></tr>
+<tr><td>Un impulso per ciclo, 60° per lato, 1,45 nodi</td><td class="num">1</td><td class="num">0%</td><td class="num">3,10</td></tr>
+<tr><td>Due impulsi per ciclo, 45° per lato, 4,5 nodi</td><td class="num">1</td><td class="num">0%</td><td class="num">1,73</td></tr>
+<tr><td>Un impulso per ciclo, 60° per lato, 4,5 nodi</td><td class="num">2</td><td class="num">0%</td><td class="num">1,00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>I sistemi che emettono due fasce per ciclo, una subito dopo l'altra, dimezzano la distanza fra le file. A 4,5 nodi reggono fino a 77 m, non oltre: a 100 m lasciano sotto 5 sounding il 39% delle celle. Per rispettare il requisito anche lì bisogna scendere a 2,9 nodi, con il 55% di tempo in più nel tratto profondo, e 2,9 nodi sono il limite del calcolo, senza margine per il moto della nave. Con un impulso solo per ciclo la velocità scende a 1,45 nodi e il tempo triplica. Stringere la fascia a 45 gradi per lato avvicina i sounding e accorcia l'intervallo fra gli impulsi, ma una fascia larga 200 m invece di 346 richiede il 73% di linee in più.</p>
+
+<p>L'ultima riga lascia la nave com'è e cambia la cella. Con celle di 2 m l'offerta rispetta il requisito su tutto il tracciato, e a 100 m ogni cella riceve almeno 6 sounding. È la leva che non costa niente, e la domanda diventa un'altra: a 100 m di profondità, la cella di 1 m serviva?</p>
+
+<h2>Una cella più piccola dell'impronta</h2>
+
+<p>Ogni fascio di un multibeam ha una larghezza angolare, e ogni sounding rappresenta il fondale dentro la sua impronta. Con un fascio di 1 grado, a 100 m di profondità l'impronta è larga 1,75 m alla verticale e, lungo la rotta, 3,49 m a 60 gradi dalla verticale. Una cella di 1 m con cinque sounding non descrive il fondale al metro, se ciascun sounding riassume un tratto lungo quasi il doppio della cella o più. L'articolo sulla spaziatura delle linee faceva lo stesso conto per un masso sotto la rotta; qui la conseguenza è sulla griglia: la densità dice quanti sounding cadono in una cella, non quanto è piccolo ciò che la griglia può mostrare.</p>
+
+<p>L'obiezione ovvia è che di traverso alla rotta i fasci esterni non sono limitati dall'impronta geometrica, perché il sistema ricava la posizione del sounding dalla fase del segnale. È vero, e per questo il conto qui sopra usa l'impronta lungo la rotta, dove la fase non aiuta.</p>
+
+<h2>Che cosa fa lo standard da cui il requisito viene</h2>
+
+<p>La regola dei 5 sounding nel 95% delle celle è quella delle specifiche idrografiche della NOAA, le <em>Hydrographic Survey Specifications and Deliverables</em>. Nello stesso documento, però, la cella non è fissa: è la metà della dimensione minima dell'oggetto che il rilievo deve rilevare. Per la categoria di uso generale l'oggetto è un cubo di 2 m fino a 40 m di profondità e, oltre, un oggetto alto il 10% della profondità. Ne viene una cella che raddoppia per fasce: 1 m fino a 40 m, 2 m fino a 80, 4 m fino a 160. Celle di 0,5 m e di 0,25 m sono riservate alle categorie in cui l'oggetto è un cubo di 1 m o di 0,5 m, che secondo lo stesso documento si usano per lo più fra 0 e 20 m.</p>
+
+<p>Con le celle della NOAA, l'offerta dell'esempio rispetta la densità su tutto il tracciato senza toccare né la nave né la velocità. La specifica dell'esempio ha preso la regola sulla densità e lasciato la tabella delle celle: separate, le due metà chiedono una cosa che la geometria del multibeam non consente.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>La cella legata all'oggetto da rilevare, per fascia di profondità.</strong><span class="t"> Prima l'oggetto, poi la cella come sua frazione, con le profondità a cui cambia. Una cella unica su un tracciato che scende da 20 a 100 m è troppo fine in fondo o troppo larga in testa.</span></span></li>
+  <li><span class="k">02</span><span><strong>La densità come minimo per cella, con la percentuale di celle.</strong><span class="t"> Non come media per metro quadrato: nell'esempio una media di 6,6 lascia il 12% delle celle sotto 5.</span></span></li>
+  <li><span class="k">03</span><span><strong>Il calcolo della densità nell'offerta, per fascia di profondità.</strong><span class="t"> Apertura, sounding e impulsi per ciclo, frequenza reale degli impulsi, velocità, sovrapposizione, e la densità minima che ne risulta. Se per rispettarla serve rallentare, la velocità ridotta entra nel programma e nel prezzo in gara, non in campagna.</span></span></li>
+  <li><span class="k">04</span><span><strong>La velocità massima fra i parametri controllati.</strong><span class="t"> Una per fascia di profondità, confrontata con il registro delle linee. Una linea corsa più veloce del valore dichiarato si verifica sulla densità prima di accettarla.</span></span></li>
+  <li><span class="k">05</span><span><strong>La griglia della densità fra i deliverable, e prodotta ogni giorno.</strong><span class="t"> Il numero di sounding per cella accanto alla batimetria, con le celle sotto la soglia evidenziate. Guardata in campagna, mostra il problema mentre la nave è ancora sul tracciato.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Una cella e una densità, scritte insieme, fissano una velocità massima per ogni profondità. Se la specifica non la ricava, la ricava il contractor in campagna, oppure nessuno, e la si scopre nel modello consegnato. Nell'esempio la domanda giusta non era quanti sounding mettere in una cella di 1 m a 100 m di profondità, ma se a 100 m servisse una cella di 1 m.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>NOAA Office of Coast Survey, <em>Hydrographic Survey Specifications and Deliverables</em>, versione 2026.0.02: paragrafo 6.4 e tabelle 6.4.0–6.4.2, dimensione minima degli oggetti da rilevare e risoluzione della griglia per fascia di profondità; paragrafo 6.9, almeno 5 sounding nel 95% delle celle.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR fornisce QC indipendente e technical assurance su dataset geofisici per sviluppatori, contractor e asset owner dell'offshore. Se state redigendo la specifica di un rilievo multibeam, o confrontando le offerte dei contractor, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The specification for a cable route survey asks for a seabed model with 1 m cells and at least 5 multibeam soundings in 95% of the cells. The route runs from 20 to 100 m water depth, and the requirement comes from a nearshore project, where it was reasonable. The contractor offers a multibeam and a speed of 4.5 knots, and neither document connects the two. Beyond 57 m, at that speed, the requirement cannot be met.</p>
+
+<p>A density requirement looks like a demand on data quality. It is in fact a limit on the vessel's speed, and a limit that tightens with depth. This article shows where it comes from, how much it weighs in the example, which levers the contractor has and what they cost, and what to write in the specification.</p>
+
+<h2>Density falls with the square of depth</h2>
+
+<p>With each ping a multibeam measures a row of soundings across the track. How many land on a square metre of seabed depends on two distances: between two soundings in the same row, and between two successive rows.</p>
+
+<p>The first is the swath width divided by the number of soundings. With an opening of 60 degrees per side the swath is 2 × tan 60° × D wide, that is 3.46 times the water depth D: for the same number of soundings per ping, the distance between them grows in proportion to depth.</p>
+
+<p>The second is the vessel's speed multiplied by the interval between two pings. Before transmitting the next one, the system has to receive the echo of the outermost beam, which at 60 degrees from the vertical travels a slant distance of twice the depth, out and back. With sound at 1,500 m/s the minimum interval is 4 × D / 1,500 seconds, and this distance too grows in proportion to depth.</p>
+
+<p>Soundings per square metre are the inverse of the product of the two distances, and so they fall with the square of depth: at 100 m there are one twenty-fifth as many as at 20 m. A cell of fixed size receives fewer and fewer as the seabed deepens, and beyond a certain depth it does not receive enough.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real project. A 60 km route, with depth increasing steadily from 20 m at the landfall to 100 m at the far end. Specification: a grid with 1 m cells over the whole corridor, at least 5 soundings in 95% of cells. Offer: a multibeam with 512 soundings per ping at constant spacing on the seabed, an opening of 60 degrees per side, one ping per cycle, 4.5 knots, swaths of adjacent lines overlapping by 20% of their width. The ping rate is the highest that the two-way travel time of sound allows: no real system does better, so the figures below favour the contractor.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Depth (m)</th><th class="num">Pings per second</th><th class="num">Distance between rows (m)</th><th class="num">Distance between soundings (m)</th><th class="num">Soundings per m²</th><th class="num">Cells below 5 soundings</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">20</td><td class="num">18.75</td><td class="num">0.12</td><td class="num">0.14</td><td class="num">59.7</td><td class="num">0%</td></tr>
+<tr><td class="num">40</td><td class="num">9.38</td><td class="num">0.25</td><td class="num">0.27</td><td class="num">14.9</td><td class="num">0%</td></tr>
+<tr><td class="num">50</td><td class="num">7.50</td><td class="num">0.31</td><td class="num">0.34</td><td class="num">9.6</td><td class="num">0%</td></tr>
+<tr><td class="num">60</td><td class="num">6.25</td><td class="num">0.37</td><td class="num">0.41</td><td class="num">6.6</td><td class="num">12%</td></tr>
+<tr><td class="num">70</td><td class="num">5.36</td><td class="num">0.43</td><td class="num">0.47</td><td class="num">4.9</td><td class="num">46%</td></tr>
+<tr><td class="num">80</td><td class="num">4.69</td><td class="num">0.49</td><td class="num">0.54</td><td class="num">3.7</td><td class="num">74%</td></tr>
+<tr><td class="num">100</td><td class="num">3.75</td><td class="num">0.62</td><td class="num">0.68</td><td class="num">2.4</td><td class="num">87%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Down to 50 m every cell holds at least 6 soundings. Cells below 5 soundings exceed 5% at 57 m water depth, which on the example route is reached at km 27.8. From there to the end, the delivered grid cannot meet the specification, whatever the data processor does.</p>
+
+<div class="pull"><strong>54%</strong><span>of the route where the 1 m grid, at the offered speed, does not reach 5 soundings in 95% of cells</span></div>
+
+<h2>The average is not the minimum</h2>
+
+<p>At 60 m there are on average 6.6 soundings per square metre, more than the 5 required, and yet 12% of cells fall short. The reason is that soundings land on a lattice. Along the track the rows are 0.37 m apart, and one metre holds 3 of them in 70% of cells and 2 in 30%. Across the track the soundings are 0.41 m apart, and one metre holds 3 in 46% of cells and 2 in 54%. Where two rows and two soundings per row coincide, the cell holds 4: that happens in 30% × 54%, that is in 16% of the cells seen by a single line.</p>
+
+<p>With 20% overlap, a quarter of the seabed is seen by two lines and receives the soundings of both: there no cell stays below 5. Weighted over the whole seabed, the share drops from 16% to 12%, and remains more than twice the 5% allowed.</p>
+
+<p>The regular lattice, moreover, is the best case. At sea pitch and yaw shift the rows relative to each other, and a scattered distribution leaves more sparse cells: if the soundings fell entirely at random, with the same average of 6.6, those below 5 would be 21% of the part seen by a single line. The requirement is tested against the minimum, and the minimum depends on the geometry, not on the average.</p>
+
+<h2>The contractor's levers</h2>
+
+<p>To meet the requirement at 100 m, the worst depth on the route, the contractor has four levers: more pings per cycle, less speed, a narrower swath, a larger cell. The table compares them with the offer; the time is the acquisition time over the deep section, for the same corridor, with the offer set at 1.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Configuration at 100 m</th><th class="num">Cell (m)</th><th class="num">Cells below 5 soundings</th><th class="num">Acquisition time</th></tr>
+</thead>
+<tbody>
+<tr><td>Offer: one ping per cycle, 60° per side, 4.5 knots</td><td class="num">1</td><td class="num">87%</td><td class="num">1.00</td></tr>
+<tr><td>Two pings per cycle, 60° per side, 4.5 knots</td><td class="num">1</td><td class="num">39%</td><td class="num">1.00</td></tr>
+<tr><td>Two pings per cycle, 60° per side, 2.9 knots</td><td class="num">1</td><td class="num">0%</td><td class="num">1.55</td></tr>
+<tr><td>One ping per cycle, 60° per side, 1.45 knots</td><td class="num">1</td><td class="num">0%</td><td class="num">3.10</td></tr>
+<tr><td>Two pings per cycle, 45° per side, 4.5 knots</td><td class="num">1</td><td class="num">0%</td><td class="num">1.73</td></tr>
+<tr><td>One ping per cycle, 60° per side, 4.5 knots</td><td class="num">2</td><td class="num">0%</td><td class="num">1.00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Systems that transmit two swaths per cycle, one right after the other, halve the distance between rows. At 4.5 knots they hold up to 77 m, not beyond: at 100 m they leave 39% of cells below 5 soundings. Meeting the requirement there too means slowing to 2.9 knots, with 55% more time over the deep section, and 2.9 knots is the limit of the calculation, with no margin for vessel motion. With a single ping per cycle the speed falls to 1.45 knots and the time triples. Narrowing the swath to 45 degrees per side brings the soundings closer and shortens the interval between pings, but a swath 200 m wide instead of 346 needs 73% more lines.</p>
+
+<p>The last row leaves the vessel as it is and changes the cell. With 2 m cells the offer meets the requirement along the whole route, and at 100 m every cell receives at least 6 soundings. It is the lever that costs nothing, and the question becomes a different one: at 100 m water depth, was the 1 m cell needed?</p>
+
+<h2>A cell smaller than the footprint</h2>
+
+<p>Every multibeam beam has an angular width, and every sounding represents the seabed within its footprint. With a 1 degree beam at 100 m depth, the footprint is 1.75 m wide at the vertical and, along the track, 3.49 m at 60 degrees from the vertical. A 1 m cell with five soundings does not describe the seabed to the metre if each sounding summarises a stretch nearly twice as long as the cell, or more. The article on line spacing made the same calculation for a boulder beneath the track; here the consequence is for the grid: density says how many soundings fall in a cell, not how small a thing the grid can show.</p>
+
+<p>The obvious objection is that across the track the outer beams are not limited by the geometric footprint, because the system derives the position of the sounding from the phase of the signal. That is true, and it is why the calculation above uses the footprint along the track, where phase does not help.</p>
+
+<h2>What the standard behind the requirement does</h2>
+
+<p>The rule of 5 soundings in 95% of cells is the one in NOAA's hydrographic specifications, the <em>Hydrographic Survey Specifications and Deliverables</em>. In the same document, however, the cell is not fixed: it is half the minimum size of the object the survey has to detect. For the general-use category the object is a 2 m cube down to 40 m depth and, beyond that, an object 10% of the depth high. The result is a cell that doubles by bands: 1 m down to 40 m, 2 m down to 80, 4 m down to 160. Cells of 0.5 m and 0.25 m are reserved for the categories in which the object is a 1 m or 0.5 m cube, which the same document says are mostly used between 0 and 20 m.</p>
+
+<p>With NOAA's cells, the offer in the example meets the density along the whole route without touching either the vessel or the speed. The specification in the example took the density rule and left out the table of cells: apart, the two halves ask for something that multibeam geometry does not allow.</p>
+
+<h2>What to ask for in the specification</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The cell tied to the object to be detected, by depth band.</strong><span class="t"> First the object, then the cell as a fraction of it, with the depths at which it changes. A single cell on a route running from 20 to 100 m is too fine at the deep end or too coarse at the shallow one.</span></span></li>
+  <li><span class="k">02</span><span><strong>Density as a minimum per cell, with the percentage of cells.</strong><span class="t"> Not as an average per square metre: in the example an average of 6.6 leaves 12% of cells below 5.</span></span></li>
+  <li><span class="k">03</span><span><strong>The density calculation in the offer, by depth band.</strong><span class="t"> Opening, soundings and pings per cycle, actual ping rate, speed, overlap, and the minimum density that results. If meeting it requires slowing down, the reduced speed goes into the schedule and the price at tender, not at sea.</span></span></li>
+  <li><span class="k">04</span><span><strong>Maximum speed among the controlled parameters.</strong><span class="t"> One per depth band, checked against the line log. A line run faster than the declared value is checked for density before it is accepted.</span></span></li>
+  <li><span class="k">05</span><span><strong>The density grid among the deliverables, and produced every day.</strong><span class="t"> The number of soundings per cell alongside the bathymetry, with cells below the threshold highlighted. Looked at during the campaign, it shows the problem while the vessel is still on the route.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>A cell size and a density, written together, set a maximum speed for every depth. If the specification does not derive it, the contractor derives it at sea, or nobody does, and it turns up in the delivered model. In the example the right question was not how many soundings to put in a 1 m cell at 100 m depth, but whether a 1 m cell was needed at 100 m.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>NOAA Office of Coast Survey, <em>Hydrographic Survey Specifications and Deliverables</em>, version 2026.0.02: section 6.4 and Tables 6.4.0–6.4.2, minimum detected feature sizes and grid resolution by depth band; section 6.9, at least 5 soundings in 95% of grid nodes.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR provides independent QC and technical assurance on geophysical datasets for offshore developers, contractors and asset owners. If you are drafting a multibeam survey specification, or comparing contractors' offers, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'valore-caratteristico',
         'topic': 'advisory',
         'date': '2026-12-16',

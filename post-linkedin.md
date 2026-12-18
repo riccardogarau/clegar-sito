@@ -1503,3 +1503,55 @@ structure?
 https://www.clegar.it/en/insights/characteristic-value-of-a-soil-layer/
 
 #offshore #geotechnical #offshorewind #siteinvestigation #engineering
+
+---
+
+## Densità dei sounding multibeam – 18 dicembre 2026
+
+### Italiano
+
+In media più sounding di quanti ne chieda la specifica, eppure il 12% delle
+celle resta sotto la soglia.
+
+Un requisito di densità multibeam – tanti sounding per cella nel 95% delle
+celle – sembra una richiesta sulla qualità del dato. È invece un limite alla
+velocità della nave. La distanza fra i sounding cresce con la profondità sia
+di traverso alla rotta, perché la fascia si allarga, sia lungo la rotta,
+perché l'eco del fascio esterno arriva più tardi: la densità cala con il
+quadrato della profondità.
+
+In un esempio sintetico, una griglia a celle di 1 m ripresa da un progetto
+sottocosta e applicata a un tracciato che scende fino a 100 m regge fino a
+metà percorso, poi non più. E i sounding cadono su un reticolo: la media
+non è il minimo.
+
+Prima di chiedere più impulsi o meno nodi, conviene chiedersi se a quella
+profondità la cella di 1 m serva davvero. Lo standard da cui viene la regola
+sulla densità fa crescere la cella con la profondità.
+
+https://www.clegar.it/insights/densita-dei-sounding-multibeam/
+
+#hydrography #multibeam #offshore #offshorewind #survey
+
+### English
+
+On average more soundings than the specification asks for, and yet 12% of
+cells stay below the threshold.
+
+A multibeam density requirement – so many soundings per cell in 95% of
+cells – looks like a demand on data quality. It is in fact a limit on the
+vessel's speed. The distance between soundings grows with depth both across
+the track, because the swath widens, and along it, because the echo of the
+outer beam arrives later: density falls with the square of depth.
+
+In an illustrative example, a 1 m grid taken from a nearshore project and
+applied to a route running down to 100 m holds up for half the route, then
+no longer. And soundings land on a lattice: the average is not the minimum.
+
+Before asking for more pings or fewer knots, it is worth asking whether the
+1 m cell is really needed at that depth. The standard the density rule comes
+from makes the cell grow with depth.
+
+https://www.clegar.it/en/insights/multibeam-sounding-density/
+
+#hydrography #multibeam #offshore #offshorewind #survey

@@ -164,6 +164,24 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.clegar.it/insights/densita-dei-sounding-multibeam/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/multibeam-sounding-density/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.clegar.it/en/insights/multibeam-sounding-density/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/multibeam-sounding-density/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.clegar.it/insights/valore-caratteristico-di-uno-strato/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/valore-caratteristico-di-uno-strato/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/characteristic-value-of-a-soil-layer/"/>

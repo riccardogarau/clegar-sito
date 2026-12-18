@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Densità multibeam e dimensione della cella | Insights</title>
+<meta name="description" content="Perché un requisito di 5 sounding per cella su una griglia di 1 m è, di fatto, una velocità massima che si stringe con la profondità, quali leve ha il contractor e quanto costano, e che cosa scrivere nella specifica di un rilievo multibeam.">
+<link rel="canonical" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/">
+<link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/">
+<link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/multibeam-sounding-density/">
+<link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CLEGAR">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Densità multibeam e dimensione della cella | Insights">
+<meta property="og:description" content="Perché un requisito di 5 sounding per cella su una griglia di 1 m è, di fatto, una velocità massima che si stringe con la profondità, quali leve ha il contractor e quanto costano, e che cosa scrivere nella specifica di un rilievo multibeam.">
+<meta property="og:url" content="https://www.clegar.it/insights/densita-dei-sounding-multibeam/">
+<meta property="og:image" content="https://www.clegar.it/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Densità multibeam e dimensione della cella | Insights">
+<meta name="twitter:description" content="Perché un requisito di 5 sounding per cella su una griglia di 1 m è, di fatto, una velocità massima che si stringe con la profondità, quali leve ha il contractor e quanto costano, e che cosa scrivere nella specifica di un rilievo multibeam.">
+<meta name="twitter:image" content="https://www.clegar.it/assets/og.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B2545">
+<!-- Google Search Console: sostituire con il proprio codice di verifica -->
+<!-- <meta name="google-site-verification" content="INCOLLA_QUI_IL_CODICE"> -->
+<link rel="icon" href="../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cinque sounding per cella: la profondità a cui una griglia da 1 m smette di reggere","description":"Perché un requisito di 5 sounding per cella su una griglia di 1 m è, di fatto, una velocità massima che si stringe con la profondità, quali leve ha il contractor e quanto costano, e che cosa scrivere nella specifica di un rilievo multibeam.","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"it","author":{"@type":"Organization","name":"CLEGAR","url":"https://www.clegar.it/"},"publisher":{"@id":"https://www.clegar.it/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.clegar.it/insights/densita-dei-sounding-multibeam/"},"image":"https://www.clegar.it/assets/og.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.clegar.it/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.clegar.it/insights/"},{"@type":"ListItem","position":3,"name":"Cinque sounding per cella: la profondità a cui una griglia da 1 m smette di reggere","item":"https://www.clegar.it/insights/densita-dei-sounding-multibeam/"}]}</script>
+
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <a class="brand" aria-label="CLEGAR" href="../../">
+      <img src="../../assets/logo.png" alt="CLEGAR — Marine Geoscience &amp; Offshore Advisory">
+    </a>
+    <div class="masthead-meta">
+      <a class="hide-sm" href="mailto:info@clegar.it">info@clegar.it</a>
+      <div class="langsw" role="group" aria-label="Language / Lingua">
+        <a href="../../insights/" aria-current="true">IT</a><a href="../../en/insights/" hreflang="en">EN</a></div>
+      <a class="btn-contact" href="../../contatti/">
+        <span class="it">Parliamone</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="tabbar" aria-label="Navigazione principale">
+  <div class="tabbar-inner">
+    <a class="tab" href="../../">Home</a>
+    <a class="tab" href="../../geoscienze-marine/">Marine Geoscience</a>
+    <a class="tab" href="../../project-management/">Project Management</a>
+    <a class="tab" href="../../technical-advisory/">Technical Advisory</a>
+    <a class="tab" href="../../owners-engineering/">Owner's Engineering</a>
+    <a class="tab" href="../../operational-excellence/">Operational Excellence</a>
+    <a class="tab" href="../../insights/" aria-current="page">Insights</a>
+    <a class="tab" href="../../contatti/">Contatti</a>
+  </div>
+</nav>
+<main id="main">
+<section class="page">
+  <div class="svc-hero"><div class="wrap">
+<div class="art-meta"><time datetime="2026-12-18">18 dicembre 2026</time><a href="../../geoscienze-marine/">Marine Geoscience</a></div><h1>Cinque sounding per cella: la profondità a cui una griglia da 1 m smette di reggere</h1>
+  </div></div>
+  <div class="band band-white band-pad"><div class="wrap">
+    <div class="article">
+<p class="lede">La specifica di un rilievo per il tracciato di un cavo chiede un modello del fondale a celle di 1 m, con almeno 5 sounding multibeam nel 95% delle celle. Il tracciato scende da 20 a 100 m di profondità, e il requisito viene da un progetto sottocosta, dove era ragionevole. Il contractor offre un multibeam e una velocità di 4,5 nodi, e nessuno dei due documenti mette in relazione le due cose. Oltre i 57 m, a quella velocità, il requisito non si può rispettare.</p>
+
+<p>Un requisito di densità sembra una richiesta sulla qualità del dato. È invece un limite alla velocità della nave, e un limite che si stringe con la profondità. Questo articolo mostra da dove viene, quanto pesa nell'esempio, quali leve ha il contractor e quanto costano, e che cosa scrivere nella specifica.</p>
+
+<h2>La densità cala con il quadrato della profondità</h2>
+
+<p>A ogni impulso un multibeam misura una fila di sounding di traverso alla rotta. Quanti ne cadono su un metro quadrato di fondale dipende da due distanze: fra due sounding della stessa fila, e fra due file successive.</p>
+
+<p>La prima è la larghezza della fascia divisa per il numero di sounding. Con un'apertura di 60 gradi per lato la fascia è larga 2 × tan 60° × D, cioè 3,46 volte la profondità D: a parità di sounding per impulso, la distanza fra l'uno e l'altro cresce in proporzione alla profondità.</p>
+
+<p>La seconda è la velocità della nave moltiplicata per l'intervallo fra due impulsi. Prima di emettere il successivo, il sistema deve ricevere l'eco del fascio più esterno, che a 60 gradi dalla verticale percorre una distanza obliqua doppia della profondità, all'andata e al ritorno. Con il suono a 1.500 m/s l'intervallo minimo è 4 × D / 1.500 secondi, e anche questa distanza cresce in proporzione alla profondità.</p>
+
+<p>I sounding per metro quadrato sono l'inverso del prodotto delle due distanze, e quindi calano con il quadrato della profondità: a 100 m sono un venticinquesimo di quelli a 20 m. Una cella di dimensione fissa ne riceve sempre meno man mano che il fondale scende, e da una certa profondità in poi non ne riceve abbastanza.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da un progetto reale. Tracciato di 60 km, con la profondità che cresce in modo regolare da 20 m all'approdo a 100 m all'arrivo. Specifica: griglia a celle di 1 m su tutto il corridoio, almeno 5 sounding nel 95% delle celle. Offerta: multibeam con 512 sounding per impulso a passo costante sul fondale, apertura di 60 gradi per lato, un impulso per ciclo, 4,5 nodi, fasce di linee adiacenti sovrapposte per il 20% della larghezza. La frequenza degli impulsi è la massima consentita dal tempo di andata e ritorno del suono: un sistema reale non fa di meglio, quindi i numeri che seguono sono favorevoli al contractor.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Profondità (m)</th><th class="num">Impulsi al secondo</th><th class="num">Distanza fra le file (m)</th><th class="num">Distanza fra i sounding (m)</th><th class="num">Sounding per m²</th><th class="num">Celle sotto 5 sounding</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">20</td><td class="num">18,75</td><td class="num">0,12</td><td class="num">0,14</td><td class="num">59,7</td><td class="num">0%</td></tr>
+<tr><td class="num">40</td><td class="num">9,38</td><td class="num">0,25</td><td class="num">0,27</td><td class="num">14,9</td><td class="num">0%</td></tr>
+<tr><td class="num">50</td><td class="num">7,50</td><td class="num">0,31</td><td class="num">0,34</td><td class="num">9,6</td><td class="num">0%</td></tr>
+<tr><td class="num">60</td><td class="num">6,25</td><td class="num">0,37</td><td class="num">0,41</td><td class="num">6,6</td><td class="num">12%</td></tr>
+<tr><td class="num">70</td><td class="num">5,36</td><td class="num">0,43</td><td class="num">0,47</td><td class="num">4,9</td><td class="num">46%</td></tr>
+<tr><td class="num">80</td><td class="num">4,69</td><td class="num">0,49</td><td class="num">0,54</td><td class="num">3,7</td><td class="num">74%</td></tr>
+<tr><td class="num">100</td><td class="num">3,75</td><td class="num">0,62</td><td class="num">0,68</td><td class="num">2,4</td><td class="num">87%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Fino a 50 m ogni cella ha almeno 6 sounding. Le celle sotto 5 sounding superano il 5% a 57 m di profondità, che sul tracciato dell'esempio si raggiungono al km 27,8. Da lì all'arrivo la griglia consegnata non può rispettare la specifica, qualunque cosa faccia chi elabora il dato.</p>
+
+<div class="pull"><strong>54%</strong><span>del tracciato in cui la griglia da 1 m, alla velocità dell'offerta, non arriva a 5 sounding nel 95% delle celle</span></div>
+
+<h2>La media non è il minimo</h2>
+
+<p>A 60 m i sounding sono in media 6,6 per metro quadrato, più dei 5 richiesti, eppure il 12% delle celle non ci arriva. Il motivo è che i sounding cadono su un reticolo. Lungo la rotta le file distano 0,37 m, e un metro ne contiene 3 nel 70% delle celle e 2 nel 30%. Di traverso i sounding distano 0,41 m, e un metro ne contiene 3 nel 46% delle celle e 2 nel 54%. Dove capitano insieme due file e due sounding per fila, la cella ne ha 4: succede nel 30% × 54%, cioè nel 16% delle celle viste da una linea sola.</p>
+
+<p>Con il 20% di sovrapposizione, un quarto del fondale è visto da due linee e riceve i sounding di entrambe: lì nessuna cella resta sotto 5. Pesata su tutto il fondale, la quota scende dal 16% al 12%, e resta più del doppio del 5% ammesso.</p>
+
+<p>Il reticolo regolare, poi, è il caso migliore. In mare il beccheggio e l'imbardata spostano le file l'una rispetto all'altra, e una distribuzione dispersa lascia più celle povere: se i sounding cadessero del tutto a caso, con la stessa media di 6,6, quelle sotto 5 sarebbero il 21% nella parte vista da una linea sola. Il requisito si confronta con il minimo, e il minimo dipende dalla geometria, non dalla media.</p>
+
+<h2>Le leve del contractor</h2>
+
+<p>Per rientrare nel requisito a 100 m, la profondità peggiore del tracciato, il contractor ha quattro leve: più impulsi per ciclo, meno velocità, una fascia più stretta, una cella più grande. La tabella le confronta con l'offerta; il tempo è quello di acquisizione nel tratto profondo, a parità di corridoio, con l'offerta pari a 1.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Configurazione a 100 m</th><th class="num">Cella (m)</th><th class="num">Celle sotto 5 sounding</th><th class="num">Tempo di acquisizione</th></tr>
+</thead>
+<tbody>
+<tr><td>Offerta: un impulso per ciclo, 60° per lato, 4,5 nodi</td><td class="num">1</td><td class="num">87%</td><td class="num">1,00</td></tr>
+<tr><td>Due impulsi per ciclo, 60° per lato, 4,5 nodi</td><td class="num">1</td><td class="num">39%</td><td class="num">1,00</td></tr>
+<tr><td>Due impulsi per ciclo, 60° per lato, 2,9 nodi</td><td class="num">1</td><td class="num">0%</td><td class="num">1,55</td></tr>
+<tr><td>Un impulso per ciclo, 60° per lato, 1,45 nodi</td><td class="num">1</td><td class="num">0%</td><td class="num">3,10</td></tr>
+<tr><td>Due impulsi per ciclo, 45° per lato, 4,5 nodi</td><td class="num">1</td><td class="num">0%</td><td class="num">1,73</td></tr>
+<tr><td>Un impulso per ciclo, 60° per lato, 4,5 nodi</td><td class="num">2</td><td class="num">0%</td><td class="num">1,00</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>I sistemi che emettono due fasce per ciclo, una subito dopo l'altra, dimezzano la distanza fra le file. A 4,5 nodi reggono fino a 77 m, non oltre: a 100 m lasciano sotto 5 sounding il 39% delle celle. Per rispettare il requisito anche lì bisogna scendere a 2,9 nodi, con il 55% di tempo in più nel tratto profondo, e 2,9 nodi sono il limite del calcolo, senza margine per il moto della nave. Con un impulso solo per ciclo la velocità scende a 1,45 nodi e il tempo triplica. Stringere la fascia a 45 gradi per lato avvicina i sounding e accorcia l'intervallo fra gli impulsi, ma una fascia larga 200 m invece di 346 richiede il 73% di linee in più.</p>
+
+<p>L'ultima riga lascia la nave com'è e cambia la cella. Con celle di 2 m l'offerta rispetta il requisito su tutto il tracciato, e a 100 m ogni cella riceve almeno 6 sounding. È la leva che non costa niente, e la domanda diventa un'altra: a 100 m di profondità, la cella di 1 m serviva?</p>
+
+<h2>Una cella più piccola dell'impronta</h2>
+
+<p>Ogni fascio di un multibeam ha una larghezza angolare, e ogni sounding rappresenta il fondale dentro la sua impronta. Con un fascio di 1 grado, a 100 m di profondità l'impronta è larga 1,75 m alla verticale e, lungo la rotta, 3,49 m a 60 gradi dalla verticale. Una cella di 1 m con cinque sounding non descrive il fondale al metro, se ciascun sounding riassume un tratto lungo quasi il doppio della cella o più. L'articolo sulla spaziatura delle linee faceva lo stesso conto per un masso sotto la rotta; qui la conseguenza è sulla griglia: la densità dice quanti sounding cadono in una cella, non quanto è piccolo ciò che la griglia può mostrare.</p>
+
+<p>L'obiezione ovvia è che di traverso alla rotta i fasci esterni non sono limitati dall'impronta geometrica, perché il sistema ricava la posizione del sounding dalla fase del segnale. È vero, e per questo il conto qui sopra usa l'impronta lungo la rotta, dove la fase non aiuta.</p>
+
+<h2>Che cosa fa lo standard da cui il requisito viene</h2>
+
+<p>La regola dei 5 sounding nel 95% delle celle è quella delle specifiche idrografiche della NOAA, le <em>Hydrographic Survey Specifications and Deliverables</em>. Nello stesso documento, però, la cella non è fissa: è la metà della dimensione minima dell'oggetto che il rilievo deve rilevare. Per la categoria di uso generale l'oggetto è un cubo di 2 m fino a 40 m di profondità e, oltre, un oggetto alto il 10% della profondità. Ne viene una cella che raddoppia per fasce: 1 m fino a 40 m, 2 m fino a 80, 4 m fino a 160. Celle di 0,5 m e di 0,25 m sono riservate alle categorie in cui l'oggetto è un cubo di 1 m o di 0,5 m, che secondo lo stesso documento si usano per lo più fra 0 e 20 m.</p>
+
+<p>Con le celle della NOAA, l'offerta dell'esempio rispetta la densità su tutto il tracciato senza toccare né la nave né la velocità. La specifica dell'esempio ha preso la regola sulla densità e lasciato la tabella delle celle: separate, le due metà chiedono una cosa che la geometria del multibeam non consente.</p>
+
+<h2>Che cosa chiedere nella specifica</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>La cella legata all'oggetto da rilevare, per fascia di profondità.</strong><span class="t"> Prima l'oggetto, poi la cella come sua frazione, con le profondità a cui cambia. Una cella unica su un tracciato che scende da 20 a 100 m è troppo fine in fondo o troppo larga in testa.</span></span></li>
+  <li><span class="k">02</span><span><strong>La densità come minimo per cella, con la percentuale di celle.</strong><span class="t"> Non come media per metro quadrato: nell'esempio una media di 6,6 lascia il 12% delle celle sotto 5.</span></span></li>
+  <li><span class="k">03</span><span><strong>Il calcolo della densità nell'offerta, per fascia di profondità.</strong><span class="t"> Apertura, sounding e impulsi per ciclo, frequenza reale degli impulsi, velocità, sovrapposizione, e la densità minima che ne risulta. Se per rispettarla serve rallentare, la velocità ridotta entra nel programma e nel prezzo in gara, non in campagna.</span></span></li>
+  <li><span class="k">04</span><span><strong>La velocità massima fra i parametri controllati.</strong><span class="t"> Una per fascia di profondità, confrontata con il registro delle linee. Una linea corsa più veloce del valore dichiarato si verifica sulla densità prima di accettarla.</span></span></li>
+  <li><span class="k">05</span><span><strong>La griglia della densità fra i deliverable, e prodotta ogni giorno.</strong><span class="t"> Il numero di sounding per cella accanto alla batimetria, con le celle sotto la soglia evidenziate. Guardata in campagna, mostra il problema mentre la nave è ancora sul tracciato.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Una cella e una densità, scritte insieme, fissano una velocità massima per ogni profondità. Se la specifica non la ricava, la ricava il contractor in campagna, oppure nessuno, e la si scopre nel modello consegnato. Nell'esempio la domanda giusta non era quanti sounding mettere in una cella di 1 m a 100 m di profondità, ma se a 100 m servisse una cella di 1 m.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>NOAA Office of Coast Survey, <em>Hydrographic Survey Specifications and Deliverables</em>, versione 2026.0.02: paragrafo 6.4 e tabelle 6.4.0–6.4.2, dimensione minima degli oggetti da rilevare e risoluzione della griglia per fascia di profondità; paragrafo 6.9, almeno 5 sounding nel 95% delle celle.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR fornisce QC indipendente e technical assurance su dataset geofisici per sviluppatori, contractor e asset owner dell'offshore. Se state redigendo la specifica di un rilievo multibeam, o confrontando le offerte dei contractor, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+</div>
+    <div class="artnext"><h2>Linea di servizio</h2><ul><li><a href="../../geoscienze-marine/">Marine Geoscience</a></li></ul><h2>Altri articoli su questo tema</h2><ul><li><a href="../../insights/riduzione-di-marea-mareografo-lontano/">La marea del porto: l'errore di un mareografo a 25 km dal rilievo</a></li><li><a href="../../insights/profilo-velocita-del-suono-scaduto/">Un profilo di velocità del suono scaduto: come si riconosce dai dati, non dall’orologio</a></li><li><a href="../../insights/spaziatura-delle-linee/">La spaziatura delle linee: la striscia in cui un masso non si vede, con la copertura al 100%</a></li><li><a href="../../insights/etrs89-e-wgs84-il-problema-del-datum/">Il problema del datum: ETRS89 e WGS84 non sono la stessa coordinata</a></li><li><a href="../../insights/crossline-check-come-mappa/">Leggere un crossline check come una mappa, non come una percentuale</a></li></ul></div><div class="share"><span class="share-label">Condividi</span><a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.clegar.it%2Finsights%2Fdensita-dei-sounding-multibeam%2F" target="_blank" rel="noopener">LinkedIn</a><a class="share-btn" href="mailto:?subject=Cinque%20sounding%20per%20cella%3A%20la%20profondit%C3%A0%20a%20cui%20una%20griglia%20da%201%20m%20smette%20di%20reggere&amp;body=Cinque%20sounding%20per%20cella%3A%20la%20profondit%C3%A0%20a%20cui%20una%20griglia%20da%201%20m%20smette%20di%20reggere%0Ahttps%3A%2F%2Fwww.clegar.it%2Finsights%2Fdensita-dei-sounding-multibeam%2F">Email</a><button class="share-btn" type="button" data-share-url="https://www.clegar.it/insights/densita-dei-sounding-multibeam/" data-share-title="Cinque sounding per cella: la profondità a cui una griglia da 1 m smette di reggere">Copia link</button></div>
+    <a class="art-back" href="../../insights/">&larr; Tutti gli articoli</a>
+  </div></div>
+</section>
+</main>
+<footer class="foot">
+  <img class="foot-mark" src="../../assets/mark.png" alt="">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <img class="foot-word" src="../../assets/logo-white.png" alt="CLEGAR">
+        <p class="it">Consulenza indipendente in geoscienze marine, gestione progetti e assurance tecnica per l'offshore.</p>
+        
+      </div>
+      <div>
+        <h5 class="it">Servizi</h5>
+        <nav class="foot-nav">
+          <a href="../../geoscienze-marine/">Marine Geoscience</a>
+          <a href="../../project-management/">Project Management</a>
+          <a href="../../technical-advisory/">Technical Advisory &amp; Assurance</a>
+          <a href="../../owners-engineering/">Owner's Engineering</a>
+          <a href="../../operational-excellence/">Operational Excellence</a>
+        </nav>
+      </div>
+      <div>
+        <h5 class="it">Contatti</h5>
+        <p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+        <p><a href="https://www.linkedin.com/company/clegar" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr">2026</span> CLEGAR S.r.l. – P.IVA/VAT 07422540828</span>
+      <span><a class="it" href="../../privacy/">Privacy e cookie</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
