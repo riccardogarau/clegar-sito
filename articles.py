@@ -263,6 +263,235 @@ ARTICLES = [
         },
     },
     {
+        'id': 'legame-di-risorsa',
+        'topic': 'pm',
+        'date': '2026-12-21',
+        'slug': {'it': 'due-acquisizioni-una-nave',
+                 'en': 'two-surveys-one-vessel'},
+        'title': {
+            'it': 'Due acquisizioni, una nave: il float che un programma livellato non vede',
+            'en': 'Two surveys, one vessel: the float a levelled schedule does not see',
+        },
+        'meta_title': {
+            'it': 'Risorse condivise, livellamento e float | Insights',
+            'en': 'Shared resources, levelling and float | Insights',
+        },
+        'desc': {
+            'it': ("Perché in un programma livellato l'attività che condivide la nave con un'altra può mostrare "
+                   "12 giorni di float e averne 2, come se ne accorge il committente e che cosa chiedere nel "
+                   "programma del contractor."),
+            'en': ("Why in a levelled schedule an activity that shares its vessel with another can show 12 days "
+                   "of float and have 2, how the client can tell, and what to ask for in the contractor's "
+                   "schedule."),
+        },
+        'abstract': {
+            'it': ("Una nave geofisica, due acquisizioni in sequenza, una milestone al giorno 60. Il programma "
+                   "livellato ha le date giuste e chiude al giorno 58, ma mostra l'acquisizione nell'area con 12 "
+                   "giorni di float: ne ha 2. Con 5 giorni di meteo avverso il programma non segnala niente, e "
+                   "la milestone slitta di 3."),
+            'en': ('One geophysical vessel, two surveys in sequence, a milestone on day 60. The levelled schedule '
+                   'has the right dates and finishes on day 58, but shows the array survey with 12 days of float: '
+                   'it has 2. With 5 days of adverse weather the schedule flags nothing, and the milestone slips '
+                   'by 3.'),
+        },
+        'body': {
+            'it': """
+<p class="lede">Il programma di una campagna di site investigation per un parco eolico prevede due acquisizioni geofisiche con la stessa nave – l'area delle turbine e il tracciato del cavo di export – e porta la milestone di consegna al giorno 58, due giorni prima della data contrattuale. Le date sono giuste. Il float no: l'acquisizione nell'area compare con 12 giorni di float, e ne ha 2.</p>
+
+<p>Questo articolo mostra da dove viene la differenza, quanto pesa quando il meteo allunga proprio quell'attività, che cosa rispondere alle obiezioni del contractor e che cosa chiedere nel programma che consegna.</p>
+
+<h2>Il float si calcola sui legami, non sulle risorse</h2>
+
+<p>Il float di un'attività è quanto può slittare senza spostare la milestone. Il software lo ricava dai legami fra le attività: calcola le date più anticipate possibili andando avanti dall'inizio, quelle più tardive possibili andando indietro dalla milestone, e prende la differenza. Una nave assegnata a due attività non è un legame. La guida della GAO statunitense sulla valutazione dei programmi lo dice in modo esplicito: il metodo del critical path assume risorse illimitate, anche quando al programma sono state assegnate le risorse.</p>
+
+<p>Il livellamento delle risorse corregge le date: sposta in avanti una delle due attività finché la nave non è libera. Non aggiunge però un legame, e il float continua a essere calcolato come se le due attività fossero indipendenti. La stessa guida elenca le risorse livellate fra le cause di valori di total float fuorvianti, che portano a sbagliare quale sequenza di attività decide la data di fine. L'esempio che segue mostra in quale punto.</p>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da un progetto reale. Una nave geofisica, due acquisizioni: l'area delle turbine in 18 giorni, il tracciato del cavo di export in 14, con un giorno di transito fra l'una e l'altra. Dall'acquisizione nell'area dipendono un processing preliminare di 8 giorni, su cui si posizionano i punti della campagna geotecnica, e la campagna geotecnica stessa, 22 giorni con un'altra nave e un altro contractor. Dall'acquisizione sul tracciato dipendono il report del tracciato, 10 giorni, e l'ingegneria del tracciato, 15. Servono entrambi i rami per la milestone – i dati per il ground model – fissata in contratto al giorno 60.</p>
+
+<p>Senza contare la nave, i due rami partono insieme al giorno 0 e durano 48 e 39 giorni: la milestone cadrebbe al giorno 48. Con una nave sola, le due acquisizioni si fanno una dopo l'altra. Se si comincia dall'area, il tracciato si acquisisce dal giorno 19 al 33 e il suo ramo si chiude al giorno 58. Se si comincia dal tracciato, l'area si acquisisce dal giorno 15 al 33 e il suo ramo si chiude al giorno 63, tre giorni dopo la data contrattuale. L'ordine non è indifferente: vale cinque giorni.</p>
+
+<p>Il programma del contractor è livellato e ha scelto l'ordine giusto: prima l'area, milestone al giorno 58. La tabella confronta il float di ogni attività in tre versioni dello stesso programma: senza tener conto della nave, livellato, e con la sequenza della nave scritta come legame, cioè l'acquisizione sul tracciato che comincia un giorno dopo la fine di quella nell'area.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Attività</th><th class="num">Durata (giorni)</th><th class="num">Float senza la nave</th><th class="num">Float nel programma livellato</th><th class="num">Float con il legame di risorsa</th></tr>
+</thead>
+<tbody>
+<tr><td>Acquisizione nell'area</td><td class="num">18</td><td class="num">12</td><td class="num">12</td><td class="num">2</td></tr>
+<tr><td>Processing preliminare dell'area</td><td class="num">8</td><td class="num">12</td><td class="num">12</td><td class="num">12</td></tr>
+<tr><td>Campagna geotecnica</td><td class="num">22</td><td class="num">12</td><td class="num">12</td><td class="num">12</td></tr>
+<tr><td>Acquisizione sul tracciato</td><td class="num">14</td><td class="num">21</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>Report del tracciato</td><td class="num">10</td><td class="num">21</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>Ingegneria del tracciato</td><td class="num">15</td><td class="num">21</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td><strong>Milestone prevista (giorno)</strong></td><td class="num"></td><td class="num"><strong>48</strong></td><td class="num"><strong>58</strong></td><td class="num"><strong>58</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Il livellamento corregge la data della milestone e il float del ramo del tracciato, che ora parte al giorno 19. Non corregge il float dell'acquisizione nell'area, che resta a 12 giorni, perché nel programma nessun legame la collega all'attività che la segue sulla nave. Eppure è lei a decidere quando comincia l'acquisizione sul tracciato, e quindi quando si chiude il ramo che vincola la milestone. Il critical path vero è acquisizione nell'area, transito, acquisizione sul tracciato, report e ingegneria: 58 giorni. Nel programma livellato quel path comincia al giorno 19, senza un predecessore che spieghi perché non comincia prima.</p>
+
+<div class="pull"><strong>2 giorni</strong><span>il float reale dell'acquisizione nell'area, che il programma livellato mostra con 12</span></div>
+
+<h2>Quando il meteo allunga l'attività sbagliata</h2>
+
+<p>L'acquisizione nell'area si fa in mare, e diciotto giorni di acquisizione in una stagione marginale si allungano facilmente di qualche giorno. La tabella confronta il ritardo della milestone che si legge nel float del programma livellato con quello che si ottiene propagando lo slittamento lungo la nave.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Slittamento dell'acquisizione nell'area (giorni)</th><th class="num">Ritardo della milestone secondo il programma</th><th class="num">Ritardo reale della milestone</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">2</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td class="num">5</td><td class="num">0</td><td class="num">3</td></tr>
+<tr><td class="num">8</td><td class="num">0</td><td class="num">6</td></tr>
+<tr><td class="num">12</td><td class="num">0</td><td class="num">10</td></tr>
+<tr><td class="num">15</td><td class="num">3</td><td class="num">13</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Con cinque giorni di weather standby, il 28% della durata prevista, il programma non segnala niente: l'attività ha ancora 7 giorni di float, e chi ordina le attività per float la trova fra le meno critiche. La milestone, invece, slitta di tre giorni. Il ritardo diventa visibile quando l'acquisizione sul tracciato non può partire alla data prevista, oppure al primo nuovo livellamento: a cose fatte, non quando c'era ancora il tempo di decidere qualcosa.</p>
+
+<p>È lo stesso effetto descritto nell'articolo sul critical path che si sposta: le protezioni del progetto vanno sul path che il programma mostra. Là il path mostrato era sbagliato per un'assunzione sul meteo; qui è giusto, ma gli manca il primo tratto, ed è il tratto più esposto al meteo.</p>
+
+<h2>Le obiezioni del contractor</h2>
+
+<p>La prima: il planner sa benissimo che la nave è una, e l'ordine delle acquisizioni è scritto nel piano di campagna. È vero, e il problema non sta lì. Il numero che arriva nel rapporto mensile, nel registro dei rischi e nell'analisi di un ritardo è il float calcolato dal software, e il software quella conoscenza non ce l'ha.</p>
+
+<p>La seconda: un legame di risorsa irrigidisce il programma, e se le condizioni cambiano può servire invertire l'ordine. Anche questo è vero, ed è il motivo per cui la guida GAO tratta questi legami come preferential logic – una sequenza scelta da chi pianifica, non imposta dal lavoro – e li sottopone al controllo delle modifiche del programma. Un legame che si cambia con una decisione registrata è meglio di un ordine che il software rifà a ogni livellamento con le proprie regole di priorità. E nell'esempio invertire l'ordine costa cinque giorni: è una decisione da prendere sapendolo.</p>
+
+<p>La terza: se il margine si consuma, si chiama una seconda nave. Con una seconda nave sul tracciato, disponibile da subito, i due rami tornano indipendenti, e il float del programma senza la nave torna a essere vero. Ma per decidere se e quando chiamarla serve sapere che il margine è di due giorni, non di dodici.</p>
+
+<h2>Che cosa chiedere nel programma</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Le risorse condivise dichiarate.</strong><span class="t"> Nave, spread, attrezzature, squadra di processing: quali attività usano la stessa risorsa, e in quale ordine.</span></span></li>
+  <li><span class="k">02</span><span><strong>La sequenza di ogni risorsa condivisa scritta come legame, e contrassegnata.</strong><span class="t"> Dalla fine di un'attività all'inizio della successiva sulla stessa risorsa, con il transito come ritardo del legame, e marcata come legame di risorsa per distinguerla dai legami imposti dal lavoro.</span></span></li>
+  <li><span class="k">03</span><span><strong>Nessun inizio spostato in avanti senza un legame che lo spieghi.</strong><span class="t"> Un'attività che parte più tardi di quanto consentano i suoi predecessori è il segno di un livellamento: lì c'è un float da ricalcolare.</span></span></li>
+  <li><span class="k">04</span><span><strong>L'ordine alternativo e il suo costo.</strong><span class="t"> Quando due attività possono scambiarsi sulla stessa risorsa, l'offerta dice quanto vale l'ordine scelto rispetto all'altro. Nell'esempio, cinque giorni.</span></span></li>
+  <li><span class="k">05</span><span><strong>Il path che vincola la milestone, legami di risorsa compresi, in ogni aggiornamento.</strong><span class="t"> Con il float di ogni attività calcolato su quel path. È lì che vanno le mitigazioni.</span></span></li>
+</ul>
+
+<h2>Il punto di fondo</h2>
+
+<p>Un programma livellato può avere tutte le date giuste e il float sbagliato. Il float si calcola dai legami, e una nave condivisa che non è scritta come legame resta fuori dal calcolo. Nell'esempio l'attività che decideva l'inizio del ramo critico compariva con 12 giorni di float invece di 2. La domanda da fare a un programma non è soltanto se rispetta la data, ma quale attività, se slitta, la sposta.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>U.S. Government Accountability Office, GAO-16-89G, <em>Schedule Assessment Guide: Best Practices for Project Schedules</em>, dicembre 2015: Best Practice 3, paragrafo "Resource Leveling" e nota sulla preferential logic; Best Practice 6, paragrafi "The Critical Path and the Longest Path" e "Resource Leveling and Critical Resources".</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR fornisce project management e technical assurance per campagne offshore. Se state rivedendo il programma che un contractor vi ha consegnato, o preparando i requisiti di pianificazione di una gara, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The schedule for a site investigation campaign for a wind farm has two geophysical surveys on the same vessel – the turbine array and the export cable route – and brings the delivery milestone in on day 58, two days ahead of the contractual date. The dates are right. The float is not: the array survey is shown with 12 days of float, and it has 2.</p>
+
+<p>This article shows where the difference comes from, how much it weighs when weather lengthens exactly that activity, how to answer the contractor's objections, and what to ask for in the schedule the contractor delivers.</p>
+
+<h2>Float is computed from links, not from resources</h2>
+
+<p>An activity's float is how far it can slip without moving the milestone. The software derives it from the links between activities: it computes the earliest dates working forward from the start, the latest dates working back from the milestone, and takes the difference. A vessel assigned to two activities is not a link. The US GAO's guide to assessing schedules says so explicitly: the critical path method assumes unlimited resources, even when the schedule has been resource loaded.</p>
+
+<p>Resource levelling corrects the dates: it pushes one of the two activities forward until the vessel is free. It does not add a link, however, and float goes on being computed as if the two activities were independent. The same guide lists levelled resources among the causes of misleading total float values, which lead to the wrong sequence of activities being taken as the one that drives the finish date. The example below shows where.</p>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real project. One geophysical vessel, two surveys: the turbine array in 18 days, the export cable route in 14, with one day of transit between them. The array survey feeds a preliminary processing of 8 days, on which the geotechnical locations are positioned, and then the geotechnical campaign itself, 22 days with another vessel and another contractor. The route survey feeds the route report, 10 days, and route engineering, 15. Both branches are needed for the milestone – the data for the ground model – set in the contract for day 60.</p>
+
+<p>Leaving the vessel out, the two branches start together on day 0 and last 48 and 39 days: the milestone would fall on day 48. With a single vessel, the two surveys are run one after the other. Starting with the array, the route is surveyed from day 19 to day 33 and its branch closes on day 58. Starting with the route, the array is surveyed from day 15 to day 33 and its branch closes on day 63, three days after the contractual date. The order is not indifferent: it is worth five days.</p>
+
+<p>The contractor's schedule is levelled and has chosen the right order: the array first, milestone on day 58. The table compares the float of each activity in three versions of the same schedule: without the vessel, levelled, and with the vessel's sequence written as a link, that is the route survey starting one day after the array survey ends.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Activity</th><th class="num">Duration (days)</th><th class="num">Float without the vessel</th><th class="num">Float in the levelled schedule</th><th class="num">Float with the resource link</th></tr>
+</thead>
+<tbody>
+<tr><td>Array survey</td><td class="num">18</td><td class="num">12</td><td class="num">12</td><td class="num">2</td></tr>
+<tr><td>Preliminary array processing</td><td class="num">8</td><td class="num">12</td><td class="num">12</td><td class="num">12</td></tr>
+<tr><td>Geotechnical campaign</td><td class="num">22</td><td class="num">12</td><td class="num">12</td><td class="num">12</td></tr>
+<tr><td>Route survey</td><td class="num">14</td><td class="num">21</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>Route report</td><td class="num">10</td><td class="num">21</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>Route engineering</td><td class="num">15</td><td class="num">21</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td><strong>Forecast milestone (day)</strong></td><td class="num"></td><td class="num"><strong>48</strong></td><td class="num"><strong>58</strong></td><td class="num"><strong>58</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Levelling corrects the milestone date and the float of the route branch, which now starts on day 19. It does not correct the float of the array survey, which stays at 12 days, because no link in the schedule ties it to the activity that follows it on the vessel. Yet it is the array survey that decides when the route survey starts, and so when the branch that drives the milestone closes. The true critical path is array survey, transit, route survey, report and engineering: 58 days. In the levelled schedule that path starts on day 19, with no predecessor to explain why it does not start earlier.</p>
+
+<div class="pull"><strong>2 days</strong><span>the real float of the array survey, which the levelled schedule shows with 12</span></div>
+
+<h2>When weather lengthens the wrong activity</h2>
+
+<p>The array survey is done at sea, and eighteen days of acquisition in a marginal season easily stretch by a few days. The table compares the milestone delay read from the float in the levelled schedule with the delay obtained by carrying the slip along the vessel.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Slip of the array survey (days)</th><th class="num">Milestone delay according to the schedule</th><th class="num">Actual milestone delay</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">2</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td class="num">5</td><td class="num">0</td><td class="num">3</td></tr>
+<tr><td class="num">8</td><td class="num">0</td><td class="num">6</td></tr>
+<tr><td class="num">12</td><td class="num">0</td><td class="num">10</td></tr>
+<tr><td class="num">15</td><td class="num">3</td><td class="num">13</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>With five days of weather standby, 28% of the planned duration, the schedule flags nothing: the activity still has 7 days of float, and anyone ranking activities by float finds it among the least critical. The milestone, meanwhile, slips by three days. The delay becomes visible when the route survey cannot start on its planned date, or at the next re-levelling: after the fact, not while there was still time to decide something.</p>
+
+<p>It is the same effect described in the article on the critical path that moves: the project's protections go on the path the schedule shows. There the path shown was wrong because of an assumption about weather; here it is right, but its first stretch is missing, and that is the stretch most exposed to weather.</p>
+
+<h2>The contractor's objections</h2>
+
+<p>The first: the planner knows perfectly well there is one vessel, and the order of the surveys is written in the campaign plan. True, and that is not where the problem lies. The number that reaches the monthly report, the risk register and the analysis of a delay is the float computed by the software, and the software does not have that knowledge.</p>
+
+<p>The second: a resource link makes the schedule rigid, and if conditions change it may be necessary to reverse the order. That is also true, and it is why the GAO guide treats such links as preferential logic – a sequence chosen by the planner, not imposed by the work – and subjects them to schedule change control. A link changed by a recorded decision is better than an order the software redoes at every levelling run with its own priority rules. And in the example reversing the order costs five days: it is a decision to take knowing that.</p>
+
+<p>The third: if the margin is used up, a second vessel is called in. With a second vessel on the route, available from the start, the two branches become independent again, and the float of the schedule without the vessel becomes true again. But deciding whether and when to call it in requires knowing that the margin is two days, not twelve.</p>
+
+<h2>What to ask for in the schedule</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Shared resources declared.</strong><span class="t"> Vessel, spread, equipment, processing team: which activities use the same resource, and in what order.</span></span></li>
+  <li><span class="k">02</span><span><strong>The sequence on every shared resource written as a link, and flagged.</strong><span class="t"> From the finish of one activity to the start of the next on the same resource, with the transit as the link's lag, and marked as a resource link to tell it apart from the links imposed by the work.</span></span></li>
+  <li><span class="k">03</span><span><strong>No start pushed forward without a link to explain it.</strong><span class="t"> An activity that starts later than its predecessors allow is the sign of levelling: there is a float to recompute there.</span></span></li>
+  <li><span class="k">04</span><span><strong>The alternative order and its cost.</strong><span class="t"> When two activities can swap places on the same resource, the offer states what the chosen order is worth against the other. In the example, five days.</span></span></li>
+  <li><span class="k">05</span><span><strong>The path driving the milestone, resource links included, at every update.</strong><span class="t"> With the float of each activity computed on that path. That is where mitigation goes.</span></span></li>
+</ul>
+
+<h2>The underlying point</h2>
+
+<p>A levelled schedule can have all the right dates and the wrong float. Float is computed from links, and a shared vessel that is not written as a link stays out of the calculation. In the example the activity that decided the start of the critical branch was shown with 12 days of float instead of 2. The question to put to a schedule is not only whether it meets the date, but which activity, if it slips, moves it.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>U.S. Government Accountability Office, GAO-16-89G, <em>Schedule Assessment Guide: Best Practices for Project Schedules</em>, December 2015: Best Practice 3, section "Resource Leveling" and note on preferential logic; Best Practice 6, sections "The Critical Path and the Longest Path" and "Resource Leveling and Critical Resources".</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR provides project management and technical assurance for offshore campaigns. If you are reviewing the schedule a contractor has delivered to you, or preparing the planning requirements for a tender, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'densita-multibeam',
         'topic': 'geoscience',
         'date': '2026-12-18',

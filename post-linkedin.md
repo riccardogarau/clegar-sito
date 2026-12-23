@@ -1558,6 +1558,58 @@ https://www.clegar.it/en/insights/multibeam-sounding-density/
 
 ---
 
+## Due acquisizioni, una nave – 21 dicembre 2026
+
+### Italiano
+
+Un programma può avere tutte le date giuste e il float sbagliato.
+
+Il float si calcola dai legami fra le attività, non dalle risorse. Quando
+due acquisizioni usano la stessa nave, il livellamento sposta in avanti la
+seconda finché la nave non è libera: le date tornano. Ma nessun legame
+collega la prima alla seconda, e la prima continua a mostrare il float di
+un'attività che non vincola niente.
+
+In un esempio sintetico, una campagna di site investigation con una nave
+geofisica per l'area delle turbine e per il tracciato del cavo: la
+milestone cade due giorni prima della data contrattuale, e l'acquisizione
+nell'area compare con 12 giorni di float. Ne ha 2. Se il meteo allunga
+quell'attività, il programma non segnala niente finché il ritardo della
+milestone non è già fatto.
+
+Nel programma del contractor conviene chiedere che la sequenza di ogni
+risorsa condivisa sia scritta come legame, e contrassegnata come tale.
+
+https://www.clegar.it/insights/due-acquisizioni-una-nave/
+
+#projectmanagement #offshore #offshorewind #scheduling #siteinvestigation
+
+### English
+
+A schedule can have all the right dates and the wrong float.
+
+Float is computed from the links between activities, not from resources.
+When two surveys use the same vessel, levelling pushes the second forward
+until the vessel is free: the dates add up. But no link ties the first to
+the second, and the first keeps showing the float of an activity that
+drives nothing.
+
+In an illustrative example, a site investigation campaign with one
+geophysical vessel for the turbine array and the cable route: the
+milestone falls two days before the contractual date, and the array survey
+is shown with 12 days of float. It has 2. If weather lengthens that
+activity, the schedule flags nothing until the milestone delay is
+already locked in.
+
+In the contractor's schedule it is worth asking for the sequence on every
+shared resource to be written as a link, and flagged as one.
+
+https://www.clegar.it/en/insights/two-surveys-one-vessel/
+
+#projectmanagement #offshore #offshorewind #scheduling #siteinvestigation
+
+---
+
 ## Turni di dodici ore e riposo – 23 dicembre 2026
 
 ### Italiano
