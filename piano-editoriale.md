@@ -59,6 +59,7 @@ Già online, da non riprendere:
 | L'altezza del magnetometro | Owner's Engineering | anomalia di un oggetto compatto che decresce con il cubo della distanza (quadrato per una condotta), punto peggiore a metà fra le linee e alla profondità di sepoltura, altezza massima ricavata da distanza di rilevamento, spaziatura e sepoltura, altezza media contro altezza punto per punto, sand wave che alzano il towfish, linee di riempimento contro altezza oltre cui nessuna spaziatura basta, target di riferimento misurato a più distanze in mobilitazione, gradiometro con la quarta potenza, copertura calcolata ogni giorno dal registro delle altezze |
 | Il valore caratteristico di uno strato | Technical Advisory | media prudente al 95% contro 5° percentile, stima di una media contro valore in un punto non provato, moltiplicatori con t di Student (varianza ricavata dalle prove), prove in più che alzano la media prudente ma non oltre la dispersione il percentile, CPT nel punto della struttura locale, valore sotto tutte le prove, normale contro lognormale, trend con la profondità e regressione con n – 2, superficie di scorrimento contro scala della variabilità, un valore per strato e per meccanismo nell'Interpretive Report |
 | La densità dei sounding multibeam | Marine Geoscience | densità che cala con il quadrato della profondità (larghezza della fascia e intervallo fra impulsi), requisito di 5 sounding nel 95% delle celle su una cella fissa, media contro minimo su un reticolo, due impulsi per ciclo, velocità, fascia più stretta e cella più grande come leve, impronta del fascio lungo la rotta contro dimensione della cella, cella legata all'oggetto per fascia di profondità (NOAA HSSD 6.4 e 6.9), griglia della densità come deliverable |
+| Due acquisizioni, una nave | Project Management | risorsa condivisa che non è un legame, livellamento che corregge le date e non il float, float di 12 giorni mostrato contro 2 reali, slittamento propagato lungo la nave, legame di risorsa contrassegnato (preferential logic), ordine delle acquisizioni e suo costo, seconda nave, GAO-16-89G |
 | Turni di dodici ore e ore di riposo | Operational Excellence | riposo minimo MLC di 10 ore in 24 e 77 in sette giorni, margine di 7 ore alla settimana di un turno di 12, passaggio di consegne e rapporto serale fuori turno, registro giornaliero in regola con la settimana sotto il minimo, somma mobile contro settimana di calendario, tecnico unico e chiamate notturne, orario delle esercitazioni e blocco di sei ore, chi è marittimo secondo lo Stato di bandiera, limiti scritti nel contratto per tutti a bordo |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
@@ -241,7 +242,7 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   2026.0.02, paragrafi 6.4 e 6.9; il mese di edizione non compare sul
   documento e non è stato citato.)*
 
-### Project Management — 5 articoli pubblicati
+### Project Management — 6 articoli pubblicati
 - [x] Le interfacce fra contractor: dove si rompono e chi le tiene — 2026-10-16
   *(tratta la stessa parola con due significati in due contratti separati. Non
   si sovrappone alla readiness review, che riapre una voce chiusa su una
@@ -269,6 +270,14 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   percentuale di operatività per decidere quale path vincola, né il merge
   bias, che riguarda probabilità di path paralleli: qui si tratta della
   persistenza e del blocco che non si interrompe.)*
+- [x] Due acquisizioni, una nave: il float che un programma livellato non vede — 2026-12-23
+  *(preparato il 2026-12-21 e pubblicato il 2026-12-23: Project Management era
+  l'unica linea con cinque articoli e non aveva voci in arretrato. L'esempio
+  è una nave geofisica con due acquisizioni in sequenza e una milestone al
+  giorno 60: il programma livellato mostra 12 giorni di float dove ce ne sono
+  2, e 5 giorni di meteo ne costano 3 alla milestone. Non riprende il critical
+  path, che cambia per un'assunzione sul meteo, né il merge bias, che riguarda
+  probabilità: qui manca un legame fra due attività sulla stessa nave.)*
 
 ## Che cosa si consegna per ogni articolo
 
