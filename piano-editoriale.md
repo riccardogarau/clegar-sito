@@ -59,12 +59,13 @@ Già online, da non riprendere:
 | L'altezza del magnetometro | Owner's Engineering | anomalia di un oggetto compatto che decresce con il cubo della distanza (quadrato per una condotta), punto peggiore a metà fra le linee e alla profondità di sepoltura, altezza massima ricavata da distanza di rilevamento, spaziatura e sepoltura, altezza media contro altezza punto per punto, sand wave che alzano il towfish, linee di riempimento contro altezza oltre cui nessuna spaziatura basta, target di riferimento misurato a più distanze in mobilitazione, gradiometro con la quarta potenza, copertura calcolata ogni giorno dal registro delle altezze |
 | Il valore caratteristico di uno strato | Technical Advisory | media prudente al 95% contro 5° percentile, stima di una media contro valore in un punto non provato, moltiplicatori con t di Student (varianza ricavata dalle prove), prove in più che alzano la media prudente ma non oltre la dispersione il percentile, CPT nel punto della struttura locale, valore sotto tutte le prove, normale contro lognormale, trend con la profondità e regressione con n – 2, superficie di scorrimento contro scala della variabilità, un valore per strato e per meccanismo nell'Interpretive Report |
 | La densità dei sounding multibeam | Marine Geoscience | densità che cala con il quadrato della profondità (larghezza della fascia e intervallo fra impulsi), requisito di 5 sounding nel 95% delle celle su una cella fissa, media contro minimo su un reticolo, due impulsi per ciclo, velocità, fascia più stretta e cella più grande come leve, impronta del fascio lungo la rotta contro dimensione della cella, cella legata all'oggetto per fascia di profondità (NOAA HSSD 6.4 e 6.9), griglia della densità come deliverable |
+| Turni di dodici ore e ore di riposo | Operational Excellence | riposo minimo MLC di 10 ore in 24 e 77 in sette giorni, margine di 7 ore alla settimana di un turno di 12, passaggio di consegne e rapporto serale fuori turno, registro giornaliero in regola con la settimana sotto il minimo, somma mobile contro settimana di calendario, tecnico unico e chiamate notturne, orario delle esercitazioni e blocco di sei ore, chi è marittimo secondo lo Stato di bandiera, limiti scritti nel contratto per tutti a bordo |
 
 Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
 
 ## Arretrato
 
-### Operational Excellence — 6 articoli pubblicati
+### Operational Excellence — 7 articoli pubblicati
 - [x] La classificazione del tempo nave: chi paga la giornata in cui non si è lavorato — 2026-10-05
 - [x] Readiness review: che cosa si verifica prima che la nave parta — 2026-10-05
   *(tratta persone, documenti, permessi, interfacce e contingenze. La verifica
@@ -105,6 +106,17 @@ Pubblicato un articolo, si segna `[x]` e si aggiunge la data.
   finestre meteo, che riguarda le calme, né i ricambi, che riguardano i
   guasti. Le clausole SUPPLYTIME sul carburante non sono state citate perché
   non è stato possibile verificarne il testo.)*
+
+- [x] Dodici ore di turno, sette di margine: il riposo che una campagna 24 ore su 24 dà per scontato — 2026-12-23
+  *(aggiunto il 2026-12-23: Project Management era la linea con meno articoli
+  pubblicati, ma aveva già una bozza in attesa di approvazione; contandola,
+  tutte le linee erano a pari merito con sei, vinceva Operational Excellence
+  per ordine, e non aveva voci in arretrato. L'esempio è un party chief che
+  riposa 10,5 ore ogni giorno e 73,5 alla settimana, 3,5 sotto il minimo. Non
+  riprende la classificazione del tempo nave, che riguarda chi paga la
+  giornata, né i ricambi, che riguardano il pezzo e non la persona, né
+  l'autonomia, che riguarda gli scali. Fonti lette: MLC 2006 con emendamenti
+  2018, Standard A2.3, e MGN 471 (M) Amendment 2.)*
 
 ### Owner's Engineering — 6 articoli pubblicati
 - [x] Il witnessing di una calibrazione: che cosa si firma e che cosa si guarda — 2026-10-08
