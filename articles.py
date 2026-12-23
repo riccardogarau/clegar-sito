@@ -15,6 +15,254 @@ FIG_SWAP = '__FIG_SWAP__'
 
 ARTICLES = [
     {
+        'id': 'ore-di-riposo',
+        'topic': 'excellence',
+        'date': '2026-12-23',
+        'slug': {'it': 'turni-e-ore-di-riposo',
+                 'en': 'shifts-and-hours-of-rest'},
+        'title': {
+            'it': 'Dodici ore di turno, sette di margine: il riposo che una campagna 24 ore su 24 dà per scontato',
+            'en': 'Twelve-hour shifts, seven hours of margin: the rest a 24-hour campaign takes for granted',
+        },
+        'meta_title': {
+            'it': 'Turni di 12 ore e ore di riposo a bordo | Insights',
+            'en': '12-hour shifts and hours of rest on board | Insights',
+        },
+        'desc': {
+            'it': ("Perché un turno di 12 ore per sette giorni lascia solo 7 ore di margine sul riposo minimo "
+                   "settimanale, quali posizioni a bordo scendono sotto con un registro giornaliero in regola, e "
+                   "che cosa chiedere in gara."),
+            'en': ("Why a 12-hour shift worked seven days a week leaves only 7 hours of margin on the weekly "
+                   "minimum rest, which positions on board fall below it with a compliant daily record, and what "
+                   "to ask for in the tender."),
+        },
+        'abstract': {
+            'it': ("Due turni di 12 ore coprono la giornata e lasciano 84 ore di riposo alla settimana, contro un "
+                   "minimo di 77. Il passaggio di consegne consuma metà del margine. In un esempio sintetico "
+                   "il party chief riposa 10,5 ore ogni giorno, sopra il minimo giornaliero di 10, e a fine "
+                   "settimana è sotto di 3,5."),
+            'en': ("Two 12-hour shifts cover the day and leave 84 hours of rest a week, against a minimum of 77. "
+                   "The handover uses up half of that margin. In an illustrative example the party chief rests "
+                   "10.5 hours every day, above the daily minimum of 10, and ends the week 3.5 hours short."),
+        },
+        'body': {
+            'it': """
+<p class="lede">L'offerta per un rilievo geofisico di 28 giorni, 24 ore su 24, prevede due turni di dodici ore. Il registro delle ore di riposo è in regola ogni giorno: nessuno scende sotto le dieci ore. Eppure il party chief, a fine settimana, ha riposato 3,5 ore meno del minimo settimanale, e il tecnico della strumentazione può essere chiamato fuori turno tre volte in sette giorni, non quattro.</p>
+
+<p>Questo articolo mostra quanto margine lascia un turno di dodici ore, che cosa lo consuma posizione per posizione, perché il controllo giornaliero non lo vede, a chi si applicano i limiti e che cosa chiedere in gara.</p>
+
+<h2>Due limiti, e il secondo è più stretto</h2>
+
+<p>La Maritime Labour Convention (MLC) fissa il riposo minimo dei marittimi con due limiti che valgono insieme: dieci ore in qualsiasi periodo di 24 ore, e 77 ore in qualsiasi periodo di sette giorni. Settantasette diviso sette fa undici. Chi riposa dieci ore al giorno rispetta il primo limite e, a fine settimana, è a 70: sette ore sotto il secondo.</p>
+
+<p>Un turno di dodici ore ne lascia altre dodici, cioè 84 alla settimana. Il margine sul minimo è di sette ore: un'ora al giorno. Qualsiasi attività che cade fuori dal turno – il passaggio di consegne, una riunione, una chiamata per un guasto – si paga con quell'ora.</p>
+
+<div class="pull"><strong>7 ore</strong><span>il margine settimanale di un turno di dodici ore sul riposo minimo di 77, prima di contare il passaggio di consegne</span></div>
+
+<h2>Un esempio pratico</h2>
+
+<p>I valori sono sintetici – costruiti per illustrare il meccanismo, non tratti da un progetto reale. Il turno di giorno va dalle 06:00 alle 18:00, quello di notte dalle 18:00 alle 06:00, sette giorni su sette. Chi passa le consegne arriva un quarto d'ora prima e va via un quarto d'ora dopo: mezz'ora al giorno. Quattro posizioni a bordo:</p>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>Il surveyor del turno di giorno.</strong><span class="t"> Fuori turno ha solo il passaggio di consegne.</span></span></li>
+  <li><span class="k">02</span><span><strong>Il surveyor del turno di notte.</strong><span class="t"> Al passaggio di consegne si aggiungono, nella stessa settimana ma in due giorni diversi, un'esercitazione di emergenza e una riunione di sicurezza, un'ora ciascuna. Si tengono di giorno, quando chi lavora di notte riposa.</span></span></li>
+  <li><span class="k">03</span><span><strong>Il party chief.</strong><span class="t"> Lavora nel turno di giorno. Dopo il passaggio di consegne serale scrive il rapporto giornaliero e fa la chiamata con l'ufficio: un'altra ora, tutti i giorni.</span></span></li>
+  <li><span class="k">04</span><span><strong>Il tecnico della strumentazione.</strong><span class="t"> È uno solo, lavora nel turno di giorno e non ha nessuno a cui passare le consegne. Se qualcosa si guasta di notte viene chiamato: nell'esempio ogni chiamata dura due ore, dalle 20:00 alle 22:00.</span></span></li>
+</ul>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Posizione</th><th class="num">Ore fuori turno in 7 giorni</th><th class="num">Riposo minimo in 24 ore</th><th class="num">Riposo in 7 giorni</th><th class="num">Margine su 77 ore</th></tr>
+</thead>
+<tbody>
+<tr><td>Solo il turno, 12 ore</td><td class="num">0</td><td class="num">12</td><td class="num">84</td><td class="num">+7</td></tr>
+<tr><td>Surveyor, turno di giorno</td><td class="num">3,5</td><td class="num">11,5</td><td class="num">80,5</td><td class="num">+3,5</td></tr>
+<tr><td>Surveyor, turno di notte</td><td class="num">5,5</td><td class="num">10,5</td><td class="num">78,5</td><td class="num">+1,5</td></tr>
+<tr><td>Party chief</td><td class="num">10,5</td><td class="num">10,5</td><td class="num">73,5</td><td class="num"><strong>–3,5</strong></td></tr>
+<tr><td>Tecnico unico, 3 chiamate</td><td class="num">6</td><td class="num">10</td><td class="num">78</td><td class="num">+1</td></tr>
+<tr><td>Tecnico unico, 4 chiamate</td><td class="num">8</td><td class="num">10</td><td class="num">76</td><td class="num"><strong>–1</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>La terza colonna non segnala niente: tutte le posizioni hanno almeno dieci ore di riposo ogni 24. Il party chief ne ha 10,5 tutti i giorni, e proprio per questo è sotto il minimo tutte le settimane: gliene servirebbero undici di media. Non è un'emergenza né un imprevisto: è scritto nell'organizzazione del lavoro dal primo giorno di campagna.</p>
+
+<h2>Sette giorni qualsiasi, non la settimana del registro</h2>
+
+<p>Il testo della convenzione parla di qualsiasi periodo di sette giorni, non della settimana del calendario. La differenza conta per le chiamate, che arrivano a gruppi: un'apparecchiatura che dà problemi li dà per più notti di seguito. Nell'esempio il tecnico viene chiamato quattro notti consecutive, dal quinto all'ottavo giorno di campagna:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Periodo di sette giorni</th><th class="num">Chiamate</th><th class="num">Riposo (ore)</th><th class="num">Margine su 77 ore</th></tr>
+</thead>
+<tbody>
+<tr><td>Prima settimana, giorni 1–7</td><td class="num">3</td><td class="num">78</td><td class="num">+1</td></tr>
+<tr><td>Seconda settimana, giorni 8–14</td><td class="num">1</td><td class="num">82</td><td class="num">+5</td></tr>
+<tr><td>A cavallo delle due, giorni 5–11</td><td class="num">4</td><td class="num">76</td><td class="num"><strong>–1</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Un registro che somma le ore per settimana di calendario riporta due settimane in regola. Il periodo che non lo è sta a cavallo, e si trova solo con una somma mobile, ricalcolata ogni giorno sui sette precedenti.</p>
+
+<p>Il rimedio esiste e costa poco, se si applica in tempo: dopo la terza chiamata il tecnico comincia il turno successivo un'ora più tardi, e la quarta diventa possibile. Dopo la quarta è tardi, perché i sette giorni appena trascorsi sono già a 76.</p>
+
+<h2>Anche l'orario di un'esercitazione conta</h2>
+
+<p>La convenzione ammette di dividere il riposo in due periodi al massimo, e uno dei due deve durare almeno sei ore. Il surveyor di notte riposa dalle 06:15 alle 17:45. Se l'esercitazione di un'ora comincia alle 11:30, gli restano 5 ore e 15 minuti prima e altrettanto dopo: 10,5 ore in tutto, sopra il minimo, ma nessun blocco da sei. Per lasciargliene uno, l'esercitazione deve cominciare entro le 10:45 oppure non prima delle 12:15. La stessa convenzione chiede che le esercitazioni disturbino il riposo il meno possibile: con due turni, l'orario comodo per chi lavora di giorno cade a metà del sonno di chi lavora di notte.</p>
+
+<h2>Le obiezioni</h2>
+
+<p>La prima: surveyor e tecnici non sono marittimi, e quei limiti non li riguardano. È l'obiezione più seria, e in parte è fondata. La convenzione definisce marittimo chiunque lavori a qualsiasi titolo a bordo, ma lascia i casi dubbi allo Stato di bandiera. La guida britannica, per esempio, esclude i tecnici offshore specializzati il cui luogo di lavoro principale è a terra e chi, come un surveyor, è a bordo in modo occasionale e per poco tempo; precisa però che a decidere non è la qualifica, ma il tempo passato a bordo. Ne segue che sulla stessa nave il limite può valere per l'ufficiale di guardia e non per chi controlla il dato alle quattro del mattino. È una ragione per scriverlo nel contratto, non per ignorarlo: la stanchezza non dipende dalla definizione.</p>
+
+<p>La seconda: dentro il turno ci sono le pause, e vanno contate come riposo. Le pause brevi no: la convenzione le esclude. Un'ora di pasto del tutto libera è un caso discutibile. Chi riposa in un solo blocco, come il party chief, potrebbe contarla come secondo periodo, e nell'esempio tornerebbe in regola; ma va accettata dallo Stato di bandiera, qualcuno deve coprire la posizione in quell'ora, e il registro deve riportarla. Per il tecnico già chiamato nella notte sarebbe un terzo periodo, e ne sono ammessi due.</p>
+
+<p>La terza: si è sempre lavorato così. Dove lo Stato di bandiera ha scelto l'altra forma ammessa dalla convenzione, il massimo di ore di lavoro, il limite è di 72 ore in sette giorni, e dodici ore al giorno ne fanno 84: il turno è fuori già sulla carta. Le eccezioni sono possibili, ma attraverso norme nazionali o contratti collettivi autorizzati o registrati, non per consuetudine. La domanda da fare è quale delle due forme applica la bandiera della nave offerta, e con quali eccezioni.</p>
+
+<p>La quarta: una persona in più costa, e a bordo le cuccette sono contate. È vero, e non sempre serve. Per il party chief basta spostare dentro il turno l'ora del rapporto e della chiamata: resta il passaggio di consegne, e il riposo risale a 80,5 ore. Per il tecnico la scelta è fra una seconda persona e un limite alle chiamate, e il limite ha un prezzo: a margine esaurito, un guasto alle 19:00 aspetta le 06:00, undici ore. È una decisione legittima in entrambi i sensi, purché la si prenda in gara e non quella notte.</p>
+
+<h2>Che cosa chiedere in gara e a bordo</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>La tabella delle ore per posizione, con le attività fuori turno.</strong><span class="t"> Passaggio di consegne, rapporti, riunioni, esercitazioni: per ogni posizione, il riposo in 24 ore e in sette giorni. Un organigramma con due turni non basta.</span></span></li>
+  <li><span class="k">02</span><span><strong>Gli stessi limiti per tutti a bordo.</strong><span class="t"> Una clausola che applichi il riposo minimo anche a chi, per la bandiera della nave, non è marittimo: personale di rilievo, subappaltatori, rappresentante del committente.</span></span></li>
+  <li><span class="k">03</span><span><strong>L'elenco delle posizioni coperte da una persona sola.</strong><span class="t"> Per ciascuna, quante chiamate fuori turno sono sostenibili in sette giorni e che cosa si ferma quando il margine è finito.</span></span></li>
+  <li><span class="k">04</span><span><strong>La somma mobile su sette giorni nel registro.</strong><span class="t"> Aggiornata ogni giorno, con il margine residuo per persona. È il numero che dice in anticipo chi non può essere chiamato stanotte.</span></span></li>
+  <li><span class="k">05</span><span><strong>Il recupero deciso prima della chiamata che porta sotto il minimo.</strong><span class="t"> Chi autorizza un inizio di turno ritardato, e chi copre quell'ora.</span></span></li>
+</ul>
+
+<p>La seconda voce riguarda anche il committente. Un rappresentante a bordo da solo, su una campagna che lavora 24 ore su 24, è nella stessa posizione del tecnico: dodici ore di turno e una chiamata ogni volta che di notte serve una decisione.</p>
+
+<h2>Il punto di fondo</h2>
+
+<p>Due turni di dodici ore coprono la giornata e lasciano un'ora al giorno di margine sul riposo minimo settimanale. È un'organizzazione che può funzionare, a condizione che quell'ora sia contata. Nell'esempio il passaggio di consegne ne prende metà, il rapporto serale porta il party chief sotto il minimo ogni settimana, e il registro giornaliero resta in regola dall'inizio alla fine. Il controllo che lo rileva è una somma su sette giorni, e si può fare sull'offerta, prima che la nave parta.</p>
+
+<h3>Riferimenti</h3>
+
+<ul>
+  <li>International Labour Organization, <em>Maritime Labour Convention, 2006</em>, testo consolidato con gli emendamenti del 2018: articolo II, paragrafi 1(f) e 3, per la definizione di marittimo e i casi dubbi; Standard A2.3, paragrafi 1, 2, 5, 6, 7, 8 e 13, per i limiti, le pause brevi, la divisione del riposo, le esercitazioni, le chiamate e le eccezioni.</li>
+  <li>UK Maritime and Coastguard Agency, MGN 471 (M) Amendment 2, <em>Maritime Labour Convention, 2006: Definitions</em>, giugno 2025: per chi è escluso dalla definizione di marittimo nell'interpretazione britannica.</li>
+  <li>Su questo sito: <em>Che cosa decide in giornata un rappresentante a bordo: il tratto da rifare prima di lasciare l’area</em>, per le decisioni che non possono aspettare il mattino.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR rilegge offerte e piani operativi per conto del committente, compresa l'organizzazione dei turni. Se state valutando l'organico proposto per una campagna 24 ore su 24, ne parliamo volentieri.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+            'en': """
+<p class="lede">The offer for a 28-day geophysical survey, working 24 hours a day, is based on two twelve-hour shifts. The record of hours of rest is compliant every day: nobody drops below ten hours. Yet by the end of the week the party chief has rested 3.5 hours less than the weekly minimum, and the equipment technician can be called out three times in seven days, not four.</p>
+
+<p>This article shows how much margin a twelve-hour shift leaves, what uses it up position by position, why the daily check does not see it, who the limits apply to, and what to ask for in the tender.</p>
+
+<h2>Two limits, and the second is tighter</h2>
+
+<p>The Maritime Labour Convention (MLC) sets seafarers' minimum rest through two limits that apply together: ten hours in any 24-hour period, and 77 hours in any seven-day period. Seventy-seven divided by seven is eleven. Someone who rests ten hours a day meets the first limit and, by the end of the week, has reached 70: seven hours short of the second.</p>
+
+<p>A twelve-hour shift leaves another twelve, that is 84 a week. The margin over the minimum is seven hours: one hour a day. Anything that falls outside the shift – the handover, a meeting, a call-out for a fault – is paid for out of that hour.</p>
+
+<div class="pull"><strong>7 hours</strong><span>the weekly margin of a twelve-hour shift over the minimum rest of 77, before counting the handover</span></div>
+
+<h2>A worked example</h2>
+
+<p>The figures are synthetic – built to illustrate the mechanism, not taken from a real project. The day shift runs from 06:00 to 18:00, the night shift from 18:00 to 06:00, seven days a week. Those who hand over arrive a quarter of an hour early and leave a quarter of an hour late: half an hour a day. Four positions on board:</p>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The day-shift surveyor.</strong><span class="t"> Outside the shift there is only the handover.</span></span></li>
+  <li><span class="k">02</span><span><strong>The night-shift surveyor.</strong><span class="t"> On top of the handover come, in the same week but on two different days, an emergency drill and a safety meeting, one hour each. They are held in the daytime, when those who work nights are resting.</span></span></li>
+  <li><span class="k">03</span><span><strong>The party chief.</strong><span class="t"> Works the day shift. After the evening handover, writes the daily report and holds the call with the office: another hour, every day.</span></span></li>
+  <li><span class="k">04</span><span><strong>The equipment technician.</strong><span class="t"> There is only one, working the day shift, with nobody to hand over to. If something fails at night the technician is called out: in the example each call-out lasts two hours, from 20:00 to 22:00.</span></span></li>
+</ul>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Position</th><th class="num">Hours outside the shift in 7 days</th><th class="num">Minimum rest in 24 hours</th><th class="num">Rest in 7 days</th><th class="num">Margin over 77 hours</th></tr>
+</thead>
+<tbody>
+<tr><td>Shift only, 12 hours</td><td class="num">0</td><td class="num">12</td><td class="num">84</td><td class="num">+7</td></tr>
+<tr><td>Surveyor, day shift</td><td class="num">3.5</td><td class="num">11.5</td><td class="num">80.5</td><td class="num">+3.5</td></tr>
+<tr><td>Surveyor, night shift</td><td class="num">5.5</td><td class="num">10.5</td><td class="num">78.5</td><td class="num">+1.5</td></tr>
+<tr><td>Party chief</td><td class="num">10.5</td><td class="num">10.5</td><td class="num">73.5</td><td class="num"><strong>–3.5</strong></td></tr>
+<tr><td>Single technician, 3 call-outs</td><td class="num">6</td><td class="num">10</td><td class="num">78</td><td class="num">+1</td></tr>
+<tr><td>Single technician, 4 call-outs</td><td class="num">8</td><td class="num">10</td><td class="num">76</td><td class="num"><strong>–1</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The third column flags nothing: every position has at least ten hours of rest in every 24. The party chief has 10.5 every day, and for that very reason is below the minimum every week: an average of eleven would be needed. This is neither an emergency nor an unforeseen event: it is written into the way the work is organised from the first day of the campaign.</p>
+
+<h2>Any seven days, not the week in the record</h2>
+
+<p>The text of the convention refers to any seven-day period, not to the calendar week. The difference matters for call-outs, which come in clusters: a piece of equipment that gives trouble gives it for several nights running. In the example the technician is called out on four consecutive nights, from the fifth to the eighth day of the campaign:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Seven-day period</th><th class="num">Call-outs</th><th class="num">Rest (hours)</th><th class="num">Margin over 77 hours</th></tr>
+</thead>
+<tbody>
+<tr><td>First week, days 1–7</td><td class="num">3</td><td class="num">78</td><td class="num">+1</td></tr>
+<tr><td>Second week, days 8–14</td><td class="num">1</td><td class="num">82</td><td class="num">+5</td></tr>
+<tr><td>Across the two, days 5–11</td><td class="num">4</td><td class="num">76</td><td class="num"><strong>–1</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>A record that adds up hours by calendar week reports two compliant weeks. The period that is not compliant lies across them, and it is found only with a rolling sum, recomputed every day over the previous seven.</p>
+
+<p>The remedy exists and costs little, if applied in time: after the third call-out the technician starts the next shift an hour later, and the fourth becomes possible. After the fourth it is too late, because the seven days just ended already stand at 76.</p>
+
+<h2>The time of a drill matters too</h2>
+
+<p>The convention allows rest to be split into two periods at most, and one of them must last at least six hours. The night surveyor rests from 06:15 to 17:45. If the one-hour drill starts at 11:30, that leaves 5 hours 15 minutes before it and the same after: 10.5 hours in all, above the minimum, but no six-hour block. To leave one, the drill has to start by 10:45 or no earlier than 12:15. The same convention asks for drills to disturb rest as little as possible: with two shifts, the time that suits those who work days falls in the middle of the sleep of those who work nights.</p>
+
+<h2>The objections</h2>
+
+<p>The first: surveyors and technicians are not seafarers, and those limits do not concern them. It is the most serious objection, and it is partly well founded. The convention defines a seafarer as anyone who works in any capacity on board, but leaves doubtful cases to the flag state. The UK guidance, for example, excludes specialist offshore technicians whose principal place of work is ashore and those who, like a surveyor, are on board occasionally and for a short time; it specifies, however, that what decides is not the job title but the time spent on board. It follows that on the same vessel the limit may apply to the officer of the watch and not to the person checking the data at four in the morning. That is a reason to write it into the contract, not to ignore it: tiredness does not depend on the definition.</p>
+
+<p>The second: there are breaks within the shift, and they should count as rest. Short breaks do not: the convention excludes them. A mealtime hour that is entirely free is a debatable case. Someone who rests in a single block, like the party chief, might count it as a second period, and in the example would be compliant again; but the flag state has to accept it, someone has to cover the position during that hour, and the record has to show it. For the technician already called out that night it would be a third period, and two are allowed.</p>
+
+<p>The third: it has always been done this way. Where the flag state has chosen the other form the convention allows, maximum hours of work, the limit is 72 hours in seven days, and twelve hours a day make 84: the shift is out of bounds on paper already. Exceptions are possible, but through national rules or authorised or registered collective agreements, not by custom. The question to ask is which of the two forms the flag of the vessel on offer applies, and with what exceptions.</p>
+
+<p>The fourth: an extra person costs money, and berths on board are limited. True, and one is not always needed. For the party chief it is enough to move the hour for the report and the call inside the shift: the handover remains, and rest goes back up to 80.5 hours. For the technician the choice is between a second person and a limit on call-outs, and the limit has a price: once the margin is used up, a fault at 19:00 waits until 06:00, eleven hours. It is a legitimate decision either way, provided it is taken at tender stage and not that night.</p>
+
+<h2>What to ask for in the tender and on board</h2>
+
+<ul class="flist">
+  <li><span class="k">01</span><span><strong>The table of hours by position, with the activities outside the shift.</strong><span class="t"> Handover, reports, meetings, drills: for each position, the rest in 24 hours and in seven days. An organisation chart with two shifts is not enough.</span></span></li>
+  <li><span class="k">02</span><span><strong>The same limits for everyone on board.</strong><span class="t"> A clause that applies the minimum rest also to those who, under the vessel's flag, are not seafarers: survey personnel, subcontractors, the client representative.</span></span></li>
+  <li><span class="k">03</span><span><strong>The list of positions covered by one person only.</strong><span class="t"> For each, how many call-outs are sustainable in seven days and what stops when the margin is gone.</span></span></li>
+  <li><span class="k">04</span><span><strong>The rolling seven-day sum in the record.</strong><span class="t"> Updated every day, with the remaining margin per person. It is the number that says in advance who cannot be called out tonight.</span></span></li>
+  <li><span class="k">05</span><span><strong>Recovery decided before the call-out that breaks the minimum.</strong><span class="t"> Who authorises a delayed start of shift, and who covers that hour.</span></span></li>
+</ul>
+
+<p>The second item concerns the client too. A client representative alone on board, on a campaign working 24 hours a day, is in the same position as the technician: a twelve-hour shift and a call-out every time a decision is needed at night.</p>
+
+<h2>The underlying point</h2>
+
+<p>Two twelve-hour shifts cover the day and leave one hour a day of margin over the weekly minimum rest. It is an arrangement that can work, provided that hour is counted. In the example the handover takes half of it, the evening report puts the party chief below the minimum every week, and the daily record stays compliant from start to finish. The check that reveals it is a sum over seven days, and it can be done on the offer, before the vessel sails.</p>
+
+<h3>References</h3>
+
+<ul>
+  <li>International Labour Organization, <em>Maritime Labour Convention, 2006</em>, consolidated text including the 2018 amendments: Article II, paragraphs 1(f) and 3, for the definition of seafarer and doubtful cases; Standard A2.3, paragraphs 1, 2, 5, 6, 7, 8 and 13, for the limits, short breaks, the division of rest, drills, call-outs and exceptions.</li>
+  <li>UK Maritime and Coastguard Agency, MGN 471 (M) Amendment 2, <em>Maritime Labour Convention, 2006: Definitions</em>, June 2025: for who is excluded from the definition of seafarer in the UK interpretation.</li>
+  <li>On this site: <em>What a client representative decides on board within the day: the segment to rerun before leaving the area</em>, for the decisions that cannot wait until morning.</li>
+</ul>
+
+<div class="callout">
+  <p>CLEGAR reviews offers and operational plans on behalf of the client, including how shifts are organised. If you are assessing the crewing proposed for a campaign working 24 hours a day, we are glad to talk it through.</p>
+</div>
+
+<p><a href="mailto:info@clegar.it">info@clegar.it</a></p>
+""",
+        },
+    },
+    {
         'id': 'densita-multibeam',
         'topic': 'geoscience',
         'date': '2026-12-18',

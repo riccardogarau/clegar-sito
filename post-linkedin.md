@@ -1555,3 +1555,57 @@ from makes the cell grow with depth.
 https://www.clegar.it/en/insights/multibeam-sounding-density/
 
 #hydrography #multibeam #offshore #offshorewind #survey
+
+---
+
+## Turni di dodici ore e riposo – 23 dicembre 2026
+
+### Italiano
+
+Un registro delle ore di riposo può essere in regola ogni giorno e fuori
+regola ogni settimana.
+
+La Maritime Labour Convention fissa due minimi che valgono insieme: uno su
+24 ore, uno su sette giorni. Il secondo è più stretto, e un controllo
+giornaliero non lo vede.
+
+Due turni di dodici ore coprono la giornata e lasciano 7 ore di margine alla
+settimana sul riposo minimo. Il passaggio di consegne ne prende metà. Il
+resto se ne va in rapporti serali, riunioni, esercitazioni e chiamate
+notturne per un guasto.
+
+In un esempio sintetico di campagna 24 ore su 24, il party chief rispetta il
+minimo giornaliero tutti i giorni e scende sotto quello settimanale tutte le
+settimane. Non per un imprevisto: per come è organizzato il lavoro.
+
+Il controllo è una somma mobile su sette giorni, posizione per posizione. Si
+può chiedere in gara, prima che la nave parta.
+
+https://www.clegar.it/insights/turni-e-ore-di-riposo/
+
+#offshore #survey #MLC2006 #hydrography #marineoperations
+
+### English
+
+A record of hours of rest can be compliant every day and non-compliant
+every week.
+
+The Maritime Labour Convention sets two minimums that apply together: one
+over 24 hours, one over seven days. The second is tighter, and a daily check
+does not see it.
+
+Two twelve-hour shifts cover the day and leave 7 hours of margin a week over
+the minimum rest. The handover takes half of it. The remainder goes on
+evening reports, meetings, drills and night call-outs for a fault.
+
+In an illustrative example of a campaign working 24 hours a day, the party
+chief meets the daily minimum every day and falls below the weekly one every
+week. Not because of an unforeseen event: because of how the work is
+organised.
+
+The check is a rolling sum over seven days, position by position. It can be
+asked for in the tender, before the vessel sails.
+
+https://www.clegar.it/en/insights/shifts-and-hours-of-rest/
+
+#offshore #survey #MLC2006 #hydrography #marineoperations

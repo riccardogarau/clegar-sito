@@ -164,6 +164,24 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.clegar.it/insights/turni-e-ore-di-riposo/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/turni-e-ore-di-riposo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/shifts-and-hours-of-rest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/turni-e-ore-di-riposo/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.clegar.it/en/insights/shifts-and-hours-of-rest/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/turni-e-ore-di-riposo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/shifts-and-hours-of-rest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.clegar.it/insights/turni-e-ore-di-riposo/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.clegar.it/insights/densita-dei-sounding-multibeam/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.clegar.it/insights/densita-dei-sounding-multibeam/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.clegar.it/en/insights/multibeam-sounding-density/"/>
